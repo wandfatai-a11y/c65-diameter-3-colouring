@@ -838,7 +838,7 @@ to have been evaluated numerically. We now give the composition.
 Fix a canonical input and put
 
 ```
-S=v+e+L+1,\quad N=\mu(\operatorname{saturate}(G,s)),\quad E_{\mathrm{v}}=`articleEvents18`(G,s),\quad C_{18}=1073741824, \quad P=2^{C_{18}\Psi(N)} .
+\begin{aligned} S&=v+e+L+1, &\qquad N&=\mu(\operatorname{saturate}(G,s)), \ E_{\mathrm{v}}&=`articleEvents18`(G,s), &\qquad C_{18}&=1073741824, \ P&=2^{C_{18}\Psi(N)} . \end{aligned}
 ```
 
 Since $N\ge0$ and $\log_2(N+2)\ge0$ we have $\Psi(N)\ge0$ and $P\ge1$. Here $W$
