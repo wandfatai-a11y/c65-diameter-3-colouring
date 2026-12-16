@@ -15,18 +15,19 @@
 % after each dot and underscore, so long names wrap at their own separators.
 \ExplSyntaxOn
 \NewDocumentCommand { \code } { m }
-  { \texttt { \c65code_split:o { \tl_to_str:n {#1} } } }
-\cs_new_protected:Npn \c65code_split:n #1
+  { \texttt { \__leancode_split:n {#1} } }
+% str_map_inline converts its argument to a string first, so an underscore in
+% the body never reaches horizontal mode as a subscript. No digits in the
+% function name: under ExplSyntax digits are not letters, so a name such as
+% \c65code_split:n would be read as \c followed by 65code_split:n.
+\cs_new_protected:Npn \__leancode_split:n #1
   {
     \str_map_inline:nn {#1}
       {
         ##1
-        \str_case:nnF {##1}
-          { {.} { \allowbreak } {_} { \allowbreak } }
-          { }
+        \str_case:nnF {##1} { {.} { \allowbreak } {_} { \allowbreak } } { }
       }
   }
-\cs_generate_variant:Nn \c65code_split:n { o }
 \ExplSyntaxOff
 \newcommand{\leanref}[1]{%
   \par\smallskip\noindent{\footnotesize\textsc{Lean.} #1}\par\smallskip}
