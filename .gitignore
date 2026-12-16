@@ -1,0 +1,5 @@
+# Lean build artefacts and fetched dependencies
+.lake/
+
+# Verifier output: regenerated on every run, excluded from the hash manifests
+verification/generated/

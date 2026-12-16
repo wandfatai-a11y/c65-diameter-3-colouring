@@ -1,0 +1,42 @@
+{
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "own_modules_in_this_dependency_closure": 598,
+  "public_theorems_in_this_dependency_closure": 6567,
+  "full_internal_baseline_public_theorems": 3772,
+  "baseline_final_commands": 58,
+  "all_baseline_command_exit_codes_zero": true,
+  "baseline_axiom_coverage_exact": true,
+  "main_theorem": "SmallDiameterColoring.D3C65.c65_time_bound",
+  "main_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_hashes_individually_checked": true,
+  "baseline_platform": "Windows x64",
+  "linux_ci_execution_claimed": false,
+  "public_package_reproduction_status": "Dedicated standalone statement/axiom query sources executed successfully under the existing cached Windows development project; exact source and axiom correspondence checked. The dependency closure previously passed full baseline kernel compilation. No fresh standalone-package or Linux run is claimed.",
+  "baseline_report_sha256": "6b572b7b647c6ea6d368bfaa1d13d05749d98882d150c3836b2d15683ff76162",
+  "scope": "Declared tariffed RAM. No full bit-level machine or native Lean compiler certification. No scientific-priority claim. Generalized C65-G is not asserted by this release.",
+  "dedicated_query_exit_codes": {
+    "ReleaseStatements": 0,
+    "ReleaseAxioms": 0
+  },
+  "dedicated_query_source_sha256": {
+    "ReleaseStatements.lean": "0a60b17b48a223871f7be6cb02672609b6842ab72ce854d374f16fdfd1b028f6",
+    "ReleaseAxioms.lean": "43257997613779e3db2ad2b023eb1a3744b6094598cdad6917e4e9de16a91f8b"
+  },
+  "dedicated_axiom_coverage_exact": true,
+  "dedicated_source_public_names": 6567,
+  "main_theorems": [
+    "SmallDiameterColoring.D3C65.c65_time_bound",
+    "SmallDiameterColoring.D3C65.Gain.c65g_time_bound",
+    "SmallDiameterColoring.D3C65.c65_identity_time_bound22"
+  ],
+  "previous_scope": {
+    "own_modules": 468,
+    "public_theorems_audited": 3194,
+    "relation": "strict subset of the current audit"
+  }
+}

@@ -1,0 +1,12 @@
+import SmallDiameterColoring.C65TimeBound20
+import SmallDiameterColoring.C65GainTimeBound21
+import SmallDiameterColoring.C65IdentityTimeBound22
+#check SmallDiameterColoring.D3C65.c65_time_bound
+#print SmallDiameterColoring.D3C65.c65_time_bound
+#check SmallDiameterColoring.D3C65.Gain.c65g_time_bound
+#print SmallDiameterColoring.D3C65.Gain.c65g_time_bound
+#check SmallDiameterColoring.D3C65.c65_identity_time_bound22
+#print SmallDiameterColoring.D3C65.c65_identity_time_bound22
+#print SmallDiameterColoring.D3C65.OrdinaryControl20.ArticleRAMExecution20
+#print SmallDiameterColoring.D3C65.Ordinary19.Canonical19
+#print SmallDiameterColoring.D3C65.Solver18.articleMeasure18

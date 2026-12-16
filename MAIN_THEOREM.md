@@ -1,0 +1,23 @@
+# Main theorem and exact scope
+
+`SmallDiameterColoring/D3C65` is a namespace, not a filesystem path. The declaration is `SmallDiameterColoring.D3C65.c65_time_bound` in `SmallDiameterColoring/C65TimeBound20.lean`. Run `lake env lean ReleaseStatements.lean` to print its literal Lean statement.
+
+This package now carries three machine-checked runtime theorems, all built by `scripts/verify.py`:
+
+| Theorem | Module | Problem | Degree |
+| --- | --- | --- | --- |
+| `D3C65.c65_time_bound` | `C65TimeBound20` | ordinary list 3-colouring, direct proof | 10320 |
+| `D3C65.Gain.c65g_time_bound` | `C65GainTimeBound21` | binary CSP whose strong shadow has diameter at most three | 5220 |
+| `D3C65.c65_identity_time_bound22` | `C65IdentityTimeBound22` | ordinary list 3-colouring, routed through the generalized machinery | 5220 |
+
+All three carry the same weight coefficient `128849018880` on `weight A m = 2 ^ (A * sqrt (m * log2 (m+2)))`, the same soundness, completeness-as-an-iff and determinism clauses, and an operational RAM execution rather than a bound on an assumed one. The ordinary bound therefore has two independent proofs here.
+
+There exists an absolute real K>0 such that every `Solver18.Problem18 p` satisfying `Ordinary19.Canonical19 p` and `DiameterAtMostThree (simpleOf p.graph)` has a natural total charge `ticks` with `OrdinaryControl20.ArticleRAMExecution20 p.graph p.state ticks` and
+
+`ticks ≤ K·(p.vertices+100)^10320·weight(128849018880, articleMeasure18 p.graph p.state)`.
+
+`weight(C,N)=2^(C√(N log₂(N+2)))`. The initial measure is evaluated after closure. The conclusion also states source soundness, equivalence between a successful result and existence of a valid list colouring, uniqueness of the deterministic returned result, and the single-successor property of the actual machine's `dataStep`.
+
+`ArticleRAMExecution20` constructs paid input allocation, `Runs` and `DataRuns` for the fixed program, a halting return configuration and a physical heap root representing the complete source answer. Thus the result includes a concrete operational execution, not merely equality of return values or a bound on an assumed execution provider.
+
+K may be chosen as `(A+1)(B+1)^120`, where A is the fixed computable natural `articleRAMCoefficient20 articleRuntimeCoefficient20` and B>0 is the uniform event-bound constant. B and K have not been numerically evaluated. The polynomial degree and exponent coefficient above are explicit sufficient bounds, not practical optimizations.

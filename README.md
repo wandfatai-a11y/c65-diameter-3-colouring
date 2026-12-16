@@ -1,0 +1,90 @@
+# List 3-Colouring of diameter-3 graphs in 2^O(√(n log n)), verified in Lean 4
+
+**Result.** For simple graphs of diameter at most three, with colour lists contained in a set of three colours, List 3-Colouring is decidable — and a colouring reconstructible — in deterministic time
+
+> **poly(n) · 2^(O(√(N log N)))**
+
+where *n* is the number of vertices and *N* the number of vertices whose list still contains three colours after unit propagation. The algorithm, its soundness, its completeness and the running-time bound are **formalised and machine-checked in Lean 4** (Lean 4.19.0, Mathlib), with no `sorry` and no project-specific axiom.
+
+**Context.** For diameter 3 the previously published upper bounds are 2^O((n log n)^(2/3)) (Dębski, Piecyk and Rzążewski, ESA 2021) and 2^(O(n^(2/3−ε))) for ε < 1/33 (Groenland, Koerts and Spirkl, WG 2026). Mertzios and Spirakis (*Algorithmica* 74(1):385–414, 2016) give an NP-hardness reduction of quadratic size, so that under ETH no 2^(o(√n)) algorithm exists. The bound proved here therefore lies a √log factor above that barrier. See [RELATED_WORK.md](RELATED_WORK.md), and item 8 of the caveats below on the status of ETH.
+
+## The theorem
+
+`SmallDiameterColoring.D3C65.c65_time_bound`, in [`SmallDiameterColoring/C65TimeBound20.lean`](SmallDiameterColoring/C65TimeBound20.lean):
+
+```lean
+∃ K : ℝ, 0 < K ∧ ∀ (p : Problem18), Canonical19 p →
+  DiameterAtMostThree (simpleOf p.graph) →
+  ∃ ticks : Nat, ArticleRAMExecution20 p.graph p.state ticks ∧
+    (ticks : ℝ) ≤ K * (p.vertices + 100) ^ 10320 *
+      weight 128849018880 (articleMeasure18 p.graph p.state) ∧
+    -- soundness, completeness (as an iff), determinism, single-successor
+```
+
+with `weight A m = 2 ^ (A * √(m * log₂ (m + 2)))` and `articleMeasure18` counting the ternary lists after closure. `ArticleRAMExecution20` builds a paid input allocation, an actual halting run of a fixed first-order program on the declared tariffed RAM, and a heap representation of the answer: it is an operational execution, not a bound on an assumed one. The degree 10320 and the coefficient 128849018880 are loose accounting constants, not optimisations; see [MAIN_THEOREM.md](MAIN_THEOREM.md) and [MODEL.md](MODEL.md).
+
+## Checking that the statement is the right one
+
+A machine-checked proof is only as meaningful as its definitions. These are the ones the statement rests on, and they are short enough to read in full:
+
+```lean
+Color      := Fin 3
+Coloring n := Fin n → Color
+Lists n    := Fin n → Color → Prop
+State n    := List (Fin n × Color)        sem s v c := (v, c) ∈ s
+
+Valid G L f := (∀ v, L v (f v)) ∧ (∀ u v, G.Adj u v → f u ≠ f v)
+DiameterAtMostThree G := ∀ u v, ∃ p : G.Walk u v, p.length ≤ 3
+```
+
+`Valid` is exactly list colouring: every vertex takes a colour from its own list, and adjacent vertices differ. The graph carries proofs of `symm` and `irrefl` and is converted to a Mathlib `SimpleGraph`; the diameter hypothesis uses Mathlib's `Walk`. The input is an explicit list of permitted (vertex, colour) pairs, and `Canonical19 p` requires `p.state.length ≤ 3n` and `p.graph.edges.length ≤ n²`, so padding the encoding is not free.
+
+[CORRESPONDENCE.md](CORRESPONDENCE.md) maps each step of the mathematical argument to the modules that carry it.
+
+## Reproducing the verification
+
+Requirements: Lean 4.19.0 with its Lake, Python 3, Git, and the nine pinned dependencies at the revisions in `lake-manifest.json`. Nothing is downloaded by the verifier itself.
+
+```sh
+python3 scripts/verify_integrity.py    # file hashes, before anything is generated
+lake exe cache get                     # Mathlib cache for the pinned commit
+python3 scripts/verify.py              # build, print statements, audit every theorem
+```
+
+`verify.py` checks the toolchain version and the nine dependency commits, re-hashes every source module, rejects proof-hole and kernel-bypass tokens, builds the three main targets, prints their literal Lean statements, and runs `#print axioms` on **all 6,567 theorems** of the union dependency closure. It demands exact name coverage against `verification/EXPECTED_AXIOMS.json` and rejects any axiom outside `propext`, `Classical.choice` and `Quot.sound`. Full command output is written to `verification/generated/`.
+
+For a clean run from a fresh extraction, add `--require-clean`; to point at an isolated toolchain and package snapshot, use `--bin` and `--packages`.
+
+Observed axiom distribution over the 6,567 theorems: 2,688 use all three, 1,317 use `propext` and `Quot.sound`, 1,042 use `propext` alone, 6 use `Quot.sound` alone, and 1,514 depend on no axiom at all. None uses anything further. The three main theorems each use all three.
+
+The audit covers **every** theorem of the closure, which is a strict superset of the 3,194 audited by the earlier baseline: all 3,194 of those names reappear here, with no omissions. The earlier list left out 2,658 theorems that are declared in the same modules, such as structure projections and numbered auxiliary lemmas; the selection rule behind that exclusion could not be reconstructed, so this package audits the whole closure instead.
+
+## What is **not** claimed
+
+1. **Cost model.** The bound is proved for an explicit *tariffed RAM*: each arithmetic operation is charged by operand bit-size, and the instruction set has no arbitrary-function opcode. There is no bit-level or Turing-machine simulation, and no certification of Lean's native compiler.
+2. **Not a pure √n bound.** The exponent keeps the √(N log N) factor.
+3. **Constants.** The polynomial degree and the exponent coefficient are sufficient proof constants, never numerically evaluated or tuned. They say nothing about practical running time.
+4. **Nothing about P versus NP.** This is a worst-case upper bound for one parameterised problem. (Earlier revisions of this development used the namespace `PNPLean`, for historical reasons; it was renamed to avoid the suggestion.)
+5. **No priority or novelty claim.** The comparison above comes from a finite, terminology-sensitive literature search.
+6. **Reference implementation.** A Python reference exists (`d3_raiz.py`, SHA-256 `95b53a150296f8840222c2ec44e7bf0dfe88bfef75b15a638437af11a2f55def`) but is **not** proved equivalent to the formalised program. The verified object is the Lean program.
+7. **C65-G.** The generalized forbidden-pair variant is not asserted here.
+8. **Status of ETH.** The lower bound cited above is conditional on ETH, which was challenged in October 2026 by claimed 2^o(n) algorithms for 3-SAT; those claims were still unreviewed in December 2026. The Satisfiability Hypothesis of arXiv:2611.02650 would support a comparable bound.
+
+[LIMITATIONS.md](LIMITATIONS.md) states the scope in full.
+
+## Provenance
+
+The Lean sources were developed with AI assistance and verified by the Lean 4 kernel. Kernel acceptance establishes that the proofs are correct relative to the stated definitions; it establishes neither that the definitions are the intended ones — read them above — nor novelty, nor suitability for publication. **This work has not been peer reviewed.** Reports of errors, and of prior art, are welcome as issues.
+
+The namespace was renamed from `PNPLean` to `SmallDiameterColoring` by a mechanical, token-level substitution. After the rename the dependency closure was rebuilt from an empty own build cache and the axiom audit was repeated; every theorem's axiom set was compared with its pre-rename value and found identical. The hash manifests were regenerated accordingly.
+
+## Licence
+
+Lean sources and scripts: Apache License 2.0, see [LICENSE](LICENSE), chosen for compatibility with Mathlib. Prose and LaTeX under `article/`: CC BY 4.0, see [article/LICENSE](article/LICENSE). Third-party packages remain under their own licences and are referenced by pinned upstream revisions, not vendored.
+
+## Contents
+
+- [article/C65_REVISED_20.tex](article/C65_REVISED_20.tex) — the paper (authoritative); [article/ARTICLE.md](article/ARTICLE.md) — Markdown rendering of it, for reading on the web.
+- [MAIN_THEOREM.md](MAIN_THEOREM.md) · [MODEL.md](MODEL.md) · [CORRESPONDENCE.md](CORRESPONDENCE.md) · [LIMITATIONS.md](LIMITATIONS.md)
+- [AXIOM_REPORT.md](AXIOM_REPORT.md) · [DEPENDENCIES.md](DEPENDENCIES.md) · [REPRODUCIBILITY.md](REPRODUCIBILITY.md) · [RELATED_WORK.md](RELATED_WORK.md) · [NOTICE.md](NOTICE.md)
+- `verification/` — expected axioms per theorem, source manifest, baseline evidence.
