@@ -3,6 +3,10 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[hidelinks]{hyperref}
+% Dense Lean identifiers leave few break points, so TeX would rather overflow
+% the margin than loosen a line. emergencystretch is only used on the final
+% pass, when the alternative is an overfull box.
+\setlength{\emergencystretch}{3em}
 \theoremstyle{plain}
 \newtheorem{theorem}{Theorem}
 \newtheorem{corollary}[theorem]{Corollary}
@@ -29,10 +33,12 @@
       }
   }
 \ExplSyntaxOff
+% These are lists of declaration names rather than prose, so loose interword
+% spacing is preferable to a name running past the margin.
 \newcommand{\leanref}[1]{%
-  \par\smallskip\noindent{\footnotesize\textsc{Lean.} #1}\par\smallskip}
+  \par\smallskip{\sloppy\footnotesize\noindent\textsc{Lean.} #1\par}\smallskip}
 \newcommand{\leanpartial}[1]{%
-  \par\smallskip\noindent{\footnotesize\textsc{Lean (partial).} #1}\par\smallskip}
+  \par\smallskip{\sloppy\footnotesize\noindent\textsc{Lean (partial).} #1\par}\smallskip}
 \title{List 3-Colouring of Graphs of Diameter Three\\
 in Time $2^{O(\sqrt{n\log n})}$,\\
 Machine-Checked in Lean 4}
