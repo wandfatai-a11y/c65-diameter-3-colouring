@@ -1,4 +1,5 @@
 # List 3-Colouring of diameter-3 graphs in 2^O(√(n log n)), verified in Lean 4
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25268876.svg)](https://doi.org/10.5281/zenodo.25268876)
 
 **Result.** For simple graphs of diameter at most three, with colour lists contained in a set of three colours, List 3-Colouring is decidable — and a colouring reconstructible — in deterministic time
 
@@ -90,6 +91,10 @@ The audit covers every theorem whose name is neither private nor compiler-intern
 The Lean sources were developed with AI assistance and verified by the Lean 4 kernel. Kernel acceptance establishes that the proofs are correct relative to the stated definitions; it establishes neither that the definitions are the intended ones — read them above — nor novelty, nor suitability for publication. **This work has not been peer reviewed.** Reports of errors, and of prior art, are welcome as issues.
 
 The namespace was renamed from `PNPLean` to `SmallDiameterColoring` by a mechanical, token-level substitution. After the rename the dependency closure was rebuilt from an empty own build cache and the axiom audit, then covering 3,194 theorems in 468 modules, was repeated; each of those axiom sets was compared with its pre-rename value and found identical. The other 130 modules were added afterwards with the same substitution and were audited only under the new name. The hash manifests were regenerated accordingly.
+
+## Citing
+
+Archived on Zenodo. Cite the concept DOI [10.5281/zenodo.25268876](https://doi.org/10.5281/zenodo.25268876), which always resolves to the latest version, or the DOI of the exact version you read — [10.5281/zenodo.25268877](https://doi.org/10.5281/zenodo.25268877) for v1.0.1. Citation metadata is in [CITATION.cff](CITATION.cff).
 
 ## Licence
 
