@@ -8,6 +8,14 @@ authors:
   - family-names: Figueira de Ataide
     given-names: Wandson
 repository-code: https://github.com/wandfatai-a11y/c65-diameter-3-colouring
+doi: 10.5281/zenodo.25268876
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25268876
+    description: Concept DOI, always resolving to the latest version.
+  - type: doi
+    value: 10.5281/zenodo.25268877
+    description: DOI of version v1.0.1.
 abstract: >-
   A deterministic algorithm deciding List 3-Colouring on n-vertex simple graphs
   of diameter at most three, and reconstructing a colouring, in time
