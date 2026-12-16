@@ -1,4 +1,5 @@
 {
+  "record_scope": "Historical Windows baseline record, kept as written. It predates the Linux continuous-integration execution and makes no claim about it: for the Linux evidence see verification/PUBLICATION_SCOPE.json, which records run 49694093296 on ubuntu-24.04 as successful.",
   "toolchain": "leanprover/lean4:v4.19.0",
   "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
   "own_modules_in_this_dependency_closure": 598,
@@ -15,8 +16,7 @@
   ],
   "source_hashes_individually_checked": true,
   "baseline_platform": "Windows x64",
-  "linux_ci_execution_claimed": false,
-  "public_package_reproduction_status": "Dedicated standalone statement/axiom query sources executed successfully under the existing cached Windows development project; exact source and axiom correspondence checked. The dependency closure previously passed full baseline kernel compilation. No fresh standalone-package or Linux run is claimed.",
+  "public_package_reproduction_status": "Dedicated standalone statement/axiom query sources executed successfully under the existing cached Windows development project; exact source and axiom correspondence checked. The dependency closure previously passed full baseline kernel compilation. This record itself claims no fresh standalone-package or Linux run; the Linux run is recorded separately in verification/PUBLICATION_SCOPE.json.",
   "baseline_report_sha256": "6b572b7b647c6ea6d368bfaa1d13d05749d98882d150c3836b2d15683ff76162",
   "scope": "Declared tariffed RAM. No full bit-level machine or native Lean compiler certification. No scientific-priority claim. Generalized C65-G is asserted only under its stated hypotheses, in the same machine model.",
   "dedicated_query_exit_codes": {
@@ -38,5 +38,6 @@
     "own_modules": 468,
     "public_theorems_audited": 3194,
     "relation": "strict subset of the current audit"
-  }
+  },
+  "linux_ci_execution_claimed_by_this_record": false
 }

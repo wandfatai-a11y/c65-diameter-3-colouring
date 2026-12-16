@@ -1145,9 +1145,8 @@ complexity inherited from L14. The generalized runtime theorem
 `Gain.c65g_time_bound` and the identity transfer
 `c65_identity_time_bound22` are themselves inside the audited closure, so
 **the machine-checked results of this paper are
-Theorem [compiled** for ordinary list 3-colouring and its analogue for
-C65-G under the strong-shadow hypothesis](#thm:compiled** for ordinary list 3-colouring and its analogue for
-C65-G under the strong-shadow hypothesis), in both cases in the cost model of
+Theorem [3](#thm:compiled) for ordinary list 3-colouring and its analogue for
+C65-G under the strong-shadow hypothesis**, in both cases in the cost model of
 Section [10](#sec:model) and without the binary certification of L14.
 
 ### Proof holes and axioms
