@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: >-
+  List 3-Colouring of Graphs of Diameter Three in Time
+  2^O(sqrt(n log n)), Machine-Checked in Lean 4
+message: If you refer to this work, please cite it as below.
+type: software
+authors:
+  - family-names: Figueira de Ataide
+    given-names: Wandson
+repository-code: https://github.com/wandfatai-a11y/c65-diameter-3-colouring
+abstract: >-
+  A deterministic algorithm deciding List 3-Colouring on n-vertex simple graphs
+  of diameter at most three, and reconstructing a colouring, in time
+  poly(n) * 2^O(sqrt(N log N)), where N counts the vertices whose list still has
+  three colours after unit propagation. The algorithm, its soundness, its
+  completeness and its running-time bound are formalised in Lean 4 and accepted
+  by the Lean kernel, with no sorry and no project-specific axiom. The bound is
+  proved for an explicitly defined tariffed RAM; it carries no bit-level or
+  Turing-machine certification. The proofs and the formalisation were produced
+  with AI assistance; kernel acceptance establishes correctness relative to the
+  stated definitions, and neither novelty nor peer review is claimed.
+keywords:
+  - graph colouring
+  - list 3-colouring
+  - bounded diameter
+  - subexponential algorithms
+  - Lean 4
+  - formal verification
+license: Apache-2.0
+version: 1.0.0
+date-released: '2026-12-16'

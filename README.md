@@ -97,7 +97,8 @@ Lean sources and scripts: Apache License 2.0, see [LICENSE](LICENSE), chosen for
 
 ## Contents
 
-- [article/C65_REVISED_20.tex](article/C65_REVISED_20.tex) — the paper (authoritative); [article/ARTICLE.md](article/ARTICLE.md) — Markdown rendering of it, for reading on the web.
+- [article/C65_REVISED_20.pdf](article/C65_REVISED_20.pdf) — the paper as compiled by CI, 20 pages.
+- [article/C65_REVISED_20.tex](article/C65_REVISED_20.tex) — its LaTeX source (authoritative); [article/ARTICLE.md](article/ARTICLE.md) — Markdown rendering of it, for reading on the web.
 - [MAIN_THEOREM.md](MAIN_THEOREM.md) · [MODEL.md](MODEL.md) · [CORRESPONDENCE.md](CORRESPONDENCE.md) · [LIMITATIONS.md](LIMITATIONS.md)
 - [AXIOM_REPORT.md](AXIOM_REPORT.md) · [DEPENDENCIES.md](DEPENDENCIES.md) · [REPRODUCIBILITY.md](REPRODUCIBILITY.md) · [RELATED_WORK.md](RELATED_WORK.md) · [NOTICE.md](NOTICE.md)
 - `verification/` — expected axioms per theorem, source manifest, baseline evidence.
