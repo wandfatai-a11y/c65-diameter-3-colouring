@@ -1,0 +1,24 @@
+name: C65 package integrity
+
+# Cheap check that runs on every push: it re-hashes all 629 files of the
+# package against SHA256SUMS.txt and SOURCE_MANIFEST.json. It proves nothing
+# about the proofs, which is lean.yml's job, but it catches a manifest that was
+# not regenerated after an edit, including edits lean.yml deliberately skips.
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Re-hash every file of the package
+        run: python3 scripts/verify_integrity.py

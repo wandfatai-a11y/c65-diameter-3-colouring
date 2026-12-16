@@ -2,7 +2,22 @@ name: C65 Lean verification
 
 on:
   workflow_dispatch:
+  # Only the inputs the verification actually consumes trigger it. A change to
+  # prose, to the article or to SHA256SUMS.txt alone cannot alter a Lean proof,
+  # and the job costs over an hour of runner time, so it is not run for those.
+  # integrity.yml re-hashes the whole package on every push regardless.
   push:
+    paths:
+      - 'SmallDiameterColoring/**'
+      - 'ReleaseAxioms.lean'
+      - 'ReleaseStatements.lean'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+      - 'lean-toolchain'
+      - 'scripts/**'
+      - 'verification/EXPECTED_AXIOMS.json'
+      - 'verification/SOURCE_MANIFEST.json'
+      - '.github/workflows/lean.yml'
   pull_request:
 
 permissions:
