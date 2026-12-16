@@ -10,7 +10,24 @@
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
 \newcommand{\PsiF}{\Psi}
-\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+% Lean identifiers are long and unbreakable, which overflowed the margin by up
+% to 175pt. This typesets them verbatim as before, but permits a line break
+% after each dot and underscore, so long names wrap at their own separators.
+\ExplSyntaxOn
+\NewDocumentCommand { \code } { m }
+  { \texttt { \c65code_split:o { \tl_to_str:n {#1} } } }
+\cs_new_protected:Npn \c65code_split:n #1
+  {
+    \str_map_inline:nn {#1}
+      {
+        ##1
+        \str_case:nnF {##1}
+          { {.} { \allowbreak } {_} { \allowbreak } }
+          { }
+      }
+  }
+\cs_generate_variant:Nn \c65code_split:n { o }
+\ExplSyntaxOff
 \newcommand{\leanref}[1]{%
   \par\smallskip\noindent{\footnotesize\textsc{Lean.} #1}\par\smallskip}
 \newcommand{\leanpartial}[1]{%
