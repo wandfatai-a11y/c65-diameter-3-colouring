@@ -13,6 +13,11 @@
 | Uniform total price including discarded candidates | `C65OrdinaryControlRuntimeCosts20.solve_price_global_bound20`, `C65OrdinaryControlArticleCosts20.article_price_full_events20` |
 | Paid input and heap simulation | `C65InputBounds20`, `InputBuild15`, `HeapControl14.eval_pointer_execution`, `C65OrdinaryRAMCosts20.article_initialized_RAM_bound20` |
 | One-time global overhead absorption | `C65FullEnvelopeOverhead20.full_run_absorption20` |
-| Final deterministic operational theorem | `SmallDiameterColoring.D3C65.c65_time_bound` |
+| Final deterministic operational theorem, ordinary | `SmallDiameterColoring.D3C65.c65_time_bound` (`C65TimeBound20`) |
+| Strong shadow of a binary forbidden-pair instance | `Gain.strongShadow`, `Gain.completePermutations_exact` (`C65Gain17`) |
+| Generalized runtime theorem, C65-G | `SmallDiameterColoring.D3C65.Gain.c65g_time_bound` (`C65GainTimeBound21`) |
+| Identity transfer: ordinary solved through C65-G | `SmallDiameterColoring.D3C65.c65_identity_time_bound22`, `Identity22.solve22`, `Identity22.RAMExecution22` (`C65IdentityTimeBound22`); `transformed_measure22` (`C65IdentitySemantics22`) |
 
 The English article states the fixed constants and full final composition. The standalone statement query prints the literal central types; the source manifest gives every transitive own-module hash. Source-level event bounds and operational execution theorems are deliberately listed separately.
+
+The three runtime theorems share the weight coefficient `128849018880` and differ only in the polynomial degree: 10320 for the direct ordinary proof, 5220 for C65-G and for the identity transfer. The ordinary bound therefore has two independent machine-checked proofs in this package.

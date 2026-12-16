@@ -6,7 +6,7 @@
 
 where *n* is the number of vertices and *N* the number of vertices whose list still contains three colours after unit propagation. The algorithm, its soundness, its completeness and the running-time bound are **formalised and machine-checked in Lean 4** (Lean 4.19.0, Mathlib), with no `sorry` and no project-specific axiom.
 
-**Context.** For diameter 3 the previously published upper bounds are 2^O((n log n)^(2/3)) (Dębski, Piecyk and Rzążewski, ESA 2021) and 2^(O(n^(2/3−ε))) for ε < 1/33 (Groenland, Koerts and Spirkl, WG 2026). Mertzios and Spirakis (*Algorithmica* 74(1):385–414, 2016) give an NP-hardness reduction of quadratic size, so that under ETH no 2^(o(√n)) algorithm exists. The bound proved here therefore lies a √log factor above that barrier. See [RELATED_WORK.md](RELATED_WORK.md), and item 8 of the caveats below on the status of ETH.
+**Context.** For diameter 3 the previously published upper bounds are 2^O((n log n)^(2/3)) (Dębski, Piecyk and Rzążewski, ESA 2021) and 2^(O(n^(2/3−ε))) for ε < 1/33 (Groenland, Koerts and Spirkl, WG 2026). Mertzios and Spirakis (*Algorithmica* 74(1):385–414, 2016) give an NP-hardness reduction of quadratic size; their own ETH statement is for diameter 4, and the diameter-3 consequence that no 2^(o(√n)) algorithm exists is stated in that form by Dębski, Piecyk and Rzążewski (ESA 2021, §1). The bound proved here therefore lies a √log factor above that barrier. See [RELATED_WORK.md](RELATED_WORK.md), and item 8 of the caveats below on the status of ETH.
 
 ## The theorem
 
@@ -22,6 +22,17 @@ where *n* is the number of vertices and *N* the number of vertices whose list st
 ```
 
 with `weight A m = 2 ^ (A * √(m * log₂ (m + 2)))` and `articleMeasure18` counting the ternary lists after closure. `ArticleRAMExecution20` builds a paid input allocation, an actual halting run of a fixed first-order program on the declared tariffed RAM, and a heap representation of the answer: it is an operational execution, not a bound on an assumed one. The degree 10320 and the coefficient 128849018880 are loose accounting constants, not optimisations; see [MAIN_THEOREM.md](MAIN_THEOREM.md) and [MODEL.md](MODEL.md).
+
+### Two further theorems
+
+The package carries two more runtime theorems with the same soundness, completeness-as-an-iff, determinism and operational-execution clauses, and the same weight coefficient:
+
+| Theorem | Module | Problem | Degree |
+| --- | --- | --- | --- |
+| `D3C65.Gain.c65g_time_bound` | [`C65GainTimeBound21`](SmallDiameterColoring/C65GainTimeBound21.lean) | binary forbidden-pair CSP whose **strong shadow** has diameter at most three | 5220 |
+| `D3C65.c65_identity_time_bound22` | [`C65IdentityTimeBound22`](SmallDiameterColoring/C65IdentityTimeBound22.lean) | ordinary list 3-colouring, solved *through* the generalized machinery | 5220 |
+
+The second proves the same ordinary statement as `c65_time_bound` — the identical `Valid G.graph (sem s)` — by a different route, so the ordinary bound has two independent machine-checked proofs here, the indirect one with the smaller polynomial degree. All three are built and audited by `scripts/verify.py`, which aborts if any of them is missing from the axiom audit.
 
 ## Checking that the statement is the right one
 
@@ -54,6 +65,8 @@ python3 scripts/verify.py              # build, print statements, audit every th
 `verify.py` checks the toolchain version and the nine dependency commits, re-hashes every source module, rejects proof-hole and kernel-bypass tokens, builds the three main targets, prints their literal Lean statements, and runs `#print axioms` on **all 6,567 theorems** of the union dependency closure. It demands exact name coverage against `verification/EXPECTED_AXIOMS.json` and rejects any axiom outside `propext`, `Classical.choice` and `Quot.sound`. Full command output is written to `verification/generated/`.
 
 For a clean run from a fresh extraction, add `--require-clean`; to point at an isolated toolchain and package snapshot, use `--bin` and `--packages`.
+
+**Independently executed.** Run [49694093296](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/actions/runs/49694093296) ran the whole of `scripts/verify.py` on `ubuntu-24.04` from a clean clone with no own build cache, and passed: all nine pinned dependency commits matched, the axiom coverage was exact over the 6,567 theorems, and each of the three main theorems reported exactly `propext`, `Classical.choice` and `Quot.sound`. The figures below are therefore reproducible on a machine other than the author's.
 
 Observed axiom distribution over the 6,567 theorems: 2,688 use all three, 1,317 use `propext` and `Quot.sound`, 1,042 use `propext` alone, 6 use `Quot.sound` alone, and 1,514 depend on no axiom at all. None uses anything further. The three main theorems each use all three.
 

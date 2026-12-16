@@ -11,7 +11,11 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    # Raised from 180 after a measured reference: the whole verification takes about
+    # 26 minutes on a fast desktop with -j 1 and Mathlib prebuilt, but a two-core
+    # hosted runner is several times slower, so 180 left too little margin. The job
+    # only consumes the time it needs; the ceiling is insurance, not a budget.
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
