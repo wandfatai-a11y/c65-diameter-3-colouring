@@ -18,7 +18,7 @@
   "linux_ci_execution_claimed": false,
   "public_package_reproduction_status": "Dedicated standalone statement/axiom query sources executed successfully under the existing cached Windows development project; exact source and axiom correspondence checked. The dependency closure previously passed full baseline kernel compilation. No fresh standalone-package or Linux run is claimed.",
   "baseline_report_sha256": "6b572b7b647c6ea6d368bfaa1d13d05749d98882d150c3836b2d15683ff76162",
-  "scope": "Declared tariffed RAM. No full bit-level machine or native Lean compiler certification. No scientific-priority claim. Generalized C65-G is not asserted by this release.",
+  "scope": "Declared tariffed RAM. No full bit-level machine or native Lean compiler certification. No scientific-priority claim. Generalized C65-G is asserted only under its stated hypotheses, in the same machine model.",
   "dedicated_query_exit_codes": {
     "ReleaseStatements": 0,
     "ReleaseAxioms": 0

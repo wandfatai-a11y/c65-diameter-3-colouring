@@ -69,7 +69,7 @@ disappearing.
 
 The algorithm, its soundness, its completeness, its determinism and its running
 time are formalised in Lean 4 and checked by the Lean kernel. The development
-contains no \code{sorry} and no project-specific axiom: all $6567$
+contains no \code{sorry} and no project-specific axiom: the $6567$ audited
 theorems of the dependency closure depend only on \code{propext},
 \code{Classical.choice} and \code{Quot.sound}. The running-time bound is proved
 for an explicitly defined tariffed RAM in which every scalar operation is
@@ -1194,9 +1194,11 @@ within
 \]
 and is sound, complete and deterministic with respect to the same
 \code{Valid G.graph (sem s)} of Section~\ref{sec:prelim}. The ordinary bound
-therefore has two independent machine-checked proofs in this package: the direct
-one of Theorem~\ref{thm:compiled}, of degree $10320$, and this one through
-C65-G, of degree $5220$.
+therefore has two formal derivations in this package: the direct one of
+Theorem~\ref{thm:compiled}, of degree $10320$, and this one through C65-G, of
+degree $5220$. They are not independent confirmations: $463$ of the $468$
+modules behind the direct theorem also lie in the dependency closure of this
+one, including the shared definitions, analysis and machine model.
 \leanref{\code{c65_identity_time_bound22} (\code{C65IdentityTimeBound22});
 \code{transformed_measure22} (\code{C65IdentitySemantics22});
 \code{Identity22.solve22}, \code{Identity22.program22},
@@ -1210,7 +1212,8 @@ The development is written in Lean~4.19.0~\cite{lean4} against
 Mathlib~\cite{mathlib} at the pinned commit recorded in
 \code{lake-manifest.json}, together with eight further pinned dependencies. The
 union of the dependency closures of the three runtime theorems proved here
-comprises $598$ of our own modules and $6567$ theorems. The first main
+comprises $598$ of our own modules and $6567$ theorems whose names are neither
+private nor compiler-internal. The first main
 statement is
 \begin{verbatim}
 theorem c65_time_bound :
@@ -1249,12 +1252,12 @@ Section~\ref{sec:model} and without the binary certification of L14.
 
 The development contains no \code{sorry}, \code{admit}, \code{axiom},
 \code{opaque}, \code{native_decide}, \code{implemented_by} or \code{extern}, and
-no kernel-bypass directive; the verification script rejects these tokens in all
-source modules. Uses of \code{decide} are ordinary kernel-checked decisions on
+no kernel-bypass directive. The verification script rejects these tokens in all
+source modules, except \code{opaque}, whose absence was checked by a separate
+text search. Uses of \code{decide} are ordinary kernel-checked decisions on
 finite instances.
 
-Running \code{#print axioms} on each of the $6567$ theorems of the closure
-gives:
+Running \code{#print axioms} on each of these $6567$ theorems gives:
 \begin{center}
 \begin{tabular}{rl}
 \hline
@@ -1274,8 +1277,9 @@ These three are exactly the axioms Mathlib itself relies on; there is no
 project-specific axiom. In particular \code{c65_time_bound},
 \code{Gain.c65g_time_bound} and \code{c65_identity_time_bound22} each depend on
 \code{propext}, \code{Classical.choice} and \code{Quot.sound}, and on nothing
-further. The audit covers every theorem of the closure rather than a selected
-subset.
+further. Private and compiler-internal names are not queried individually, but
+the query is transitive, so they are covered wherever an audited theorem depends
+on them.
 
 \subsection{Reproduction}
 
@@ -1288,14 +1292,14 @@ python3 scripts/verify.py
 \end{verbatim}
 The verifier checks the toolchain version and the nine dependency commits,
 re-hashes every source module against the manifest, rejects the forbidden
-tokens, builds the main target, prints the literal statement, and runs the
+tokens, builds the three main targets, prints their literal statements, and runs the
 per-theorem axiom query, requiring exact name coverage against the expected set
 and rejecting any axiom outside the three above. Full command output is written
 to \code{verification/generated/}.
 
-A Linux continuous-integration workflow is supplied as configuration. At the
-time of writing no successful Linux run is claimed, and no PDF compilation of
-this article is claimed.
+The full verifier has been run by continuous integration on Ubuntu 24.04, from a
+clean clone with no build cache of our own, and passed. The run and the commit
+it covers are recorded in \code{verification/PUBLICATION_SCOPE.json}.
 
 \section{Limitations}\label{sec:limits}
 
@@ -1328,11 +1332,10 @@ search, and we would be glad to be corrected.
 \item \textbf{Reference implementation.} A Python reference implementation
 exists but is \emph{not} proved equivalent to the formalised program. The
 verified object is the Lean program alone.
-\item \textbf{The generalized variant.} As recorded in
-Section~\ref{sec:lean}, the main runtime theorem for C65-G lies outside the
-audited closure. Section~\ref{sec:gain} is mathematics with partial formal
-support, and a mathematical specialization does not transfer physical costs for
-free.
+\item \textbf{The generalized variant.} The runtime theorem for C65-G is
+machine-checked under its stated hypotheses, but lemmas G01, G02, G05 and G06 as
+written in Section~\ref{sec:gain} are formalised only in part. In particular the
+diameter of the strong shadow is a hypothesis, not something the program checks.
 \item \textbf{The status of ETH.} The lower bound quoted in Section~1 is
 conditional on ETH, which was challenged in October 2026 by claimed $2^{o(n)}$
 algorithms for 3-SAT; those claims were unreviewed at the time of writing. The

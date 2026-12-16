@@ -20,4 +20,4 @@
 
 The English article states the fixed constants and full final composition. The standalone statement query prints the literal central types; the source manifest gives every transitive own-module hash. Source-level event bounds and operational execution theorems are deliberately listed separately.
 
-The three runtime theorems share the weight coefficient `128849018880` and differ only in the polynomial degree: 10320 for the direct ordinary proof, 5220 for C65-G and for the identity transfer. The ordinary bound therefore has two independent machine-checked proofs in this package.
+The three runtime theorems share the weight coefficient `128849018880` and differ in the program and input class they concern and in the polynomial degree: 10320 for the direct ordinary proof, 5220 for C65-G and for the identity transfer. This is a second formal derivation of the ordinary bound, not an independent confirmation of it: 463 of the 468 modules behind `c65_time_bound` are also in the dependency closure of `c65_identity_time_bound22`, including the shared definitions, analysis and machine model.

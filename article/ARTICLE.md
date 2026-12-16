@@ -29,7 +29,7 @@ disappearing.
 
 The algorithm, its soundness, its completeness, its determinism and its running
 time are formalised in Lean 4 and checked by the Lean kernel. The development
-contains no `sorry` and no project-specific axiom: all $6567$
+contains no `sorry` and no project-specific axiom: the $6567$ audited
 theorems of the dependency closure depend only on `propext`,
 `Classical.choice` and `Quot.sound`. The running-time bound is proved
 for an explicitly defined tariffed RAM in which every scalar operation is
@@ -329,7 +329,10 @@ controlled by two-sided bounds. Writing $q_{18}$, $\Delta_{18}$, $E_{18}$ for
 the instances at $C=32$:
 
 ```
-\log_2(m+2)&\le\ell(m)\le2\log_2(m+2), \ 32 \Psi(m)&\le q_{18}(m)\le128 \Psi(m)\qquad(m>0), \ \tfrac1{4C}&\le\Delta(C,m) \Psi(m)/m, \ \log_2(m+2)/(4C)&\le E(C,m) \Psi(m)/m. 
+\log_2(m+2)\le\ell(m)\le2\log_2(m+2), 
+32 \Psi(m)\le q_{18}(m)\le128 \Psi(m)\qquad(m>0), 
+\tfrac1{4C}\le\Delta(C,m) \Psi(m)/m, 
+\log_2(m+2)/(4C)\le E(C,m) \Psi(m)/m. 
 ```
 
 Inequalities [deltascale](#eq:deltascale) and [Escale](#eq:Escale) are what the recurrence
@@ -838,7 +841,9 @@ to have been evaluated numerically. We now give the composition.
 Fix a canonical input and put
 
 ```
-\begin{aligned} S&=v+e+L+1, &\qquad N&=\mu(\operatorname{saturate}(G,s)), \ E_{\mathrm{v}}&=`articleEvents18`(G,s), &\qquad C_{18}&=1073741824, \ P&=2^{C_{18}\Psi(N)} . \end{aligned}
+S=v+e+L+1, \qquad N=\mu(\operatorname{saturate}(G,s)),
+E_{\mathrm{v}}=`articleEvents18`(G,s), \qquad C_{18}=1073741824,
+P=2^{C_{18}\Psi(N)} .
 ```
 
 Since $N\ge0$ and $\log_2(N+2)\ge0$ we have $\Psi(N)\ge0$ and $P\ge1$. Here $W$
@@ -894,7 +899,8 @@ All factors are nonnegative, so raising to fixed powers and substituting into
 [ram](#eq:ram) yields
 
 ```
-R&\le A_0(v+100)^{10200}(B+1)^{120}(v+100)^{120}P^{120}\ &=A_0(B+1)^{120}(v+100)^{10320} 2^{128849018880 \Psi(N)} ,
+R\le A_0(v+100)^{10200}(B+1)^{120}(v+100)^{120}P^{120}
+=A_0(B+1)^{120}(v+100)^{10320} 2^{128849018880 \Psi(N)} ,
 ```
 
 using $P^{120}=2^{120C_{18}\Psi(N)}$, $120C_{18}=128849018880$ and the degree
@@ -1089,9 +1095,11 @@ K(n+100)^{5220} 2^{128849018880 \Psi(N)}
 
 and is sound, complete and deterministic with respect to the same
 `Valid G.graph (sem s)` of Section [2](#sec:prelim). The ordinary bound
-therefore has two independent machine-checked proofs in this package: the direct
-one of Theorem [3](#thm:compiled), of degree $10320$, and this one through
-C65-G, of degree $5220$.
+therefore has two formal derivations in this package: the direct one of
+Theorem [3](#thm:compiled), of degree $10320$, and this one through C65-G, of
+degree $5220$. They are not independent confirmations: $463$ of the $468$
+modules behind the direct theorem also lie in the dependency closure of this
+one, including the shared definitions, analysis and machine model.
 
 *Lean.* `c65_identity_time_bound22` (`C65IdentityTimeBound22`); `transformed_measure22` (`C65IdentitySemantics22`); `Identity22.solve22`, `Identity22.program22`, `Identity22.RAMExecution22`.
 
@@ -1103,7 +1111,8 @@ The development is written in Lean 4.19.0 [lean4](#lean4) against
 Mathlib [mathlib](#mathlib) at the pinned commit recorded in
 `lake-manifest.json`, together with eight further pinned dependencies. The
 union of the dependency closures of the three runtime theorems proved here
-comprises $598$ of our own modules and $6567$ theorems. The first main
+comprises $598$ of our own modules and $6567$ theorems whose names are neither
+private nor compiler-internal. The first main
 statement is
 
 ```lean
@@ -1145,12 +1154,12 @@ Section [10](#sec:model) and without the binary certification of L14.
 
 The development contains no `sorry`, `admit`, `axiom`,
 `opaque`, `native_decide`, `implemented_by` or `extern`, and
-no kernel-bypass directive; the verification script rejects these tokens in all
-source modules. Uses of `decide` are ordinary kernel-checked decisions on
+no kernel-bypass directive. The verification script rejects these tokens in all
+source modules, except `opaque`, whose absence was checked by a separate
+text search. Uses of `decide` are ordinary kernel-checked decisions on
 finite instances.
 
-Running `#print axioms` on each of the $6567$ theorems of the closure
-gives:
+Running `#print axioms` on each of these $6567$ theorems gives:
 
 | Theorems | Axioms used |
 |—|—|
@@ -1165,8 +1174,9 @@ These three are exactly the axioms Mathlib itself relies on; there is no
 project-specific axiom. In particular `c65_time_bound`,
 `Gain.c65g_time_bound` and `c65_identity_time_bound22` each depend on
 `propext`, `Classical.choice` and `Quot.sound`, and on nothing
-further. The audit covers every theorem of the closure rather than a selected
-subset.
+further. Private and compiler-internal names are not queried individually, but
+the query is transitive, so they are covered wherever an audited theorem depends
+on them.
 
 ### Reproduction
 
@@ -1181,14 +1191,14 @@ python3 scripts/verify.py
 
 The verifier checks the toolchain version and the nine dependency commits,
 re-hashes every source module against the manifest, rejects the forbidden
-tokens, builds the main target, prints the literal statement, and runs the
+tokens, builds the three main targets, prints their literal statements, and runs the
 per-theorem axiom query, requiring exact name coverage against the expected set
 and rejecting any axiom outside the three above. Full command output is written
 to `verification/generated/`.
 
-A Linux continuous-integration workflow is supplied as configuration. At the
-time of writing no successful Linux run is claimed, and no PDF compilation of
-this article is claimed.
+The full verifier has been run by continuous integration on Ubuntu 24.04, from a
+clean clone with no build cache of our own, and passed. The run and the commit
+it covers are recorded in `verification/PUBLICATION_SCOPE.json`.
 
 ## 14. Limitations <a id="sec:limits"></a>
 
@@ -1220,11 +1230,10 @@ search, and we would be glad to be corrected.
 - **Reference implementation.** A Python reference implementation
 exists but is **not** proved equivalent to the formalised program. The
 verified object is the Lean program alone.
-- **The generalized variant.** As recorded in
-Section [13](#sec:lean), the main runtime theorem for C65-G lies outside the
-audited closure. Section [12](#sec:gain) is mathematics with partial formal
-support, and a mathematical specialization does not transfer physical costs for
-free.
+- **The generalized variant.** The runtime theorem for C65-G is
+machine-checked under its stated hypotheses, but lemmas G01, G02, G05 and G06 as
+written in Section [12](#sec:gain) are formalised only in part. In particular the
+diameter of the strong shadow is a hypothesis, not something the program checks.
 - **The status of ETH.** The lower bound quoted in Section 1 is
 conditional on ETH, which was challenged in October 2026 by claimed $2^{o(n)}$
 algorithms for 3-SAT; those claims were unreviewed at the time of writing. The

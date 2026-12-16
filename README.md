@@ -32,7 +32,7 @@ The package carries two more runtime theorems with the same soundness, completen
 | `D3C65.Gain.c65g_time_bound` | [`C65GainTimeBound21`](SmallDiameterColoring/C65GainTimeBound21.lean) | binary forbidden-pair CSP whose **strong shadow** has diameter at most three | 5220 |
 | `D3C65.c65_identity_time_bound22` | [`C65IdentityTimeBound22`](SmallDiameterColoring/C65IdentityTimeBound22.lean) | ordinary list 3-colouring, solved *through* the generalized machinery | 5220 |
 
-The second proves the same ordinary statement as `c65_time_bound` — the identical `Valid G.graph (sem s)` — by a different route, so the ordinary bound has two independent machine-checked proofs here, the indirect one with the smaller polynomial degree. All three are built and audited by `scripts/verify.py`, which aborts if any of them is missing from the axiom audit.
+The second bounds a different program, `Identity22.solve22`, against the same notion of valid colouring, `Valid G.graph (sem s)`, and has the smaller polynomial degree. This is a second formal derivation of the ordinary bound, not an independent confirmation of it: 463 of the 468 modules behind `c65_time_bound` are also in the dependency closure of `c65_identity_time_bound22`, including the shared definitions, analysis and machine model. All three are built and audited by `scripts/verify.py`, which aborts if any of them is missing from the axiom audit.
 
 ## Checking that the statement is the right one
 
@@ -62,15 +62,15 @@ lake exe cache get                     # Mathlib cache for the pinned commit
 python3 scripts/verify.py              # build, print statements, audit every theorem
 ```
 
-`verify.py` checks the toolchain version and the nine dependency commits, re-hashes every source module, rejects proof-hole and kernel-bypass tokens, builds the three main targets, prints their literal Lean statements, and runs `#print axioms` on **all 6,567 theorems** of the union dependency closure. It demands exact name coverage against `verification/EXPECTED_AXIOMS.json` and rejects any axiom outside `propext`, `Classical.choice` and `Quot.sound`. Full command output is written to `verification/generated/`.
+`verify.py` checks the toolchain version and the nine dependency commits, re-hashes every source module, rejects proof-hole and kernel-bypass tokens, builds the three main targets, prints their literal Lean statements, and runs `#print axioms` on **6,567 theorems** of the union dependency closure: every theorem whose name is neither private nor compiler-internal. It demands exact name coverage against `verification/EXPECTED_AXIOMS.json` and rejects any axiom outside `propext`, `Classical.choice` and `Quot.sound`. Full command output is written to `verification/generated/`.
 
 For a clean run from a fresh extraction, add `--require-clean`; to point at an isolated toolchain and package snapshot, use `--bin` and `--packages`.
 
-**Independently executed.** Run [49694093296](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/actions/runs/49694093296) ran the whole of `scripts/verify.py` on `ubuntu-24.04` from a clean clone with no own build cache, and passed: all nine pinned dependency commits matched, the axiom coverage was exact over the 6,567 theorems, and each of the three main theorems reported exactly `propext`, `Classical.choice` and `Quot.sound`. The figures below are therefore reproducible on a machine other than the author's.
+**Executed on a clean Linux runner.** Run [49694093296](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/actions/runs/49694093296) ran the whole of `scripts/verify.py` on `ubuntu-24.04` from a clean clone with no own build cache, and passed: all nine pinned dependency commits matched, the axiom coverage was exact over the 6,567 theorems, and each of the three main theorems reported exactly `propext`, `Classical.choice` and `Quot.sound`. This reproduces the figures below on a machine other than the author's; it is not a third-party review.
 
 Observed axiom distribution over the 6,567 theorems: 2,688 use all three, 1,317 use `propext` and `Quot.sound`, 1,042 use `propext` alone, 6 use `Quot.sound` alone, and 1,514 depend on no axiom at all. None uses anything further. The three main theorems each use all three.
 
-The audit covers **every** theorem of the closure, which is a strict superset of the 3,194 audited by the earlier baseline: all 3,194 of those names reappear here, with no omissions. The earlier list left out 2,658 theorems that are declared in the same modules, such as structure projections and numbered auxiliary lemmas; the selection rule behind that exclusion could not be reconstructed, so this package audits the whole closure instead.
+The audit covers every theorem whose name is neither private nor compiler-internal. Excluded names are still checked wherever an audited theorem depends on them, because `#print axioms` is transitive. The list is a strict superset of the 3,194 audited by the earlier baseline: all 3,194 of those names reappear here, with no omissions. The earlier list left out 2,658 theorems that are declared in the same modules, such as structure projections and numbered auxiliary lemmas; the selection rule behind that exclusion could not be reconstructed, so this package applies the rule just stated instead.
 
 ## What is **not** claimed
 
@@ -80,7 +80,7 @@ The audit covers **every** theorem of the closure, which is a strict superset of
 4. **Nothing about P versus NP.** This is a worst-case upper bound for one parameterised problem. (Earlier revisions of this development used the namespace `PNPLean`, for historical reasons; it was renamed to avoid the suggestion.)
 5. **No priority or novelty claim.** The comparison above comes from a finite, terminology-sensitive literature search.
 6. **Reference implementation.** A Python reference exists (`d3_raiz.py`, SHA-256 `95b53a150296f8840222c2ec44e7bf0dfe88bfef75b15a638437af11a2f55def`) but is **not** proved equivalent to the formalised program. The verified object is the Lean program.
-7. **C65-G.** The generalized forbidden-pair variant is not asserted here.
+7. **C65-G.** The generalized theorem is asserted only under its stated hypotheses (canonical input, strong shadow of diameter at most three) and in the same tariffed RAM.
 8. **Status of ETH.** The lower bound cited above is conditional on ETH, which was challenged in October 2026 by claimed 2^o(n) algorithms for 3-SAT; those claims were still unreviewed in December 2026. The Satisfiability Hypothesis of arXiv:2611.02650 would support a comparable bound.
 
 [LIMITATIONS.md](LIMITATIONS.md) states the scope in full.
@@ -89,7 +89,7 @@ The audit covers **every** theorem of the closure, which is a strict superset of
 
 The Lean sources were developed with AI assistance and verified by the Lean 4 kernel. Kernel acceptance establishes that the proofs are correct relative to the stated definitions; it establishes neither that the definitions are the intended ones — read them above — nor novelty, nor suitability for publication. **This work has not been peer reviewed.** Reports of errors, and of prior art, are welcome as issues.
 
-The namespace was renamed from `PNPLean` to `SmallDiameterColoring` by a mechanical, token-level substitution. After the rename the dependency closure was rebuilt from an empty own build cache and the axiom audit was repeated; every theorem's axiom set was compared with its pre-rename value and found identical. The hash manifests were regenerated accordingly.
+The namespace was renamed from `PNPLean` to `SmallDiameterColoring` by a mechanical, token-level substitution. After the rename the dependency closure was rebuilt from an empty own build cache and the axiom audit, then covering 3,194 theorems in 468 modules, was repeated; each of those axiom sets was compared with its pre-rename value and found identical. The other 130 modules were added afterwards with the same substitution and were audited only under the new name. The hash manifests were regenerated accordingly.
 
 ## Licence
 

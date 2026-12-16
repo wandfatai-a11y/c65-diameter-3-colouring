@@ -20,4 +20,4 @@ General correspondence colouring is relevant terminology, but a planar diameter-
 
 ETH lower bounds require their exact class and parameter hypotheses; they neither prove pure square-root optimality nor contradict a square-root-log bound. No P-versus-NP or optimality conclusion is asserted. [Mertzios–Spirakis primary manuscript](https://durham-repository.worktribe.com/OutputFile/1677836).
 
-The generalized C65-G operational theorem is not asserted by this independent C65 package. Published comparators, verified C65, textual exponent comparison and candidate originality questions are separate statements.
+The generalized C65-G operational theorem is included in this package under its own hypotheses; no comparison with the literature on that generalized problem is made. Published comparators, verified C65, textual exponent comparison and candidate originality questions are separate statements.

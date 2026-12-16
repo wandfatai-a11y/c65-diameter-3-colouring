@@ -10,7 +10,7 @@ This package now carries three machine-checked runtime theorems, all built by `s
 | `D3C65.Gain.c65g_time_bound` | `C65GainTimeBound21` | binary CSP whose strong shadow has diameter at most three | 5220 |
 | `D3C65.c65_identity_time_bound22` | `C65IdentityTimeBound22` | ordinary list 3-colouring, routed through the generalized machinery | 5220 |
 
-All three carry the same weight coefficient `128849018880` on `weight A m = 2 ^ (A * sqrt (m * log2 (m+2)))`, the same soundness, completeness-as-an-iff and determinism clauses, and an operational RAM execution rather than a bound on an assumed one. The ordinary bound therefore has two independent proofs here.
+All three carry the same weight coefficient `128849018880` on `weight A m = 2 ^ (A * sqrt (m * log2 (m+2)))`, the same soundness, completeness-as-an-iff and determinism clauses, and an operational RAM execution rather than a bound on an assumed one. This is a second formal derivation of the ordinary bound, not an independent confirmation of it: 463 of the 468 modules behind `c65_time_bound` are also in the dependency closure of `c65_identity_time_bound22`, including the shared definitions, analysis and machine model.
 
 There exists an absolute real K>0 such that every `Solver18.Problem18 p` satisfying `Ordinary19.Canonical19 p` and `DiameterAtMostThree (simpleOf p.graph)` has a natural total charge `ticks` with `OrdinaryControl20.ArticleRAMExecution20 p.graph p.state ticks` and
 
