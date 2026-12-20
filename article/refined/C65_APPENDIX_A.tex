@@ -1,0 +1,1087 @@
+\appendix
+\section{Quantitative proofs and formal certification}\label{sec:certification}
+\subsection{Problem, representation and measure}\label{sec:prelim}
+
+\subsubsection{The problem, as formalised}
+
+The following are the definitions on which Theorem~\ref{thm:main} rests.
+The displays use ASCII approximations of the logical symbols in the Lean sources.
+Colours are $D=\{0,1,2\}$, which is a relabelling of $\{1,2,3\}$ in the
+original manuscript. A list assignment is a predicate and a colouring a total
+function:
+\begin{verbatim}
+abbrev Color      := Fin 3
+abbrev Coloring n := Fin n -> Color
+abbrev Lists n    := Fin n -> Color -> Prop
+\end{verbatim}
+A graph is a symmetric irreflexive relation, so loops and directed artefacts are
+excluded by construction:
+\begin{verbatim}
+structure Graph (n : Nat) where
+  Adj    : Fin n -> Fin n -> Prop
+  symm   : forall {u v}, Adj u v -> Adj v u
+  irrefl : forall u, not (Adj u u)
+\end{verbatim}
+Validity is exactly list colouring: each vertex takes a colour from its own list,
+and adjacent vertices differ.
+\begin{verbatim}
+def Valid (G : Graph n) (L : Lists n) (f : Coloring n) : Prop :=
+  (forall v, L v (f v)) and (forall u v, G.Adj u v -> f u != f v)
+\end{verbatim}
+The diameter hypothesis is Mathlib's walk predicate on the induced
+\code{SimpleGraph}, not a derived numerical quantity:
+\begin{verbatim}
+def DiameterAtMostThree (G : SimpleGraph a) : Prop :=
+  forall u v, exists p : G.Walk u v, p.length <= 3
+\end{verbatim}
+
+Nothing in these definitions refers to the algorithm, to a cost model, or to a
+colouring assumed to exist. In particular \code{Valid} quantifies over all
+adjacent pairs, so a program that colours only part of the graph cannot satisfy
+the soundness statement, and the completeness statement is an equivalence, so a
+program that always rejects cannot satisfy it either.
+
+A vertex is \emph{ternary}, \emph{binary} or a \emph{singleton} when its list
+has three, two or one elements. ``Binary'' never means a deleted vertex. All
+statements concern deterministic worst-case decision and reconstruction; an
+unsatisfiable instance requires exhausting every necessary branch. No claim is
+made about counting solutions.
+
+\subsubsection{Representation}
+
+Lists are given explicitly as a list of permitted pairs, with
+$\code{sem}\,s\,v\,c=((v,c)\in s)$ for
+$\code{State}\,n=\code{List}(\code{Fin}\,n\times\code{Color})$.
+Writing $v$ for the number of vertices, $e$ for the number of physical edge
+entries and $L$ for the number of physical list entries, a representation is
+\emph{canonical} when
+\begin{verbatim}
+def Canonical19 (p : Problem18) : Prop :=
+  p.state.length <= 3 * p.vertices and
+  p.graph.edges.length <= p.vertices * p.vertices
+\end{verbatim}
+Occurrences are charged individually, duplicates included: the cost proofs do
+not silently deduplicate the input. We write $S=v+e+L+1$ for the
+\emph{structural size}; $S$ is not a byte or bit length, and the encoded input
+weight $W=\code{inputWeight15}(\code{graphInputValue15}(G,s))$ is a separate
+quantity, bounded and paid for separately in Section~\ref{sec:composition}. The
+header $v$ is a binary natural, not a unary field, so padding the header cannot
+buy time. No inequality $S\le W$ is inferred from the coincidence of weight
+bounds for different encodings, and the main runtime theorem is not extended to
+$L>3v$ or $e>v^2$ by the input-weight lemma alone.
+
+The manuscript on which this account is based measures in the encoded input
+length $n$, whereas the compiled theorem is stated in $v$ under
+\code{Canonical19}. Appendix~\ref{sec:binary-appendix} fixes the bit encoding
+and writes its length as $L$ locally, distinct from the physical list-entry
+count $L$ in this section. The diameter promise yields $v\le L+1$ through
+distinct physical records witnessing the edges of a spanning tree. The
+canonical length bounds also give $L\le\mathrm{poly}(v+1)$. The appendix
+charges the parser and gives separate sufficient degrees in the binary model.
+The degree $10320$ in Theorem~\ref{thm:compiled} is the ordinary RAM degree.
+
+\subsubsection{The measure and the potential}
+
+Unit propagation (``closure'') repeatedly deletes from a list any colour that is
+forced elsewhere by a singleton neighbour. Put
+\[
+  N=\mu(\operatorname{saturate}(G,s)),
+\]
+the number of ternary vertices after closure, which is \code{articleMeasure18}.
+The analysis runs on
+\begin{verbatim}
+def logTwo (m : Real) : Real := Real.log (m+2) / Real.log 2
+def psi    (m : Real) : Real := Real.sqrt (m * logTwo m)
+def weight (A m : Real) : Real := (2 : Real) ^ (A * psi m)
+\end{verbatim}
+so that $\PsiF(m)=\sqrt{m\log_2(m+2)}$ and $W_A(m)=2^{A\PsiF(m)}$. The shape
+$\sqrt{m\log m}$ is what the branching rules of Section~\ref{sec:prelimrules}
+can sustain; Section~\ref{sec:limits} explains why the logarithm is not an
+artefact of slack in the accounting.
+
+\subsection{Parameters}\label{sec:param}
+
+The analysis is carried out with real quantities, but the program computes
+integers. We give both, and the certificates relating them. Let $m$ be the
+number of ternary vertices of the current state. The manuscript uses
+\[
+  \ell=\log_2(m+2),\qquad q=C\sqrt{m\ell},\qquad
+  \Delta=\lceil m/q\rceil,\qquad E=\lceil c_0m\ell/q\rceil
+\]
+with $C$ a sufficiently large absolute constant and $c_0\ge1$ fixed. The
+implementation fixes $C=32$ and $c_0=1$, and replaces these by integer
+expressions:
+\begin{verbatim}
+def ell (m : Nat) : Nat := Nat.log2 (m+2) + 1
+def q (C m : Nat) : Nat := C * (Nat.sqrt (m * ell m) + 1)
+def delta (C m : Nat) : Nat := m ceildiv q C m
+def longThreshold (C m : Nat) : Nat := (m * ell m) ceildiv q C m
+def cutoff (m P Q : Nat) : Nat := (P * Q) / (8 * m)
+def rate (m P Q : Nat) : Rat := (cutoff m P Q : Rat) / P
+def constantC18 : Nat := 32
+\end{verbatim}
+Here \code{ceildiv} is Lean's $\lceil\cdot/\cdot\rceil$ on naturals. None of
+these is asserted to be \emph{equal} to its real counterpart; the rounding is
+controlled by two-sided bounds. Writing $q_{18}$, $\Delta_{18}$, $E_{18}$ for
+the instances at $C=32$:
+\begin{align}
+  \log_2(m+2)&\le\ell(m)\le2\log_2(m+2), \label{eq:ell}\\
+  32\,\PsiF(m)&\le q_{18}(m)\le128\,\PsiF(m)\qquad(m>0), \label{eq:q}\\
+  \tfrac1{4C}&\le\Delta(C,m)\,\PsiF(m)/m, \label{eq:deltascale}\\
+  \log_2(m+2)/(4C)&\le E(C,m)\,\PsiF(m)/m. \label{eq:Escale}
+\end{align}
+Inequalities~\eqref{eq:deltascale} and~\eqref{eq:Escale} are what the recurrence
+of Section~\ref{sec:recurrence} consumes: the first says a $\Delta$-loss buys a
+constant amount of potential, the second that an $E$-loss buys a logarithmic
+amount.
+\leanref{\code{C65Parameters17.ell}, \code{.q}, \code{.delta},
+\code{.longThreshold}, \code{.cutoff}, \code{.rate};
+\code{C65Quantitative18.constantC18}, \code{.q18}, \code{.delta18},
+\code{.longThreshold18}. Bounds: \code{logTwo_le_ell},
+\code{ell_le_twice_logTwo}, \code{q_real_bounds}, \code{q18_real_bounds},
+\code{delta_potential_scale}, \code{long_potential_scale}, with rounding
+controlled by \code{ceil_cover} and \code{ceil_upper}.}
+
+The parameters are certified \emph{simultaneously} rather than independently,
+which matters because the rules of Section~\ref{sec:prelimrules} interact
+through them. For $C\ge32$, $q<m/10$ and a prime $P$ with $m<P\le2m$, the
+single theorem \code{simultaneous_parameters} gives at once
+\[
+  0<\ell,\quad 16\le q,\quad \Delta\le E,\quad
+  \tfrac{q}{16m}\le\mathrm{rate}\le\tfrac{q}{8m},\quad
+  \mathrm{rate}\cdot\Delta\le\tfrac14,\quad
+  4\,\mathrm{cutoff}\le q\le16\,\mathrm{cutoff},
+\]
+together with the large-state condition
+$8(1+\Delta^2+6E+6\Delta E)\le m$. The fourth and fifth of these are the
+manuscript's $p=\Theta(q/m)$ and $p\Delta\le1/2$, here tightened to $1/4$; the
+last is the quiet-state counting hypothesis of Lemma~L06. Thresholds are
+recomputed only at recursive-state boundaries, never inside a frozen phase.
+The loss fraction and the global exponent are also concrete:
+\begin{verbatim}
+def phaseFraction18  : Rat  := 1/8192
+def longFraction18   : Rat  := 1/6144
+def globalExponent18 : Real := 1073741824
+\end{verbatim}
+The first is the $\eta$ of Lemma~L11 and must not be confused with the second;
+the third is the exponent $A$ of $W_A$, fixed once and not chosen per instance.
+Below an absolute base threshold, detected by the test $q\ge m/10$, the
+algorithm enumerates directly.
+\leanref{\code{C65Parameters17.simultaneous_parameters};
+\code{C65Quantitative18.phaseFraction18}, \code{.longFraction18},
+\code{.primeValue18}, \code{.sampleRate18};
+\code{C65PhaseEnvelope18.globalExponent18}.}
+
+\subsection{Closure, terminal and the preliminary rules}\label{sec:prelimrules}\label{app:branch}
+
+\begin{lemL}[L01 --- Closure and the binary terminal]
+Propagate a singleton $\{c\}$ by deleting $c$ from the lists of all its
+neighbours; repeat until no deletion is possible, and reject if a list becomes
+empty. Each deletion is forced in every satisfying assignment, so closure
+preserves exactly the set of satisfying assignments, and it terminates because
+there are at most three deletions per vertex. All vertices and edges are kept in
+the ambient graph, singletons and binaries included. In a non-rejected closed
+state, no singleton is adjacent to a ternary vertex.
+
+When $m=0$, encode each binary list by one Boolean variable and each singleton
+by a constant; for every edge and every forbidden simultaneous assignment add
+the corresponding clause of at most two literals, handling constants and empty
+clauses explicitly. The resulting 2-CNF is solved in polynomial time by the elimination
+argument below. It works unchanged for arbitrary binary forbidden-pair constraints. A terminal with $m$ below a fixed absolute constant instead
+enumerates its at most $3^m$ ternary assignments and applies the binary
+terminal.
+\end{lemL}
+
+
+\paragraph{Polynomial decision and reconstruction by elimination.}
+After dropping tautologies and identifying duplicate clauses there are only $O(v^2)$ possible clauses of width at most two, including unit and empty clauses. To eliminate $x$, save the clauses incident with $x$, keep the others, and insert all non-tautological resolvents of a positive and a negative clause on $x$. Each resolvent has width at most two. A model of the original formula satisfies these resolvents. Conversely, given a model of the residual formula, if both truth values of $x$ fail, there are clauses $x\lor A$ and $\neg x\lor B$ whose remaining literals are all false. Their resolvent is false and cannot be tautological, a contradiction. Empty clauses signal failure; unit clauses are covered by taking $A$ or $B$ empty. Canonicalize after each round. Even before canonicalization at most $O(v^4)$ pairs are generated at one round, and there are at most $v$ rounds. Reverse the elimination order, choosing an extending value by testing saved clauses at each step. The resulting assignment reconstructs the lists' colours. This proves polynomial cost in the explicit representation, including repeated or discarded resolvents.
+
+\leanpartial{\code{Exec.saturate_spec} (\code{Executable});
+\code{Gain.close_spec} (\code{C65GainClosure17});
+\code{Gain.terminal_complete}, \code{Gain.terminalSATC_polynomial}
+(\code{C65GainTerminal17}); \code{TwoSAT.solveFullC_polynomial}
+(\code{SATFullSolverCost}).
+\emph{Missing clause:} the manuscript describes the binary terminal via the
+implication graph and its strongly connected components. The certified terminal
+instead reduces to a binary formula and calls \code{TwoSAT.solveFullC}, which
+proceeds by variable elimination and canonicalization. The semantic and
+polynomial conclusions are proved; the SCC algorithm itself is not formalised in
+this closure. Solving the same problem within the same polynomial bound is not
+the same algorithm, and we do not claim it is.}
+
+\begin{lemL}[L02 --- Guarded contraction]
+If two distinct nonadjacent ternary vertices $u,v$ are restricted to equal
+colours, identify them, intersect their lists, retain the union of their
+incident constraints and record the identification. Every solution of the
+restricted instance is represented by exactly one solution of the quotient, and
+conversely by copying the representative's colour. A loop must be checked, and
+in ordinary colouring a loop is contradictory. Every old path projects to a walk
+no longer than itself, so the quotient ambient diameter does not increase, and
+the number of ternaries drops by at least one. A contraction inside an equality
+branch is not an unconditional equivalence of the parent: the other branches
+must be retained.
+\end{lemL}
+
+\leanref{\code{Solver18.equality_trial_complete18},
+\code{.equality_trial_admissible18}, \code{.equality_trial_measure18}
+(\code{C65SolverQuotient18}); \code{Gain.guardedSolutionEquiv},
+\code{Gain.quotient_shadow_diameter} (\code{C65GainQuotient17}).}
+
+\medskip
+At the start of a recursive state, close the lists and put
+$T=\{v:|L_v|=3\}$, $m=|T|$ and $H=G[T]$, writing $d(x)$ for the degree of $x$
+in $H$. The rules below use the parameters of Section~\ref{sec:param}. Their
+eligibility is a single decidable predicate:
+\begin{verbatim}
+def Eligible18 (G : EGraph n) (s : State n) : Choice18 n -> Prop
+  | .b1 v   => delta18 (mu s) <= degreeU G s v
+  | .b2 v   => Ternary s v and longThreshold18 (mu s) <= destCount G s v
+  | .b3 v   => Ternary s v and longThreshold18 (mu s) <= dest3Count G s v
+  | .b4 v z => Ternary s v and Ternary s z and v != z and
+      (if G.graph.Adj v z then delta18 (mu s) else longThreshold18 (mu s))
+        <= b4Count G s v z
+\end{verbatim}
+Note the asymmetry in the last clause: an adjacent pair is eligible at the
+smaller threshold $\Delta$, a nonadjacent pair only at $E$. Section~\ref{sec:gain}
+shows that the generalized rule cannot use the smaller threshold.
+
+\begin{lemL}[L03 --- B1: high ternary neighbourhood]
+If any ambient vertex has at least $\Delta$ neighbours in $T$, branch on each
+colour in its list. The pivot need not itself be ternary, and no condition on
+its own list is needed; a singleton with such a neighbour cannot occur in a
+closed non-rejected state. In each surviving branch the fixed colour removes at
+least one value from every one of those ternary neighbours. Hence there are at
+most three children, each of loss at least $\Delta$.
+\end{lemL}
+
+\leanref{\code{Preliminary18.preliminary_cover18},
+\code{.preliminary_straight_progress18} (\code{C65PreliminaryContracts18});
+\code{.b1_children_budget18} (\code{C65PreliminaryBudgets18});
+\code{Gain.Phase18.b1Gain_progress18} (\code{C65GainPreliminary18}).}
+
+\begin{lemL}[L04 --- B2 and B3: distinct targets through short lists]
+Consider paths of length two (B2) or three (B3) that start at a ternary $v$,
+end at distinct ternary targets, and have all interior vertices binary. Each
+target has a witness path and an initial colour of $v$ such that pinning that
+colour either yields a contradiction or reduces the target's list. For a
+length-two path with interior list $\{a,b\}$, pinning $a$ forces $b$ at the
+interior. For a length-three path with equal interior lists, alternating
+propagation forces both interiors. For different interior lists, write them as
+$\{a,b\}$ and $\{b,c\}$ with $a,b,c$ distinct; pinning $a$ forces $b$ and then
+$c$, and the final ternary loses the last forced colour. Additional edges cannot
+invalidate the deduction: they either preserve it or cause a contradiction.
+
+If at least $E$ distinct targets are available, choose one witness per target.
+By pigeonhole one initial colour serves at least $E/3$ of them. Branch on fixing
+that colour, giving a long child of loss at least $E/3$ unless rejected, against
+deleting it, giving a short child of loss at least one. The two branches cover
+all solutions. One counts \emph{targets}, not paths and not propagations.
+\end{lemL}
+
+\leanref{\code{Collective.collective_branch_contract} (\code{C65Collective17});
+\code{Persistence.phase_branch_coverage} (\code{C65Persistence17});
+\code{Preliminary18.b2_children_budget18}, \code{.b3_children_budget18}
+(\code{C65AsymmetricDispatch18}); \code{Gain.strong_binary_path2_pin},
+\code{.strong_binary_path3_pin} (\code{C65GainPaths17}).}
+
+\begin{lemL}[L05 --- B4: common-neighbour union]
+For distinct $v,s\in T$ define
+\[
+  U(v,s)=N_G\bigl(N_G(v)\cap N_G(s)\bigr)\cap T,
+\]
+the neighbourhood of a set being the union of its members' neighbourhoods. If
+$v,s$ are adjacent and $|U(v,s)|\ge\Delta$, branch over the at most six
+distinct-colour pairs. If they are nonadjacent and $|U(v,s)|\ge E$, also retain
+a single equality branch via L02. In every unequal branch each common neighbour
+loses two distinct colours and so becomes a singleton or causes a contradiction;
+its ternary neighbours in $U(v,s)$ then lose a colour, or have already ceased to
+be ternary. The long losses are therefore $\Delta$ and $E$ respectively, and the
+equality branch loses at least one. List restrictions and branch coverage remain
+exact even when additional edges create contradictions.
+\end{lemL}
+
+\leanref{\code{Preliminary18.Eligible18} (\code{C65Preliminary18});
+\code{.preliminary_cover18}, \code{.preliminary_straight_progress18}
+(\code{C65PreliminaryContracts18}); \code{.b4_nonadjacent_children_budget18}
+(\code{C65AsymmetricDispatch18}).}
+
+\subsection{The quiet phase}\label{sec:quiet}
+
+Call a state \emph{quiet} when no preliminary rule applies. The difficulty is
+that a quiet state may have no high-degree pivot and no short binary-interior
+path, so progress must come from the global geometry forced by diameter three.
+The lemmas of this section depend on the \emph{ambient} diameter and on
+retaining that geometry through list reductions; they do not assume that $H$
+itself has diameter three.
+
+\begin{lemL}[L06 --- Abundance of all-ternary routes]
+Suppose no preliminary rule applies, so all degrees into $T$ are below $\Delta$
+and $|U(v,s)|<E$ for all distinct ternaries (for adjacent pairs use
+$\Delta\le E$). Fix a ternary $v$ and classify a shortest ambient path of length
+at most three to each other ternary. Its interior cannot contain a singleton,
+because each interior of such a path is adjacent to one of the two ternary
+endpoints. The destinations reached by a path of length at most two lying
+entirely in $H$ number $O(1+\Delta^2)$; those reached by B2 or B3 with binary
+interiors number $O(E)$; and each of the two mixed length-three cases, binary
+then ternary or ternary then binary, yields at most $E\Delta$ destinations, by
+applying the B2 bound and the degree bound in either order. Hence at most
+\[
+  O\bigl(m(1+\Delta^2+E+\Delta E)\bigr)
+\]
+ordered pairs are exceptional. For fixed $c_0$ and large $m$ one has
+$\Delta E=O(m/C^2)$, the leading product being $c_0m/C^2$, and the remaining
+terms are likewise bounded by an arbitrarily small fixed fraction of $m$ per
+source once $C$ and then the base threshold are large enough. A positive
+constant fraction of unordered pairs therefore admits a simple length-three path
+entirely in $H$.
+
+For each such pair choose one path by deterministic polynomial search and orient
+it as $v-a-b-w$ with $d(a)\ge d(b)$, breaking ties deterministically. Let
+$\mathcal P$ be this collection, $M=|\mathcal P|=\Omega(m^2)$, and set
+$\lambda(P)=1/d(a)$; in particular $d(a)\ge2$. Endpoint pairs are not
+duplicated. Fix the paths, orientations, degrees and weights for the duration of
+the phase.
+\end{lemL}
+
+\leanref{\code{C65.Geometry17.local_selected_abundance}
+(\code{C65LocalGeometry17}); \code{.selected_endpoint_injective},
+\code{.selected_orientation} (\code{C65Geometry17});
+\code{Parameters18.quantitative18} (\code{C65Quantitative18}).}
+
+\begin{lemL}[L07 --- Polynomial seed family and first moment]
+Label the $m$ ternaries by distinct residues modulo a prime $P$ with
+$m<P\le2m$, which exists by Bertrand's postulate. For large $m$ choose an
+integer $j=\Theta(q)$ with $p=j/P=\Theta(q/m)$ and $p\Delta\le1/2$. Enumerate
+the affine bijections $t\mapsto At+B$ on the prime field with $A\ne0$; the
+sampled set $S$ consists of the vertex labels mapped into the first $j$
+residues. There are $P(P-1)=O(m^2)$ seeds and $|S|\le j$. For uniform seeds each
+label has inclusion probability $p$, and two distinct labels have joint
+inclusion probability $j(j-1)/(P(P-1))\le p^2$.
+
+Mark the path $v-a-b-w$ when $S$ meets $N_H(a)\setminus\{v\}$; excluding $v$ is
+required for the common-neighbour bound of L08. The number $h=d(a)-1$ of
+eligible labels satisfies $d(a)/2\le h\le\Delta$, and inclusion--exclusion
+through order two gives
+\[
+  \tfrac12ph\;\le\;\Pr(P\text{ is marked})\;\le\;ph,
+\]
+the lower bound being at least $ph-\binom h2p^2$ together with $p\Delta\le1/2$.
+The expected marked weight of a path is therefore $\Theta(p)$, and the total
+marked weight $W$ satisfies $\mathbb EW=\Omega(Mp)=\Omega(m^2p)$. These
+expectations are finite averages over an explicitly enumerable family: no random
+oracle and no unknown colouring is involved.
+\end{lemL}
+
+\leanref{\code{bijective_single_count17}, \code{bijective_pair_count17},
+\code{bijective_sample_size17} (\code{C65Affine17});
+\code{marked_inverse_mass_bounds17} (\code{C65Weighted17});
+\code{Parameters18.primeValue18_spec} (\code{C65Quantitative18});
+\code{C65.Parameters17.simultaneous_parameters}. In the sources the rate is
+\code{sampleRate18 m = cutoff18 m / primeValue18 m}, and the hypothesis
+$p\Delta\le1/2$ appears as $\mathrm{rate}\cdot\Delta\le1/4$.}
+
+\begin{lemL}[L08 --- Endpoint loads and the second moment]
+Fix an endpoint $u$ in one role, source or destination, and let $k_u$ be the
+number of paths in that role. For a possible sample label $s$ let $r_s$ be the
+total weight of the paths for which $s$ is eligible, and put
+$Y_u=\sum_sr_s\mathbf1_{s\in S}$; let $X_u$ be the total weight of marked paths
+at $u$ in that role. A marked path is counted once in $X_u$ but may have several
+eligible sampled labels, so $X_u\le Y_u$; and $\sum_sr_s\le k_u$ because each
+path contributes $(d(a)-1)/d(a)\le1$.
+
+For a fixed source $v$ and eligible label $s\ne v$, each first interior $a$ is a
+common neighbour of $v$ and $s$, and each second interior $b$ lies in $U(v,s)$,
+with fewer than $E$ choices. For fixed $b$ there are at most $d(b)$ distinct
+destinations $w$, each path having weight $1/d(a)\le1/d(b)$ by the orientation,
+and no destination is counted twice for this source. Hence $r_s\le E$ in the
+source role. For a fixed destination $w$ and label $s$, each first interior $a$
+lies in $N_H(s)$, giving fewer than $\Delta$ choices, and for fixed $a$ at most
+$d(a)$ sources are possible with total weight at most one; hence $r_s\le\Delta$
+in the destination role.
+
+Expanding the square with the pairwise inclusion bound of L07,
+\[
+  \mathbb E[X_u^2]\le\mathbb E[Y_u^2]\le p^2k_u^2+p\max(E,\Delta)k_u .
+\]
+In each role $k_u\le m$ and $\sum_uk_u=M$. Since $\max(E,\Delta)=O(mp)$, the sum
+of second moments over both roles is $O(mMp^2)=O(m^3p^2)$. Writing $D_u$ for the
+total marked weighted degree in both roles, $(x+y)^2\le2x^2+2y^2$ gives the same
+order for $\mathbb E\sum_uD_u^2$. Independence between paths is never assumed.
+\end{lemL}
+
+\leanref{\code{C65.Geometry17.source_marker_coefficient},
+\code{.destination_eligible_mass_bound} (\code{C65EndpointLoads17});
+\code{affine_weighted_second_moment17} (\code{C65Weighted17});
+\code{endpoint_energy_mean17} (\code{C65SampleEnergy17}).}
+
+\begin{lemL}[L09 --- Deterministic trimming]
+For each seed compute the initial marked weighted degrees and delete every
+marked path incident to a vertex with $D_u>D_0$, where $D_0=Kmp$ for an absolute
+constant $K$. The weight lost is at most
+\[
+  \sum_{u:D_u>D_0}D_u\;\le\;\frac1{D_0}\sum_uD_u^2 ,
+\]
+so the expected loss is $O(m^2p/K)$. Choosing $K$ large enough relative to the
+constant of L07, a seed exists whose retained mass is at least $cm^2p$ for a
+constant $c>0$ and all of whose retained endpoint degrees are at most $D_0$.
+Select the seed maximizing retained mass by exhaustive polynomial enumeration.
+The procedure depends only on the current state, never on the colours of any
+solution. The retained paths and their initial weights are then frozen.
+\end{lemL}
+
+\leanref{\code{trim_loss_square17}, \code{bestSeed_average17}
+(\code{C65Trimming17}); \code{trim_seed_from_moments17}
+(\code{C65SeedSelection17}); \code{concrete_good_sample17}
+(\code{C65GoodSample17}); \code{IntegerWeights18.pure_integer_seed_eq18}
+(\code{C65IntegerWeights18}). The constant is concrete: \code{chooseGoodSeed17}
+instantiates the cutoff as $64\,m\,(j/P)$, so $K=64$.}
+
+\subsection{The macro-phase}\label{sec:macro}
+
+\begin{lemL}[L10 --- Marking creates a binary first interior]
+Enumerate every assignment of admissible colours to $S$, at most $3^{O(q)}$
+choices, and propagate singletons. Every marked first interior $a$ has a sampled
+neighbour in $H$ and therefore loses a colour, unless the branch is rejected.
+Call a retained path \emph{live} while both its original endpoints remain
+ternary. On a live path $a$ cannot be a singleton, being adjacent to $v$, and
+$b$ cannot be a singleton, being adjacent to $w$; hence $a$ is binary and $b$ is
+binary or ternary. If $b$ is ternary the path supplies a B2 target $b$ via $a$;
+if $b$ is binary it supplies a B3 target $w$ via $a,b$.
+
+The transition of the second interior from ternary to binary is a
+\emph{migration of the target}, not a reason to discard the path. During the
+phase use only list restrictions and singleton closure: no contraction or
+deletion that would change the frozen geometry, weights or paths. Retire a path
+only when one of its endpoints ceases to be ternary, or reject the branch on
+contradiction.
+\end{lemL}
+
+\leanref{\code{Persistence.marked_live_route}, \code{.target_migration},
+\code{.target_never_moves_back} (\code{C65Persistence17}).}
+
+\begin{lemL}[L11 --- Surviving mass and distinct targets]
+Fix a constant $\eta<c/(2K)$. Before the total number of lost ternaries reaches
+$\eta m$, counting the losses from the initial sampled pins, the mass of retired
+paths is at most $\eta mD_0$, so at least $(c/2)m^2p$ mass remains live.
+Consequently some source $v$ has outgoing live mass $\Omega(mp)=\Omega(q)$.
+
+At that source, all live paths currently using B2 with the same target $b$ have
+total weight at most one, since at most $d(b)$ distinct original destinations
+occur and each weight is at most $1/d(b)$; and each live path using B3 has its
+own original destination and weight at most one. A vertex may occur as a target
+in both categories, so the load charged to any one target is at most two, and
+there are $\Omega(q)$ distinct targets. Choose one witness per target; by L04
+some colour of the ternary source reduces at least a third of them. Fix it in
+one child, with loss $\Omega(q)$ or a contradiction, or delete it in the other,
+with loss at least one. Every selection is a deterministic polynomial scan of
+the frozen data and the current lists.
+
+Stop the phase as soon as the loss reaches $\eta m$, or a terminal is reached; a
+successful recursive exit has at most $(1-\eta)m$ ternaries. The proof never
+requires guessing which sampled colour assignment is correct.
+\end{lemL}
+
+\leanref{\code{Survival.surviving_mass} (\code{C65Survival17});
+\code{Persistence.migrated_target_load_le_two} (\code{C65TargetLoads17});
+\code{Macro.surviving_phase_progress} (\code{C65PhaseInvariant17});
+\code{Controller18.Certified18.exit_spec} (\code{C65PhaseCoverage18}), whose
+conclusion is literally $\mu(\text{initial})<8192\cdot\mathrm{lost}$, that is
+$\eta=1/8192$.}
+
+\begin{lemL}[L12 --- Counting all phase alternatives]
+Along a fixed sampled assignment the binary decision sequence has length at most
+$m$ and at most $O(m/q)+1$ long moves, including a possible final rejected long
+move. The choice of pivot, colour and tie-breaking is deterministic in each
+state, so a sequence is specified by its length together with the positions of
+its long moves, giving at most
+\[
+  m^{O(1+m/q)}
+\]
+sequences after the absolute small-state convention. This also bounds the number
+of internal nodes up to a polynomial factor, and contradictory sampled
+assignments and branches are included. Hence the number of operations or exits
+generated by the phase, apart from polynomial work per event, has logarithm
+\begin{equation}\label{eq:balance}
+  O\Bigl(q+\bigl(1+\tfrac mq\bigr)\log_2(m+2)\Bigr)=O(\PsiF(m)),
+\end{equation}
+the equality using $q=C\PsiF(m)$, which is~\eqref{eq:q}. Counting only surviving exits would omit real
+work, and no additional polynomial per level is hidden in the count.
+\end{lemL}
+
+\leanref{\code{Controller18.actual_tree_trace_bound18}
+(\code{C65TreeCounting18}); \code{Analysis18.trace_envelope_subexponential18}
+(\code{C65PhaseEnvelope18}); \code{Controller18.forest_coverage18}
+(\code{C65PhaseCoverage18}).}
+
+\medskip
+Equation~\eqref{eq:balance} is where the exponent of Theorem~\ref{thm:main}
+comes from, and it explains the shape of $\PsiF$. The sampled assignments cost
+$q$ in the exponent, while the positions of the long moves cost
+$(m/q)\log_2(m+2)$; balancing the two forces $q=\Theta(\sqrt{m\log_2(m+2)})$,
+and at that value both terms equal $\Theta(\PsiF(m))$. The logarithm inside the
+square root is thus a consequence of having to record \emph{where} the long
+moves occurred, not of slack in the accounting.
+
+\subsection{The recurrence}\label{sec:recurrence}
+
+\begin{lemL}[L13 --- Recurrence closure]
+Put $w(m)=2^{A\PsiF(m)}$ for a sufficiently large fixed $A$. For large $m$,
+elementary monotonicity and finite-difference estimates give
+\[
+  \PsiF(m)-\PsiF(m-1)=\Omega\bigl(\PsiF(m)/m\bigr),\qquad
+  \PsiF(m)-\PsiF(m-t)=\Omega\bigl(t\PsiF(m)/m\bigr)\quad(1\le t\le m/2),
+\]
+using the value at $t=m/2$ when $t>m/2$, together with
+$\PsiF((1-\eta)m)\le\sqrt{1-\eta}\,\PsiF(m)$. By~\eqref{eq:deltascale}
+and~\eqref{eq:Escale}, $\Delta\PsiF(m)/m=\Omega(1)$ and
+$(E/3)\PsiF(m)/m=\Omega(\log(m+2))$, with constants depending on the fixed
+$C,c_0$ and on~\eqref{eq:ell}.
+
+For B1 and ordinary adjacent B4, a constant number of long children of loss
+$\Delta$ is paid for by increasing $A$. For B2, B3 and nonadjacent B4, the
+single unit-loss child leaves slack
+\[
+  1-\frac{w(m-1)}{w(m)}=\Omega\bigl(\PsiF(m)/m\bigr),
+\]
+whereas each of at most six long children of loss at least $E/3$ contributes a
+ratio at most $(m+2)^{-aA}$ for a fixed $a>0$; choose $A$ so that their sum fits
+the slack. All of this concerns sufficiently large $m$, the base case absorbing
+finitely many exceptions.
+
+For the macro-phase, write the number of its recursive exits and internal
+terminals as at most $2^{B\PsiF(m)}$ after absorbing polynomial counting factors
+into the exponent. Each recursive exit has weight at most
+$2^{A\sqrt{1-\eta}\PsiF(m)}$, so choosing
+\[
+  A\bigl(1-\sqrt{1-\eta}\bigr)>B
+\]
+makes the combined weight of exits at most $w(m)$, rejected or directly resolved
+exits being given unit terminal weight. Local work inside a phase, seed and path
+generation included, is at most $\mathrm{poly}(n)2^{B\PsiF(m)}$ and hence at
+most $\mathrm{poly}(n)w(m)$ with the same constants.
+
+Use the tree of \emph{recursive states}, one macro-phase being one expansion,
+assign a weight to every node and apply conservation of weight per level. Every
+nonterminal recursive edge strictly decreases $m$, so there are at most $N+1$
+levels and the total mass over all levels is at most $(N+1)w(N)$. Charge
+polynomial ordinary work and the already bounded macro-phase work at each node
+to its weight; terminal base work is polynomial with a fixed constant factor.
+This gives the total bound $n^{O(1)}2^{O(\PsiF(N))}$, unsatisfiable instances
+included, rather than multiplying a polynomial factor through a recurrence.
+\end{lemL}
+
+\leanref{\code{Analysis.psi_finite_drop} (\code{C65Potential17});
+\code{Analysis18.macro_envelope_conservation18} (\code{C65PhaseEnvelope18});
+\code{Solver18.article_vertex_event_bound18} (\code{C65GlobalBound18});
+\code{Analysis20.full_run_absorption20} (\code{C65FullEnvelopeOverhead20});
+\code{c65_time_bound} (\code{C65TimeBound20}). The choice
+$A(1-\sqrt{1-\eta})>B$ is the theorem
+\code{Analysis18.phase_contraction_slack18}, literally
+$\code{phaseExponent18}+1\le\code{globalExponent18}\cdot(1-\sqrt{1-1/8192})$.}
+
+\subsection{The algorithm}\label{sec:algorithm}
+
+\begin{verbatim}
+Solve(state):
+    close all singleton lists; reject an empty list
+    if no ternaries: solve the binary terminal and lift a witness
+    if m is in the absolute base range: enumerate and use the terminal
+    compute integer-rounded q, Delta, E from current m
+    if any B1, B2, B3, B4 applies:
+        deterministically choose one applicable rule and its witnesses
+        solve every required child until a valid witness is found
+        lift the witness if a quotient was used; otherwise return UNSAT
+    else:
+        construct unique oriented paths and inverse-degree weights
+        enumerate affine seeds and select the best trimmed sample
+        for every assignment to the sample:
+            close lists; discard only a proven contradiction
+            explore the frozen short/long phase until a terminal
+                or a fractional loss; call Solve on recursive exits
+            lift any witness found
+        return UNSAT if all alternatives have been rejected
+\end{verbatim}
+
+The closed executable form of this procedure, as a fixed first-order program
+with explicit queries, propagation, selectors, phase forest, quotient and
+reconstruction frames, is \code{OrdinaryControl20.article_control_closed_execution20};
+its entry point is $9509$ and its return is exactly
+$\code{answerVal20}(\code{articleSolve18}\,G\,s)$.
+
+\subsection{Bit complexity and reconstruction}\label{sec:bits}
+
+\begin{lemL}[L14 --- Bit complexity and reconstruction]
+The input encoding must include lists, all edges and all additional
+constraints, with finite labelled vertices and explicit constant-size tables per
+pair. Graph searches, singleton closure, rule recognition, path selection,
+target counting, the binary terminal and contraction are polynomial per counted
+event. The prime of L07 is found by testing integers between $m$ and $2m$ by
+trial division, which is polynomial in the physical input size. The weights
+$1/d(a)$ may be compared exactly over the common denominator $m!$, of bit length
+$O(m\log(m+2))$; alternatively round each down to the nearest power of two,
+which lies between $1/(2d(a))$ and $1/d(a)$, losing only a constant factor in
+the lower bounds while preserving the upper bounds, with dyadic denominator at
+most $2m$. Integer logarithms, integer square roots and fixed rational constants
+avoid treating real arithmetic as a unit-cost oracle. Store the branch
+restrictions and contraction maps, solve the final binary instance, and lift the
+colour assignment in reverse order, verifying every original list and
+constraint. The number and size of stored states and maps are polynomial per
+event, and reconstructing one witness is polynomial along a path.
+\end{lemL}
+
+\leanpartial{\code{IntegerWeights18.route_exact18}, \code{.mass_binary18}
+(\code{C65IntegerWeights18}); \code{InputBounds20.graph_input_bits_canonical20}
+(\code{C65InputBounds20}); \code{OrdinaryControl20.article_initialized_RAM_bound20}
+(\code{C65OrdinaryRAMCosts20}); \code{c65_time_bound} (\code{C65TimeBound20}).
+\emph{Certification scope.} Priced RAM: formally verified in Lean.
+Binary simulation: conventional mathematical proof.
+Full binary Lean certification: pending.
+See Appendix~\ref{sec:binary-appendix}.
+The SCC implementation and the operational equivalence of the historical
+Python reference remain outside the Lean certificate.}
+
+\subsection{The cost model}\label{sec:model}
+
+The bound of Theorem~\ref{thm:compiled} is a statement about an explicit
+machine, and the choice of machine is part of the claim. The first-order
+operational language has explicit calls, environments and lists, scalar tariffs
+sensitive to binary size, and a memory/reference simulation. The scalar tariff
+is
+\begin{verbatim}
+def scalarCost (op : BinOp) (a b : Nat) : Nat :=
+  1 + (a.size + b.size + (evalOp op a b).size + 1) ^ 3
+\end{verbatim}
+so arithmetic on large numbers is charged cubically in the operand bit sizes and
+nothing is a unit-cost big-integer operation. Lookup, comparison, copying,
+allocation, vertex scans and reconstruction are all charged. Binary header
+operations are charged, and no $O(\log v)$-bit word bound is assumed for
+accumulated counters or for the factorial weights of L14.
+\code{C65CatalogTransport20} pays the catalogue lookup slowdown: preserving a
+return value does not entitle one to preserve time.
+
+Two exclusions deserve emphasis, since they are the usual way such a claim goes
+wrong. No arbitrary Lean function is accepted as a free instruction: there is no
+opcode that evaluates a mathematical function in one step. And the event
+observer used in the analysis is \emph{not} supplied to the executable program;
+the program does not receive, and cannot consult, the quantity that bounds its
+own cost. The real-valued lemmas of the analysis do not make real arithmetic an
+executable instruction: the implementation uses the integer parameters of
+Section~\ref{sec:param}, related to the real quantities by two-sided bounds
+rather than by literal equality.
+
+\subsection{From the event bound to the compiled theorem}\label{sec:composition}
+
+\begin{theorem}[Compiled numerical specialization]\label{thm:compiled}
+There is an absolute $K>0$ such that on canonical physical inputs of diameter at
+most three the deterministic initialized tariffed machine decides and
+reconstructs list 3-colourings within
+\[
+  K(v+100)^{10320}\,2^{128849018880\,\PsiF(N)} .
+\]
+The degree is fixed independently of the input.
+\end{theorem}
+
+This is the compiled Lean theorem \code{c65_time_bound}. The two constants are
+deliberately loose accounting bounds, not optimizations, and neither is claimed
+to have been evaluated numerically. We now give the composition.
+
+Fix a canonical input and put
+\[
+  \begin{aligned}
+    S&=v+e+L+1, &\qquad N&=\mu(\operatorname{saturate}(G,s)), \\
+    E_{\mathrm{v}}&=\code{articleEvents18}(G,s), &\qquad C_{18}&=1073741824, \\
+    P&=2^{C_{18}\PsiF(N)} .
+  \end{aligned}
+\]
+Since $N\ge0$ and $\log_2(N+2)\ge0$ we have $\PsiF(N)\ge0$ and $P\ge1$. Here $W$
+remains reserved for the encoded input weight. All constants below are uniform
+in the input.
+
+The event theorem of L13 supplies a real $B>0$ with
+\begin{equation}\label{eq:event}
+  E_{\mathrm{v}}\le B(v+1)P .
+\end{equation}
+This is the full search envelope: it includes the siblings required beyond a
+short-circuit success, and it covers initial rejection. Neither $E_{\mathrm{v}}$
+nor $B$ is supplied to the program.
+
+The closed operational derivation constructs an actual \code{Eval} of the fixed
+article body, whose charge $t$ satisfies
+\begin{equation}\label{eq:ir}
+  t\le C_0(S+100)^{170}(E_{\mathrm{v}}+1)^4 ,
+\end{equation}
+with $C_0=\code{articleRuntimeCoefficient20}$ a fixed natural obtained from the
+fixed catalogue and the verified tariffs. Equation~\eqref{eq:ir} is discharged
+by \code{article_price_full_events20}; it is not postulated as a property of the
+input, and it includes all materialized and discarded candidates.
+
+Initialize the physical environment $[G,s,v]$ with \code{initialize15} and apply
+the verified pointer-machine simulation to this derivation, adding the loader
+charge to the execution charge. The theorem
+\code{article_initialized_RAM_price20} pays using the actual encoded weight and
+memory bounds before substituting $W\le10(S+10)^2$, header operations and vertex
+scans included. Composing the input-weight bound with the degree-$30$ simulation
+bound gives a total charge $R$ with
+\begin{equation}\label{eq:ram}
+\begin{aligned}
+  R&\le A_0(S+100)^{5100}(E_{\mathrm{v}}+1)^{120},\\
+  A_0&=10^{10}+(129\cdot6145^5)(C_0+\code{articleRAMWidth20}+300)^{30}.
+\end{aligned}
+\end{equation}
+Allocation, accesses, intermediate memory and fixed-code simulation have all
+been paid at this step; it is not a free conversion of a return value. The
+exponents $5100$ and $120$ are absolute.
+
+Canonical lengths give $S\le(v+5)^2$, hence $S+100\le(v+100)^2$. From
+\eqref{eq:event} and $P\ge1$,
+\[
+  E_{\mathrm{v}}+1\le B(v+1)P+1\le(B+1)(v+100)P .
+\]
+All factors are nonnegative, so raising to fixed powers and substituting into
+\eqref{eq:ram} yields
+\begin{align*}
+  R&\le A_0(v+100)^{10200}(B+1)^{120}(v+100)^{120}P^{120}\\
+   &=A_0(B+1)^{120}(v+100)^{10320}\,2^{128849018880\,\PsiF(N)} ,
+\end{align*}
+using $P^{120}=2^{120C_{18}\PsiF(N)}$, $120C_{18}=128849018880$ and the degree
+$2\cdot5100+120=10320$. Choosing $K=(A_0+1)(B+1)^{120}>0$ proves
+Theorem~\ref{thm:compiled}. Neither $B$ nor $K$ is claimed to be numerically
+evaluated. This is a single absorption of overhead after the global event
+estimate, with fixed code and fixed degrees.
+
+The simulation also constructs a finite \code{DataRuns} trace ending at a return
+configuration with no next \code{dataStep}, together with a heap root
+representing
+\[
+ \code{answerVal20}(\code{articleSolve18}\,G\,s).
+\]
+Soundness
+ensures that any returned colouring satisfies every original list and edge
+constraint; completeness ensures that a return exists exactly when a valid
+colouring does. The represented result is therefore a materialized reconstructed
+witness, or \code{none} precisely in the unsatisfiable case. The single-valued
+\code{dataStep} gives operational determinism, and source determinism identifies
+any two returned colourings. Halting follows from the actual finite trace, not
+merely from uniqueness of a return value. Theorem~\ref{thm:main} follows from
+Theorem~\ref{thm:compiled} by absorbing the constants into the $O(\cdot)$ and
+applying the representation discussion of Section~\ref{sec:prelim}.
+
+\subsubsection{Input encodings}
+
+For the three preserved input codecs, \code{C65InputBounds20} proves weight at
+most $10(S+10)^2$ and bit length at most $30(S+10)^2$. Under canonical length
+bounds these become $20(v+5)^3$ and $60(v+5)^3$, and the explicit ordinary input
+length is at most $100(v+5)^3$. The controller tuple $[v,G,s]$, the environment
+$[G,s,v]$ and the \code{wire15} input are \emph{different} encodings: equality of
+their weight bounds does not make them equal values, and the development does
+not treat them as interchangeable. Initialization is executed and paid.
+
+\subsection{The extension C65-G}\label{sec:gain}
+
+This section generalizes the upper-bound argument to arbitrary binary
+forbidden-pair constraints. It is \emph{not} a smaller exponent in $\PsiF$: the
+weight coefficient is identical to that of Theorem~\ref{thm:compiled}, and only
+the polynomial degree differs. Its main runtime theorem is part of the
+dependency closure audited in Section~\ref{sec:lean}.
+
+Consider a finite binary CSP over $D$ with lists $L_v$ and forbidden pairs
+$F_{uv}\subseteq D\times D$, transposed under reversal, unary forbidden values
+being absorbed into the lists. Define the \emph{strong shadow} $G$ by including
+an edge $uv$ exactly when $F_{uv}$ contains the graph of some bijection
+$g_{uv}:D\to D$. If this simple shadow has diameter at most three, the bound of
+Theorem~\ref{thm:main} holds for decision and witness reconstruction.
+Arbitrary extra binary forbidden pairs may coexist with strong edges. The
+matching test uses the full domain $D$, not the current sublists. For each
+shadow edge fix a preferred such bijection with $g_{vu}=g_{uv}^{-1}$; products
+of these bijections around cycles are \emph{not} required to be the identity, so
+the constraints may be arbitrarily frustrated and no global palette renaming is
+assumed.
+
+\begin{lemL}[G01 --- Strong shadow and propagation]
+A strong edge $uv$ contains the three forbidden pairs $(a,g_{uv}(a))$ for a
+permutation $g_{uv}\in S_3$. A forbidden table may contain more than one
+permutation or extra cells; keep every forbidden pair, not merely the selected
+permutation. Strong shadow membership is tested by enumerating six permutations,
+and the diameter by breadth-first search. A single forbidden cell or a partial
+matching does not count as a strong edge unless the full table contains a
+complete matching. Singleton propagation removes \emph{every} value forbidden
+jointly with the pinned value at its neighbours; it is sound and monotone. In a
+closed state a singleton adjacent by a strong edge cannot have a ternary
+neighbour. When all lists have size at most two, L01 applies directly to the
+full forbidden tables. Unary constraints and self-relations are normalized by
+deleting precisely the forbidden diagonal values.
+\end{lemL}
+
+\leanpartial{\code{Gain.completePermutations_exact},
+\code{.closed_no_singleton_ternary}, \code{.normalizeLoops_models}
+(\code{C65Gain17}); \code{Gain.close_spec} (\code{C65GainClosure17});
+\code{Gain.reduceGain_equisat} (\code{C65GainTerminal17}).
+\emph{Missing clause:} no certified breadth-first diameter check was identified
+in this closure; the diameter is a hypothesis of the main theorem rather than
+something the program verifies. The reference to SCC inherited from L01 is also
+uncertified.}
+
+\begin{lemL}[G02 --- Transport along a simple path]
+For a path $x_0,\dots,x_t$ pick bijections $f_i:D\to D$ recursively with
+$f_0=\mathrm{id}$ and $f_{i+1}=g_{x_ix_{i+1}}f_i$, composition acting right to
+left. If the actual colours are $c_i=f_i(z_i)$, the preferred edge prohibition
+becomes $z_{i+1}\ne z_i$, and the transported list is $f_i^{-1}(L_i)$. Because
+the path is simple there is no conflicting definition within it, and no equality
+of coordinate choices across different paths is required. Every conclusion is
+translated back to the actual palette of the pivot and target before counting,
+and extra constraints, which only restrict extensions, are kept in the actual
+state. Hence the B2/B3 propagation of L04 holds for paths of strong edges
+without any global balance hypothesis.
+\end{lemL}
+
+\leanpartial{\code{Gain.local_path_transport} (\code{C65Gain17});
+\code{Gain.transportedList_mem}, \code{.transportedList_card},
+\code{.strong_binary_path2_pin}, \code{.strong_binary_path3_pin}
+(\code{C65GainPaths17}).
+\emph{Missing clause:} local edge transport and the complete proofs for the
+lengths two and three actually used by B2/B3 are formalised, but no generic
+gauge statement for a simple path of arbitrary length $t$, with the full
+recursive construction of the $f_i$, was identified.}
+
+\begin{lemL}[G03 --- Quotient under a functional correspondence]
+A branch requiring $c_y=h(c_x)$ with $h\in S_3$ can be contracted. In an
+identified class represent each original vertex $i$ by a bijection $f_i$ from
+the representative's colour to the original colour, and intersect the
+transported lists $f_i^{-1}(L_i)$. For every internal forbidden table test the
+three representative values and remove those violating a constraint; for
+external constraints transport both endpoints by inverse maps and union
+parallel forbidden tables, retaining all cells. A preferred strong edge $uv$
+transports to the permutation $f_v^{-1}g_{uv}f_u$ when its endpoints remain
+distinct. An internal gain loop $g$ prohibits the fixed points of $g$ in
+representative coordinates, and must not be discarded before this check. This
+gives a bijection between the solutions of the guarded branch and of the
+quotient, with a reconstruction map. The strong shadow of the quotient retains
+the image of each external old strong edge, hence has diameter no larger than
+before; if two ternaries are identified the measure drops by at least one; lists
+of unaffected owners cannot grow; and all tables have at most nine entries per
+ordered pair, so sizes stay polynomial.
+\end{lemL}
+
+\leanref{\code{Gain.guardedSolutionEquiv}, \code{.internal_constraint_kept},
+\code{.parallel_constraint_kept}, \code{.quotient_strong_image},
+\code{.quotient_shadow_diameter}, \code{.quotient_two_ternaries_drop}
+(\code{C65GainQuotient17}).}
+
+\begin{lemL}[G04 --- Corrected B4 with gains]
+For distinct ternaries $x,y$ and any common strong neighbour $a$ put
+$h_a=g_{ya}^{-1}g_{xa}$, and partition the common neighbours into the at most
+six classes $A_h=\{a:h_a=h\}$. Put $U_h=T\cap N_G(A_h)$, where $G$ is now the
+strong shadow. If some $|U_h|\ge E$, branch on $c_y=h(c_x)$, contracting via
+G03, and on the six pairs $(s,t)$ with $t\ne h(s)$. In those six branches
+$g_{xa}(s)\ne g_{ya}(t)$ for every $a\in A_h$, so each such common neighbour
+loses two distinct values and is a singleton or contradictory; every ternary in
+$U_h$ then loses a value, or has already lost ternary status, giving loss at
+least $E$. The correspondence branch loses at least one, and any immediately
+impossible alternative is rejected with a valid certificate.
+
+\emph{Crucial difference from ordinary B4.} Even when $xy$ is an edge, $h$ need
+not be the preferred edge gain, so a branch $c_y=h(c_x)$ may survive. The
+threshold $E$ must therefore be used for \emph{every} pair, adjacent pairs
+included, rather than the smaller all-long threshold $\Delta$ of L05. In a quiet
+state the union over $h$ has size less than $6E$.
+\end{lemL}
+
+\leanref{\code{Gain.Phase18.Eligible18} (\code{C65GainSelection18});
+\code{Gain.correspondence_branch_cover} (\code{C65GainBranch17});
+\code{Gain.twoChild_gain_b4_progress} (\code{C65GainClosure17});
+\code{Gain.Phase18.b4_gain_budget18} (\code{C65GainB4Budget18}). The two
+conventions coexist in the sources: \code{Preliminary18.Eligible18} selects
+$\Delta$ or $E$ by adjacency, while \code{Gain.Phase18.Eligible18} uses $E$ per
+class for every pair. The generalized rule does not replace the ordinary one,
+which has its own proof of the sharper threshold.}
+
+\begin{lemL}[G05 --- Transport of the complete weighted argument]
+B1 holds because a pin removes a value from every ternary strong neighbour;
+B2 and B3 hold by G02; B4 is G04. Use the strong shadow for \emph{all} geometric
+counts in L06, the ambient diameter included. The quiet-state bound for
+common-neighbour unions becomes $6E$ instead of $E$, so the source-role load in
+L08 is at most $6E$ instead of $E$, the destination-role bound remaining
+$\Delta$. The second moment, the trimming and the choice of a single sample
+remain valid after adjusting absolute constants. Marking a route through a
+strong neighbour makes its first interior binary or contradictory, and the
+live-route migration of L10 is unchanged by G02. Count distinct endpoints and
+targets in the shadow, never individual gain labels; freeze the shadow within a
+phase and keep every extra constraint active. The phase count L12 is unchanged,
+and the recurrence L13 pays B4-G as one short child plus at most six long
+children, even for adjacent pairs, the loss $E$ or a fixed fraction of it being
+enough, while B1 still uses $\Delta$.
+\end{lemL}
+
+\leanpartial{\code{Gain.gain_quiet_b4_count}, \code{.gain_selected_abundance}
+(\code{C65GainBridge17}); \code{Gain.Phase18.gain_macro_concrete_subexponential18}
+(\code{C65GainConcrete18}); \code{Gain.Phase18.b4_gain_budget18}
+(\code{C65GainB4Budget18}).
+\emph{Certification scope.} Priced RAM: formally verified in Lean.
+Binary simulation: conventional mathematical proof.
+Full binary Lean certification: pending.
+See Appendix~\ref{sec:binary-appendix}.}
+
+\medskip
+The generalized runtime theorem is itself part of the audited package:
+\begin{verbatim}
+theorem Gain.c65g_time_bound :
+  exists K : Real, 0 < K and forall {n} (s : Gain.Physical19.Flat19 n),
+    Gain.Control21.CanonicalFlat21 s ->
+    DiameterAtMostThree (Gain.strongShadow (Gain.Physical19.decode19 s)) ->
+    exists ticks, Gain.Control21.GainArticleRAMExecution21 s ticks and
+      (ticks : Real) <= K * (n + 100) ^ 5220 *
+        weight 128849018880 (Gain.Solver18.articleMeasure18 (decode19 s)) and
+      (soundness w.r.t. Gain.Models) and (completeness, as an iff) and
+      (determinism of the answer and of dataStep)
+\end{verbatim}
+Its hypothesis is exactly the strong-shadow condition stated at the head of this
+section, its measure is the ternary count of the decoded instance after initial
+closure, and its weight coefficient is the same $128849018880$ as
+Theorem~\ref{thm:compiled}. The polynomial degree is $5220$, smaller than the
+$10320$ of the direct ordinary proof.
+\leanref{\code{Gain.c65g_time_bound} (\code{C65GainTimeBound21}).}
+
+\begin{lemL}[G06 --- Ordinary colouring as a specialization]
+For ordinary graph list colouring set $F_{uv}=\{(c,c):c\in D\}$ on each edge and
+$\emptyset$ on each nonedge. Every edge then carries the identity matching and
+the strong shadow is exactly the original graph; the lists, solutions, initial
+measure and witness map agree. Thus C65-G implies the ordinary statement, while
+ordinary B4 may still use its sharper adjacent threshold as an optional
+specialization. The more general theorem does \emph{not} imply a bound for
+arbitrary diameter-three CSPs in which ``edges'' may carry only empty or partial
+forbidden matchings: adding empty constraints could make any graph appear to
+have diameter one without enabling a single useful propagation.
+\end{lemL}
+
+\leanpartial{\code{Gain.identity_strong}, \code{.ordinary_models},
+\code{.ordinary_shadow} (\code{C65Gain17});
+\code{Gain.encodedState_measure} (\code{C65GainBridge17}).
+\emph{Certification scope.} Priced RAM: formally verified in Lean.
+Binary simulation: conventional mathematical proof.
+Full binary Lean certification: pending.
+See Appendix~\ref{sec:binary-appendix}.}
+
+\medskip
+A separate theorem handles the ordinary identity program. For an ordinary \code{EGraph} and
+\code{State} under the canonical bounds $|s|\le3n$, $|E|\le n^2$ and
+diameter at most three, that the program \code{Identity22.solve22} --- which
+routes the ordinary problem \emph{through} the generalized machinery --- halts
+within
+\[
+  K(n+100)^{5220}\,2^{128849018880\,\PsiF(N)}
+\]
+and is sound, complete and deterministic with respect to the same
+\code{Valid G.graph (sem s)} of Section~\ref{sec:prelim}. The ordinary bound
+therefore has two formal derivations in this package: the direct one of
+Theorem~\ref{thm:compiled}, of degree $10320$, and this one through C65-G, of
+degree $5220$. They are not independent confirmations: $463$ of the $468$
+modules behind the direct theorem also lie in the dependency closure of this
+one, including the shared definitions, analysis and machine model.
+\leanref{\code{c65_identity_time_bound22} (\code{C65IdentityTimeBound22});
+\code{transformed_measure22} (\code{C65IdentitySemantics22});
+\code{Identity22.solve22}, \code{Identity22.program22},
+\code{Identity22.RAMExecution22}.}
+
+\subsection{Formal verification}\label{sec:lean}
+
+\subsubsection{The development}
+
+The development is written in Lean~4.19.0~\cite{lean4} against
+Mathlib~\cite{mathlib} at the pinned commit recorded in
+\code{lake-manifest.json}, together with eight further pinned dependencies. The
+union of the dependency closures of the three runtime theorems proved here
+comprises $598$ of our own modules and $6567$ theorems whose names are neither
+private nor compiler-internal. The first main
+statement is
+\begin{verbatim}
+theorem c65_time_bound :
+  exists K : Real, 0 < K and forall (p : Problem18), Canonical19 p ->
+    DiameterAtMostThree (simpleOf p.graph) ->
+    exists ticks : Nat, ArticleRAMExecution20 p.graph p.state ticks and
+      (ticks : Real) <= K * (p.vertices + 100) ^ 10320 *
+        weight 128849018880 (articleMeasure18 p.graph p.state) and
+      (forall f, articleSolve18 p.graph p.state = some f ->
+         Valid p.graph.graph (sem p.state) f) and
+      ((exists f, articleSolve18 p.graph p.state = some f) <->
+         (exists f, Valid p.graph.graph (sem p.state) f)) and
+      (forall f g, ... -> f = g) and (forall cfg x y, ... -> x = y)
+\end{verbatim}
+where \code{ArticleRAMExecution20} asserts a paid input allocation, an actual
+halting run of a fixed first-order program on the tariffed RAM of
+Section~\ref{sec:model}, and a heap representation of the answer. It is an
+operational execution statement, not a bound on an assumed execution.
+
+\subsubsection{Coverage of the lemmas}
+
+Of the twenty lemmas above, fourteen are formalised and six are formalised only
+in part in Lean, as marked in place. The certified runtimes for ordinary C65,
+C65-G and the identity specialization are all in the priced RAM model of
+Section~\ref{sec:model}. The remaining Lean obligations concern the SCC
+implementation in L01, Python equivalence in L14, a diameter check in G01,
+the arbitrary-length gauge in G02, and full binary certification for L14,
+G05 and G06. Appendix~\ref{sec:binary-appendix} closes the conventional
+binary cost transfer for these three runtime theorems on their respective
+promised inputs.
+
+\subsubsection{Proof holes and axioms}
+
+The development contains no \code{sorry}, \code{admit}, \code{axiom},
+\code{opaque}, \code{native_decide}, \code{implemented_by} or \code{extern}, and
+no kernel-bypass directive. The verification script rejects these tokens in all
+source modules, except \code{opaque}, whose absence was checked by a separate
+text search. Uses of \code{decide} are ordinary kernel-checked decisions on
+finite instances.
+
+The archive has 6,567 commands and the matching expected sets in the first two files below. The third has 3,194 historical results. The later Linux verification and round~23 audit cover the expanded set.
+\begin{verbatim}
+ReleaseAxioms.lean
+verification/EXPECTED_AXIOMS.json
+verification/AXIOM_OUTPUT.txt
+\end{verbatim}
+The expanded audit gives:
+\begin{center}
+\begin{tabular}{rl}
+\hline
+Theorems & Axioms used\\
+\hline
+$2688$ & \code{propext}, \code{Classical.choice}, \code{Quot.sound}\\
+$1514$ & none\\
+$1317$ & \code{propext}, \code{Quot.sound}\\
+$1042$ & \code{propext}\\
+$6$ & \code{Quot.sound}\\
+\hline
+$6567$ & total\\
+\hline
+\end{tabular}
+\end{center}
+These three are exactly the axioms Mathlib itself relies on; there is no
+project-specific axiom. In particular \code{c65_time_bound},
+\code{Gain.c65g_time_bound} and \code{c65_identity_time_bound22} each depend on
+\code{propext}, \code{Classical.choice} and \code{Quot.sound}, and on nothing
+further. Private and compiler-internal names are not queried individually, but
+the query is transitive, so they are covered wherever an audited theorem depends
+on them.
+
+\subsubsection{Reproduction}
+
+From the package root, with the pinned toolchain and dependency revisions
+available, run
+\begin{verbatim}
+python3 scripts/verify_integrity.py
+lake exe cache get
+python3 scripts/verify.py
+\end{verbatim}
+The verifier checks the toolchain version and the nine dependency commits,
+re-hashes every source module against the manifest, rejects the forbidden
+tokens, builds the three main targets, prints their literal statements, and runs the
+per-theorem axiom query, requiring exact name coverage against the expected set
+and rejecting any axiom outside the three above. Full command output is written
+to \code{verification/generated/}.
+
+The full verifier has been run by continuous integration on Ubuntu 24.04, from a
+clean clone with no build cache of our own, and passed. The run and the commit
+it covers are recorded in \code{verification/PUBLICATION_SCOPE.json}.
+
+
+\subsection{Reproduction artefacts and scope}
+The named Lean declarations use the namespace \code{SmallDiameterColoring}. The RAM theorem modules are \code{C65TimeBound20} and \code{C65GainTimeBound21}, with the identity theorem in \code{C65IdentityTimeBound22}. Appendix~\ref{sec:binary-appendix} transfers their time and answer guarantees by conventional mathematics. The archived FinTM2 controller has partial refinements and bounded executable tests. Eight of the 21 archived tests completed and matched the source output. The other thirteen were inconclusive under the allotted time or fuel. These tests concern the separate controller, not a premise of the proof in Appendix~\ref{sec:binary-appendix}. The controller's universal refinement and global cost in Lean are open. The direct ordinary program and the identity-specialization program implement different search procedures. Each reconstructed answer is valid for its own execution.

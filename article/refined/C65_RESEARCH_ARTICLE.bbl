@@ -1,0 +1,52 @@
+\begin{thebibliography}{1}
+
+\bibitem{lean4}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The lean 4 theorem prover and programming language.
+\newblock In {\em 28th International Conference on Automated Deduction}, volume
+  12699 of {\em LNCS}, pages 625--635, 2021.
+\newblock \href {https://doi.org/10.1007/978-3-030-79876-5_37}
+  {\path{doi:10.1007/978-3-030-79876-5_37}}.
+
+\bibitem{DPR21}
+Micha{\l} D{\k e}bski, Marta Piecyk, and Pawe{\l} Rz{\k a}{\.z}ewski.
+\newblock Faster 3-coloring of small-diameter graphs.
+\newblock In {\em 29th Annual European Symposium on Algorithms (ESA 2021)},
+  volume 204 of {\em LIPIcs}, pages 37:1--37:15, 2021.
+\newblock \href {https://doi.org/10.4230/LIPIcs.ESA.2021.37}
+  {\path{doi:10.4230/LIPIcs.ESA.2021.37}}.
+
+\bibitem{C65archive}
+Wandson Figueira~de Ataide.
+\newblock List 3-colouring on graphs of diameter at most three and its
+  correspondence generalization --- lean 4 ram verification and a binary
+  simulation proof, 2026.
+\newblock Zenodo software deposit v1.1.0.
+\newblock \href {https://doi.org/10.5281/zenodo.25462747}
+  {\path{doi:10.5281/zenodo.25462747}}.
+
+\bibitem{GKS26}
+Carla Groenland, Hidde Koerts, and Sophie Spirkl.
+\newblock Faster 3-colouring algorithm for graphs of diameter 3.
+\newblock In {\em 52nd International Workshop on Graph-Theoretic Concepts in
+  Computer Science (WG 2026)}, volume 376 of {\em LIPIcs}, 2026.
+\newblock \href {https://doi.org/10.4230/LIPIcs.WG.2026.19}
+  {\path{doi:10.4230/LIPIcs.WG.2026.19}}.
+
+\bibitem{MS16}
+George~B. Mertzios and Paul~G. Spirakis.
+\newblock Algorithms and almost tight results for 3-colorability of small
+  diameter graphs.
+\newblock {\em Algorithmica}, 74(1):385--414, 2016.
+\newblock \href {https://doi.org/10.1007/s00453-014-9949-6}
+  {\path{doi:10.1007/s00453-014-9949-6}}.
+
+\bibitem{mathlib}
+{The mathlib Community}.
+\newblock The lean mathematical library.
+\newblock In {\em 9th ACM SIGPLAN International Conference on Certified
+  Programs and Proofs}, pages 367--381, 2020.
+\newblock \href {https://doi.org/10.1145/3372885.3373824}
+  {\path{doi:10.1145/3372885.3373824}}.
+
+\end{thebibliography}

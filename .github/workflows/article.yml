@@ -27,7 +27,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             texlive-latex-base texlive-latex-recommended \
-            texlive-fonts-recommended texlive-latex-extra latexmk
+            texlive-fonts-recommended texlive-latex-extra texlive-bibtex-extra lmodern latexmk
           pdflatex --version | head -1
 
       # The article uses only article, geometry, fontenc, amsmath, amssymb,
@@ -49,10 +49,22 @@ jobs:
           fi
           echo 'No undefined references or citations.'
 
+      - name: Verify refined article bundle
+        working-directory: article/refined
+        run: python3 verify_sources.py --manifest-only
+
+      - name: Compile the refined article
+        working-directory: article/refined
+        run: |
+          latexmk -pdf -interaction=nonstopmode -halt-on-error C65_RESEARCH_ARTICLE.tex
+          python3 verify_sources.py --build-log C65_RESEARCH_ARTICLE.log
+
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: C65-article-pdf
           path: |
             article/C65_REVISED_20.pdf
             article/C65_REVISED_20.log
+            article/refined/C65_RESEARCH_ARTICLE.pdf
+            article/refined/C65_RESEARCH_ARTICLE.log
           if-no-files-found: error

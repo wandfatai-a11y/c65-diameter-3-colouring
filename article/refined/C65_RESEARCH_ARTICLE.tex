@@ -1,0 +1,68 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={List 3-Colouring at Diameter Three via Persistent Weighted Routes},
+  pdfauthor={Wandson Figueira de Ataide},
+  pdfsubject={List colouring, bounded diameter, and subexponential algorithms},
+  pdfkeywords={list colouring, bounded diameter, correspondence colouring, Lean 4},
+  pdflang={en-GB}
+}
+
+\usepackage{array,booktabs,longtable}
+\usepackage{fvextra}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true}
+\newtheorem{theorem}{Theorem}
+\newtheorem*{lemL}{Lemma}
+\newcommand{\PsiF}{\Psi}
+\ExplSyntaxOn
+\NewDocumentCommand { \code } { m }
+  { \texttt { \__leancode_split:n {#1} } }
+% str_map_inline converts its argument to a string first, so an underscore in
+% the body never reaches horizontal mode as a subscript. No digits in the
+% function name: under ExplSyntax digits are not letters, so a name such as
+% \c65code_split:n would be read as \c followed by 65code_split:n.
+\cs_new_protected:Npn \__leancode_split:n #1
+  {
+    \str_map_inline:nn {#1}
+      {
+        ##1
+        \str_case:nnF {##1} { {.} { \allowbreak } {_} { \allowbreak } {/} { \allowbreak } } { }
+      }
+  }
+\ExplSyntaxOff
+% These are lists of declaration names rather than prose, so loose interword
+% spacing is preferable to a name running past the margin.
+\newcommand{\leanref}[1]{%
+  \par\smallskip{\sloppy\footnotesize\noindent\textsc{Lean.} #1\par}\smallskip}
+\newcommand{\leanpartial}[1]{%
+  \par\smallskip{\sloppy\footnotesize\noindent\textsc{Lean (partial).} #1\par}\smallskip}
+
+\title{List 3-Colouring at Diameter Three via Persistent Weighted Routes}
+\author{Wandson Figueira de Ataide\\\textit{Independent Researcher}}
+\date{}
+\begin{document}
+\maketitle
+\input{C65_BODY}
+
+\section*{Reproducibility and review status}
+The \href{https://doi.org/10.5281/zenodo.25462747}{archived technical exposition}
+and the \href{https://github.com/wandfatai-a11y/c65-diameter-3-colouring/releases/tag/v1.1.0}{v1.1.0 release}
+provide the Lean code and verification records for the results presented here.
+This refined article is distributed separately on GitHub. The audits of the
+formal evidence and manuscript were conducted with AI assistance. As of this
+edition, the work has not undergone human academic peer review. The time bound
+is subexponential in the residual measure on the stated graph classes. It
+makes no claim about the resolution of P versus NP.
+
+\bibliographystyle{plainurl}
+\bibliography{references}
+\clearpage
+\input{C65_APPENDIX_A}
+\input{C65_APPENDIX_B}
+\end{document}

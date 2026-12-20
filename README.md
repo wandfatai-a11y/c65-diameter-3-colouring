@@ -1,6 +1,20 @@
 # List 3-Colouring of diameter-3 graphs in 2^O(√(n log n)), with a Lean 4 RAM proof
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25268876.svg)](https://doi.org/10.5281/zenodo.25268876)
 
+## Recommended scientific reading
+
+**[List 3-Colouring at Diameter Three via Persistent Weighted Routes (PDF)](article/refined/C65_RESEARCH_ARTICLE.pdf)**, by Wandson Figueira de Ataide, Independent Researcher. The refined article expands the mathematical proofs and reorganizes the exposition of the same three certified results. The [Markdown article](article/refined/C65_RESEARCH_ARTICLE.md), [LaTeX sources](article/refined/), and [article reproduction instructions](article/refined/REPRODUCTION.md) are available here.
+
+| Resource | Link |
+| --- | --- |
+| Previous technical article | [PDF](article/C65_REVISED_20.pdf) · [Markdown](article/ARTICLE.md) · [LaTeX](article/C65_REVISED_20.tex) |
+| Conventional binary simulation appendix | [Markdown](article/binary-appendix/C65_BINARY_SIMULATION_APPENDIX_EN.md) · [PDF](article/binary-appendix/C65_BINARY_SIMULATION_APPENDIX_EN.pdf) |
+| Formal certification in Lean | [Theorem statements](MAIN_THEOREM.md) · [Article–Lean correspondence](CORRESPONDENCE.md) · [Axiom report](AXIOM_REPORT.md) |
+| Lean verification instructions | [Reproducibility](REPRODUCIBILITY.md) |
+| Existing release and software deposit | [GitHub v1.1.0](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/releases/tag/v1.1.0) · [Zenodo v1.1.0](https://doi.org/10.5281/zenodo.25462747) |
+
+The refined PDF is distributed on GitHub. The existing Zenodo deposit contains the technical edition and the archived software for v1.1.0.
+
 **Result.** For simple graphs of diameter at most three, with colour lists contained in a set of three colours, List 3-Colouring is decidable — and a colouring reconstructible — in deterministic time
 
 > **poly(n) · 2^(O(√(N log₂(N+2))))**
@@ -100,6 +114,10 @@ The audit covers every theorem whose name is neither private nor compiler-intern
 
 [LIMITATIONS.md](LIMITATIONS.md) states the scope in full.
 
+## Independent Scientific Review
+
+We welcome comments from researchers on the correctness of the arguments, the match between the mathematical statements and the Lean certificates, the relation to prior work, and the complexity analysis. Focused feedback on any of these points is welcome through GitHub Issues. We are also open to scientific collaboration. The manuscript and formal evidence have been audited with AI assistance. The work has yet to undergo human academic peer review.
+
 ## Provenance
 
 The Lean sources were developed with AI assistance and verified by the Lean 4 kernel. Kernel acceptance establishes that the proofs are correct relative to the stated definitions; it establishes neither that the definitions are the intended ones — read them above — nor novelty, nor suitability for publication. **This work has not been peer reviewed.** Reports of errors, and of prior art, are welcome as issues.
@@ -116,7 +134,7 @@ Lean sources and scripts: Apache License 2.0, see [LICENSE](LICENSE), chosen for
 
 ## Contents
 
-- [article/C65_REVISED_20.pdf](article/C65_REVISED_20.pdf) — the current paper with the binary simulation appendix.
+- [article/C65_REVISED_20.pdf](article/C65_REVISED_20.pdf) — the earlier technical article with the binary simulation appendix.
 - [article/C65_REVISED_20.tex](article/C65_REVISED_20.tex) — its LaTeX source (authoritative); [article/ARTICLE.md](article/ARTICLE.md) — Markdown rendering of it, for reading on the web.
 - Standalone binary simulation appendix in [Markdown](article/binary-appendix/C65_BINARY_SIMULATION_APPENDIX_EN.md), [LaTeX](article/binary-appendix/C65_BINARY_SIMULATION_APPENDIX_EN.tex) and [PDF](article/binary-appendix/C65_BINARY_SIMULATION_APPENDIX_EN.pdf).
 - [MAIN_THEOREM.md](MAIN_THEOREM.md) · [MODEL.md](MODEL.md) · [CORRESPONDENCE.md](CORRESPONDENCE.md) · [LIMITATIONS.md](LIMITATIONS.md)

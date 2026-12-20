@@ -1,0 +1,158 @@
+\begin{abstract}
+We give a deterministic algorithm that decides List $3$-Colouring on simple graphs of diameter at most three and constructs a colouring when one exists. If $n$ is the length of the encoded input and $N$ is the number of three-element lists after initial singleton propagation, the running time is $n^{O(1)}2^{O(\sqrt{N\log_2(N+2)})}$. The key step fixes weighted length-three routes in the current graph, chooses one affine sample by deterministic enumeration and trims excessive endpoint loads. In a surviving branch, a route can keep contributing when an interior list shrinks, by changing its target from that interior vertex to the original endpoint. A bound on the charge of each current target gives progress across a macro-phase. The same bound holds for three-colour binary constraint instances whose strong shadow has diameter at most three. The identity matching gives a second algorithm for ordinary list colouring.
+\end{abstract}
+
+\section{Introduction}
+Let each vertex of a graph have a list from a fixed three-colour palette. The task is to find a proper colouring using these lists or to certify that none exists. Short diameter gives many short walks but does not give short walks in the graph induced by the vertices whose colours are still unrestricted. The distinction matters when an algorithm repeatedly removes colours from lists.
+
+For diameter at most two, Mertzios and Spirakis gave a $2^{O(\sqrt{v\log v})}$ algorithm for ordinary $3$-Colouring, where $v$ is the vertex count~\cite{MS16}. D\k{e}bski, Piecyk and Rz\k{a}\.zewski improved the diameter-two bound to $2^{O(v^{1/3}\log^2 v)}$ and obtained $2^{O((v\log v)^{2/3})}$ for diameter three, with extensions to list homomorphisms to cycles~\cite{DPR21}. Groenland, Koerts and Spirkl give $2^{O(v^{2/3-\varepsilon})}$ for List $3$-Colouring at diameter three for each fixed $0<\varepsilon<1/33$~\cite[Theorem~1]{GKS26}. Their final rule uses a probabilistically proved structural alternative involving monochromatic sets or a colour with many consequences. We retain familiar preliminary reductions and use a different final rule. It selects a sample using the current state alone and accounts for an entire phase of subsequent restrictions.
+
+\begin{theorem}\label{thm:main}
+On a canonically represented simple graph of diameter at most three with lists in $D=\{0,1,2\}$, C65 deterministically decides feasibility and reconstructs a solution in time
+\[
+  n^{O(1)}\,2^{O(\PsiF(N))},\qquad \PsiF(x)=\sqrt{x\log_2(x+2)}.
+\]
+Here $n$ is the binary input length and $N$ is measured after initial singleton propagation. The same bound holds for C65-G under the strong-shadow promise of Section~\ref{sec:general-main}, and for the ordinary algorithm obtained by identity specialization.
+\end{theorem}
+
+The three deterministic algorithms have Lean~4 correctness and time theorems in a priced RAM model. Appendix~\ref{sec:certification} states the quantitative bounds and distinguishes their certified hypotheses from the general mathematical lemmas. Appendix~\ref{sec:binary-appendix} gives the conventional proof transferring each execution to deterministic binary multitape machines. The full refinement and cost bound of the concrete binary controller in Lean remain open. The technical archive is available in the prior exposition~\cite{C65archive}.
+
+\subsection{Technical Overview}
+During a phase, the ambient graph keeps its vertices and edges, including those whose lists shrink. Its diameter bound therefore persists. The subgraph induced by the ternary vertices can lose paths as soon as a vertex becomes binary. Recomputing geometry in that subgraph would discard a route exactly when it starts to transmit a forced colour. We instead choose a simple length-three route for each eligible unordered endpoint pair in the initial ternary subgraph. Its orientation places the higher initial degree at the first interior, and the route receives the inverse of that degree as weight. These choices are frozen until the phase ends. Quietness is what makes the initial collection large: high degree, binary-only interiors and mixed paths each give only a controlled number of exceptions. The B4 common-neighbour bound then limits hits by any one marker at a source; the degree bound gives the corresponding control at a destination.
+
+The algorithm enumerates affine samples of a small margin of ternary vertices. A route is marked if the sample hits a neighbour of its first interior other than the route's source. Pairwise inclusion bounds control the weight and the concentration at both endpoints. Trimming removes routes at excessively loaded endpoints, and an exact deterministic maximization finds a seed retaining substantial weight without knowing a solution. The phase branches over all assignments on this one sample.
+
+In each surviving assignment, the pinning and closure make the marked first interior binary whenever the endpoints are still ternary. If the second interior is ternary, the route reaches it by B2. When that list shrinks, the same route reaches its original destination by B3. This migration is irreversible because lists only shrink. The route is retired only when an endpoint loses ternary status. At a fixed source the weight charged to a current target is at most one in each of the two roles, hence at most two in total. This converts weight to distinct targets and gives a colour with many simultaneous consequences. Trimming ensures that dropping a small fraction of ternaries cannot retire most routes.
+
+This lets each macro-phase run until it removes a fixed fraction of the ternary lists. The exponent pays for the sampled assignments and the possible positions of the long branches that remove many lists. Balancing these two charges gives $\sqrt{N\log_2(N+2)}$ after a weight-conservation argument. The phase depends on both route abundance and bounded concentration, then on persistence and bounded collisions at current targets. At the recursive level, short and long preliminary branches and proportional-loss phase exits share one potential budget.
+
+\section{Preliminaries and branching rules}\label{sec:core-prelim}
+Write $v=|V|$ and encode the vertex count, lists and edges by the prefix representation in Appendix~\ref{sec:binary-appendix}. We charge actual records, including repetitions. The canonical ordinary presentation has at most $3v$ allowed-colour records and $v^2$ edge records. The generalized presentation uses the canonical flat records described in Appendix~\ref{sec:certification}. Under the diameter promise, the bit length satisfies $v\le n+1$ and $n+1\le (v+100)^{O(1)}$ by the encoding and a spanning tree. Use $m$ for the current ternary count and $N$ for the initial count after closure. If closure rejects, the work so far is polynomial.
+
+\paragraph{Closure, contraction and terminal (L01--L02).}
+A singleton forces deletion of each incompatible value from its neighbours. This preserves exactly the solutions and terminates after at most $3v$ deletions. Rejection is sound when a list becomes empty. A successful closed state has no singleton adjacent to a ternary. Binary lists reduce to $2$-SAT by forbidding invalid pairs with clauses. The implemented terminal uses variable elimination with canonicalization, and retains enough information to reconstruct. A fixed small $m$ is handled by exhaustive pinning of ternaries and the binary terminal. An equality branch on nonadjacent vertices identifies them, intersects their lists and retains every incident constraint. Quotient walks give the diameter promise again, and a quotient solution lifts by assigning the representative's colour to each identified vertex. Identifying two ternaries reduces the count. Full statements and proofs are in Appendix~\ref{app:branch}.
+
+\paragraph{Scales.}
+Let $\ell=\log_2(m+2)$. Above the fixed base threshold use the scales
+\[
+ q=\Theta(\sqrt{m\ell}),\quad
+ \Delta=\Theta(m/q),\quad E=\Theta(m\ell/q),\quad \Delta\le E .
+\]
+The executable parameters are rounded integers. Appendix~\ref{sec:param} specifies the choices and simultaneous inequalities used below, including $8(1+\Delta^2+6E+6\Delta E)\le m$. They hold simultaneously in the structural regime. The rate of the affine sample is $p=\Theta(q/m)$ with $p\Delta\le 1/2$.
+
+\paragraph{Preliminary rules (L03--L05).}
+Let $T$ be the current ternaries, $H=G[T]$, and set $U(x,y)=N_G(N_G(x)\cap N_G(y))\cap T$. In B1 any ambient vertex with at least $\Delta$ neighbours in $T$ is pinned in at most three children, each with loss at least $\Delta$ if it survives. In B2 or B3 a ternary pivot reaches at least $E$ distinct ternary targets by paths of length two or three with binary interiors. On each path a pin propagates to the target or rejects the branch. For two different binary lists write them as $\{a,b\},\{b,c\}$ and pin $a$ to force $b$ then $c$. Choosing one witness per target and grouping by its actual pivot colour gives a pin child of loss at least $E/3$ and a deletion child of loss at least one.
+
+In B4 an adjacent ternary pair with $|U(x,y)|\ge\Delta$ gives up to six unequal pins. A nonadjacent pair requires $|U(x,y)|\ge E$ and also has the guarded equality child. An unequal pair pins every common neighbour to a singleton or produces a contradiction. Propagation then removes the ternary status of all vertices of $U(x,y)$. Each rule covers every parent solution, and a witness lifts back through list restrictions or the recorded identifications.
+
+\section{The recursive search}\label{sec:algorithm-main}
+The following outline specifies the recursion on closed states. A pin or deletion updates a list and invokes singleton closure. A recursive call after a guarded identification records the representative map used to lift its answer.
+\begin{enumerate}
+\item Close the input lists, rejecting if a list is empty. With no ternaries, construct the binary formula by encoding each remaining colour choice as a Boolean value and each forbidden pair as a clause. Solve it by elimination with duplicate-clause removal and recover the eliminated choices in reverse order. In the fixed small-measure case, first enumerate all ternary assignments and apply the same terminal to each.
+\item Otherwise compute the integer thresholds and scan for B1--B4. Scan ambient vertices for B1, short paths with binary interiors and distinct destinations for B2/B3, and common-neighbour unions for B4. Use a fixed rule order and tie-breaking. If a rule applies, solve its alternatives recursively, lifting any solution through the recorded map. If every alternative rejects, reject.
+\item In a quiet state build $H$ and the frozen geometry of L06 and enumerate the affine seeds as in L07--L09. Retain the selected marked paths after trimming. For each three-colour assignment on the chosen margin, pin by intersecting the lists, close, and discard proven contradictions. In each surviving local state compute the loss relative to the initial $m$. Call the recursive solver on a proportional-loss exit, where its terminal test is available. Otherwise scan the live frozen paths for the source and targets of L11 and explore the pin and deletion children. Lift any successful answer; if no alternative yields one, reject.
+\end{enumerate}
+The Boolean formula reduction and elimination preserve models (Appendix~\ref{app:branch}). In a width-two formula, eliminating a variable produces width-two resolvents, and after canonicalization there are only polynomially many possible clauses. Extension is possible exactly when the residual assignment satisfies these resolvents, so the saved clauses suffice to recover a witness. Coverage in all other cases follows from the preliminary rules or from enumerating every possible margin assignment followed by a partition on the chosen colour. Strict decrease on recursive edges proves termination together with the local progress estimates.
+
+
+\section{Quiet states and the choice of a margin}\label{sec:quiet-main}
+A closed state is \emph{quiet} when none of B1--B4 applies. In this section the ternary set $T$, its subgraph $H=G[T]$, its cardinality $m$, and degrees $d=d_H$ refer to the beginning of that state. Write $F=1+\Delta^2+6E+6\Delta E$. We use the simultaneous parameter certificate $8F\le m$ from Appendix~\ref{sec:param}. B1--B3 bound the number of exceptional pairs, while B4 bounds how much of the resulting weighted family one marker can hit.
+
+\paragraph{L06. Abundance of routes.}
+Fix $u\in T$. For each other ternary choose a shortest ambient path of length at most three, with deterministic ties. It has no singleton interior, since each interior touches at least one ternary endpoint in a path of length at most three. A shortest path is simple. Paths that fail to have length three with both interiors ternary belong to the following categories.
+\begin{enumerate}
+\item Entirely in $H$ and of length at most two. Every ambient vertex has fewer than $\Delta$ neighbours in $T$ by quietness and B1. Counting from $u$, including $u$ itself, yields at most $1+(\Delta-1)+(\Delta-1)^2\le 1+\Delta^2$ vertices.
+\item With all interiors binary, of length two or three. The B2 and B3 counts are each less than $E$, hence these types give fewer than $2E$ destinations in total.
+\item With a binary first interior and a ternary second interior. The length-two prefix reaches one of fewer than $E$ ternary destinations by B2. Each such destination has fewer than $\Delta$ ternary neighbours. There are at most $E\Delta$ final destinations. The reverse pattern starts with fewer than $\Delta$ first ternary interiors, each of which reaches fewer than $E$ ternaries by B2 on the suffix. This gives a second bound of $E\Delta$.
+\end{enumerate}
+These bounds count destinations even if different witnesses reach the same vertex. The excluded count per source, including the diagonal, is at most $F$. Each ordered pair left over has a path of length three in $H$ and no path of length at most two in $H$ (which would also shorten its ambient distance). Thus at least $m(m-F)/2\ge m^2/4$ unordered pairs are at distance exactly three in $H$. The ordered count is at least $m(m-F)$ and each unordered pair contributes at most twice. For every unordered pair at distance exactly three in $H$, choose one simple length-three route by polynomial search, and orient it $R=(u,a,b,w)$ so that $d(a)\ge d(b)$, breaking ties deterministically. Set $\lambda(R)=1/d(a)$. The $M=\Omega(m^2)$ paths, endpoints and weights are fixed before any pin. Both interiors have at least two route neighbours, so the weights are defined and positive.
+
+\paragraph{L07. Affine sample and the first moment.}
+Choose a prime $m<P\le2m$ by Bertrand's postulate and label the ternaries injectively in $\mathbb F_P$. The candidates are the $P(P-1)$ maps $x\mapsto sx+t$, with $s\ne0$. Each seed selects the inverse image among vertex labels of the first $j$ residues. Put $p=j/P$. The cutoff in Appendix~\ref{sec:param} gives $j=\Theta(q)$, $p=\Theta(q/m)$ and $p\Delta\le 1/2$; each margin has at most $j$ vertices. A uniform seed sends a fixed label uniformly to the field. For distinct labels $x,y$, each ordered pair of distinct images has exactly one affine map realizing it, found by solving for $s,t$. Thus single inclusion has probability $p$, and joint inclusion is $j(j-1)/(P(P-1))\le p^2$.
+
+For $R=(u,a,b,w)$ let $A_R=N_H(a)\setminus\{u\}$. Mark $R$ if the sample intersects $A_R$. Excluding $u$ is essential to the B4 count below. For $h=|A_R|=d(a)-1$, we have $d(a)/2\le h<\Delta$. The union bound and two-term inclusion--exclusion give
+\[
+ ph-\binom h2p^2\ \le\ \Pr(R\text{ is marked})\ \le\ ph .
+\]
+The lower bound is at least $ph/2$ because $ph\le1/2$. Multiplying by $\lambda(R)$ places the expected marked weight between $p/4$ and $p$ per route. In particular $\mathbb E W\ge Mp/4$, where $W$ is total marked weight. The finite average uses no target colour or solution.
+
+\paragraph{L08. Weighted endpoint loads and second moment.}
+At an endpoint $x$ in one role, let $k_x$ count its routes and $r_z$ sum the weights of these routes with $z\in A_R$. Write $X_x$ for the actually marked weight at $x$ in that role and $Y_x=\sum_z r_z I_z$, where $I_z$ indicates inclusion. Then $X_x\le Y_x$, since every marked route has at least one included marker, and $\sum_z r_z\le k_x$, since $|A_R|\lambda(R)\le1$. The two roles give separate bounds on $r_z$.
+\begin{itemize}
+\item At a source $u$, an eligible $z$ differs from $u$ and $a$ is a common neighbour of $u,z$. The second interior $b$ lies in $U(u,z)=N_G(N_G(u)\cap N_G(z))\cap T$. Quietness under B4 gives $|U(u,z)|<E$, including adjacent $u,z$ since $\Delta\le E$. For fixed $b$, original destinations are distinct neighbours of $b$. There are at most $d(b)$, and each weight is at most $1/d(b)$ by the frozen orientation. Thus $r_z\le E$.
+\item At a destination $w$, $a$ is a neighbour of $z$ in $H$, so there are fewer than $\Delta$ choices. For each fixed $a$, original sources are distinct neighbours of $a$ and all route weights equal $1/d(a)$. Thus $r_z\le\Delta$.
+\end{itemize}
+Distinctness in both arguments follows from one route per unordered endpoint pair. Expanding the square and applying the pairwise inclusion bound to distinct labels gives
+\[
+ \mathbb E X_x^2\le \mathbb E Y_x^2
+ \le p\sum_z r_z^2+p^2\sum_{z\ne z'}r_zr_{z'}
+ \le p\max_z(r_z)\,k_x+p^2k_x^2 .
+\]
+In each role, $\sum_x k_x=M$ and $k_x\le m$. Also $\max(E,\Delta)=O(mp)$: $m\ell/q=\Theta(q)$ and $mp=\Theta(q)$. If $D_x$ sums the two marked loads, $(a+b)^2\le2a^2+2b^2$ then gives $\mathbb E\sum_x D_x^2=O(mMp^2)=O(m^3p^2)$. In particular, no independence of route marks is required.
+
+\paragraph{L09. Trimming and deterministic choice.}
+For each seed compute $D_x$ before trimming and discard every marked route incident with any $x$ of load $D_x>D_0=Kmp$. Every discarded weight is charged at least once, so the loss is bounded by
+\[
+ \sum_{x:\,D_x>D_0}D_x\ \le\ D_0^{-1}\sum_xD_x^2 .
+\]
+The expected loss is $O(m^2p/K)$. With $K$ a sufficiently large fixed constant, subtracting from L07 leaves expected retained mass at least $cm^2p$ for fixed $c>0$. Each seed after trimming has endpoint loads at most $D_0$: overloaded endpoints lose all their incident marked paths, and all other loads only decrease. Enumerate the seeds and maximize the retained weight, breaking ties deterministically. The maximum is at least the average. Exact comparisons can use the common denominator $m!$ of bit length $O(m\log(m+2))$. Trial division for the prime, path selection, testing marks, computing loads and comparing scores take polynomial time in the input. The concrete cap and mass guarantee of the certified implementation are given in Appendix~\ref{sec:quiet}.
+
+The cap is needed after branching as well as during selection. It bounds the loss of route weight per disappearing endpoint; a few list changes cannot retire an arbitrary fraction of the family.
+
+\section{Persistence, phase count and global bound}\label{sec:phase-main}
+\paragraph{L10. Persisting routes and migration.}
+Enumerate every assignment from the three-colour palette to the chosen margin. Pin its colours by intersecting with the existing lists, then close. An inadmissible pin produces an empty list and is charged as a rejected attempt. A retained route $R=(u,a,b,w)$ is live exactly while its two original endpoints are ternary in a surviving closed state. The marking supplied a neighbour $z$ of $a$ in the margin. The colour pinned at $z$ is excluded at $a$; thus $a$ is no longer ternary. If $R$ is live, $a$ cannot be singleton because closure would have removed a colour at $u$. Therefore it is binary. Similarly $b$ cannot be singleton because it touches the ternary $w$. Its list is either ternary or binary.
+\input{C65_ROUTE}
+Figure~\ref{fig:migration-main} shows the two cases and keeps the initial weight fixed.
+With $b$ ternary, the prefix $u,a,b$ witnesses a B2 target $b$. With $b$ binary, $u,a,b,w$ witnesses a B3 target $w$. If $b$ shrinks while the route is live, its target migrates and cannot migrate back because lists only shrink. A shrinking interior list or a loss of degree in the current ternary subgraph does not retire the route. Retirement occurs when $u$ or $w$ leaves the ternary set. A contradiction terminates the branch. Inside the phase only list restrictions and closure are applied; the ambient graph, route selection and original weights remain fixed.
+
+\paragraph{L11. Surviving weight, load at most two, and progress.}
+Let $\rho$ be the number of initial ternaries lost, including losses while pinning the margin. Each retired route has a lost endpoint, so the total retired weight is at most $\rho D_0$. Choose fixed $\eta>0$ with $\eta K\le c/2$. While $\rho\le\eta m$, live mass is at least $(c/2)m^2p$. Every live route contributes to one source, and there are at most $m$ initial sources. Select a source of maximum live outgoing weight, with deterministic ties. Its weight is at least $(c/2)mp$.
+
+Fix that source $u$ and a current target $y$. In the B2 type, the second interior is $b=y$. Original destinations are distinct neighbours of $y$ in the initial $H$, since we selected one route per unordered pair $\{u,w\}$. At most $d(y)$ routes contribute, and each has frozen weight at most $1/d(y)$ by orientation. Their weight is at most one. In the B3 type, the original destination itself is $w=y$; the pair $\{u,y\}$ supports at most one route, of weight at most one. The same $y$ can occur in both types, so its total load is at most two. Adding over the distinct targets at $u$ gives at least $(c/4)mp=\Omega(q)$ current targets.
+
+For each target choose one live witness, and group the forcing pins by their actual colour at $u$ as in L04 (or G02 for strong edges). One colour serves at least a third of those targets. Pinning it in the long child either rejects or removes at least $\gamma q$ ternaries for a fixed $\gamma>0$; deleting it in the short child either rejects or removes at least the pivot. The two alternatives cover every solution. Use deterministic scans to choose witnesses and ties. A terminal or a contradiction ends local exploration; when $\rho>\eta m$ a residual nonterminal becomes a recursive exit with measure at most $(1-\eta)m$. The certified controller includes the boundary $\rho=\eta m$ in the local progress case. Its constants are given in Appendix~\ref{sec:macro}.
+
+\paragraph{L12. Counting all attempted work in a phase.}
+For margin $S$, the enumeration has $3^{|S|}\le3^j$ candidates, including inadmissible pins and assignments closure immediately rejects. For each assignment, label each attempted edge in the local tree short or long. Its state and witness choices are determined by the assignment and the edge word. Every surviving edge decreases the integer measure, and rejection ends the word, so the length is at most $m+1$. Each surviving long edge pays at least $\gamma q$ from an initial budget of $m$. There are at most $\lfloor m/(\gamma q)\rfloor$ such edges and at most one additional long edge, the final rejected attempt. Internal nodes are counted by the same encoding, using their prefix words; the empty word counts a root, including an immediate rejection.
+
+For fixed length $h$ and $J=\lfloor m/(\gamma q)\rfloor+1$, there are at most $\sum_{i\le\min(J,h)}\binom hi$ possible words. Each binomial coefficient is at most $(m+2)^i$, and both the lengths and the number of summands per length are bounded by $m+2$. Thus the number of addresses per assignment is at most $(m+2)^{O(1+m/q)}$. Multiplying by $3^j$ gives an exponent bounded by
+\[
+ O\bigl(q+(1+m/q)\ell\bigr)=O\bigl(\sqrt{m\ell}\bigr),\qquad
+ \ell=\log_2(m+2).
+\]
+Here $q=\Theta(\sqrt{m\ell})$, $m\ell/q=\Theta(\sqrt{m\ell})$, and $\ell=O(\sqrt{m\ell})$. The polynomial preparation of L09 is charged once per phase. For each attempted assignment or edge, closure, eligibility tests, scans of the frozen paths, extraction of witnesses and recording information for reconstruction are all polynomial in the input size. Thus the count pays for work as well as exits, including discarded candidates.
+
+\paragraph{L13. Conservation of weight and global time.}
+Use $w(m)=2^{A\PsiF(m)}$ for an absolute $A>0$ to be chosen last. For $1\le t\le m/2$, the derivative of $x\log_2(x+2)$ on $[m-t,m]$ is bounded below by a constant times $\ell$. Rationalizing the difference of square roots gives
+\[
+ \PsiF(m)-\PsiF(m-t)\ge a_0\,t\PsiF(m)/m
+\]
+for absolute $a_0>0$. For $t>m/2$ use monotonicity and the bound at $\lfloor m/2\rfloor$. The parameter scales give a positive constant difference for loss $\Delta$ and a difference at least a constant times $\ell$ for loss $E/3$. In B1 and ordinary adjacent B4, a sufficiently large $A$ makes the at most six ratios for the first loss sum to at most one. B2, B3, ordinary nonadjacent B4 and B4-G have at most one unit-loss child and at most six other children of the second kind. For $A\ge1$, the unit-loss child leaves relative slack $1-w(m-1)/w(m)=\Omega(\PsiF(m)/m)$, using $1-\exp(-x)=\Omega(\min\{x,1\})$ for $x\ge0$. The other ratios sum to at most $6(m+2)^{-a_1 A}$ for fixed $a_1>0$, and fit the slack for sufficiently large fixed $A$ and all sufficiently large $m$. Fixed small measures have a separate finite budget as detailed in Appendix~\ref{sec:recurrence}. Rejected preliminary attempts are charged as polynomial local work.
+
+By L12 the number of events and exits of a phase is at most $2^{B\PsiF(m)}$ for absolute $B$ after absorbing fixed counting factors. Give a rejected or terminal exit unit weight. Every recursive exit has weight at most $2^{A\sqrt{1-\eta}\PsiF(m)}$, by $m'\le(1-\eta)m$ and monotonicity of the logarithm. Choose $A$ also satisfying $A(1-\sqrt{1-\eta})>B$. This bounds the sum of exit weights by $w(m)$, and the local work of the phase by a polynomial times $w(m)$.
+
+Treat each macro-phase as one expansion in the tree of recursive states. A child's weight is charged to its parent, and the sum of child weights is at most the parent weight. By induction, each level has total weight at most $w(N)$. Every recursive edge decreases the measure, so there are at most $N+1$ levels. The state representation and reconstruction maps use polynomial size uniformly in the original input. Thus summing the local work yields
+\[
+ (N+1)\operatorname{poly}(n)w(N)=
+ \operatorname{poly}(n)\,2^{O(\PsiF(N))}.
+\]
+The polynomial factor is charged against the sum over levels. Appendix~\ref{sec:binary-appendix} transfers the bound to binary tapes with a fixed polynomial overhead, including the cost of initializing and writing the reconstructed answer.
+
+
+\section{C65-G and the identity specialization}\label{sec:general-main}
+Consider a three-colour binary constraint instance: each unordered pair has a full table of forbidden assignments, transposed when the pair is reversed. Normalise internal constraints on a single vertex by deleting exactly their forbidden diagonal entries. The \emph{strong shadow} has an edge $uv$ precisely when the table contains the graph of a bijection $g_{uv}:D\to D$. Choose one such bijection on each strong edge and its inverse in the opposite orientation. Detecting one takes at most six permutation tests. All other cells stay in the instance, including extra prohibitions on strong edges and tables on non-strong pairs. The diameter promise applies to this strong shadow. Pinning removes every incompatible value according to the full tables, and a singleton excludes a ternary neighbour along a strong edge (G01).
+
+For a simple path $x_0,\ldots,x_h$ of strong edges put $f_0=\mathrm{id}$ and $f_{i+1}=g_{x_i x_{i+1}}\circ f_i$. If $x_i$ uses colour $f_i(c_i)$, the chosen matching forbids equality of $c_i$ and $c_{i+1}$ in the transported lists. This suffices to apply L04 on the path, with pivot colours translated back before grouping witnesses. Extra prohibitions only restrict the possible solutions further and are kept during closure. Different paths use different local coordinates; no condition on products around cycles is required (G02).
+
+For distinct ternaries $x,y$, partition common strong neighbours $a$ by $h=g_{ya}^{-1}\circ g_{xa}$. For the class $A_h$, take $U_h=N_G(A_h)\cap T$ in the shadow. If $|U_h|\ge E$, branch on the correspondence $c_y=h(c_x)$ and on the at most six ordered pairs that violate it. In a violating pair, the two forbidden colours at each $a\in A_h$ are distinct, and closure reduces every vertex of $U_h$ or rejects. The guarded correspondence is a short branch even for adjacent $x,y$: $h$ need not be the chosen matching on their edge. Thus use $E$ for each class on every pair (G04).
+
+For a guarded identification, express the colours of each old vertex as a permutation of its representative's colour. Intersect the transported lists. For internal constraints, test each of the three representative colours against every old table, retaining only allowed colours. Between two distinct representatives, transport both entries of every old table and take their union. A formerly strong edge on distinct classes transports a full matching to another full matching, so shadow walks project to walks. A solution of the quotient lifts through the stored permutations, and every solution of the guarded branch projects to a quotient solution. The ternary count decreases when two ternaries are identified (G03).
+
+In quietness, $|\bigcup_h U_h|<6E$. Replace the source coefficient $E$ in L08 by $6E$; the destination coefficient $\Delta$, the affine probabilities and the orientation are unchanged. A sampled strong neighbour removes at least one colour from a marked first interior. The same endpoint argument makes the first interior binary and the second binary or ternary on a live route. Hence the persistence, the load of at most two, the phase count and the recursion apply in the shadow, with asymmetric B4-G paid by L13 (G05). A table consisting of the three equal-colour pairs on each ordinary edge has the identity matching; the shadow, solutions and post-closure measure then agree with those of the ordinary graph. The resulting solver invokes C65-G. Its certified time theorem is distinct from that of the direct ordinary solver (G06). Appendix~\ref{sec:gain} supplies the complete quantitative and formal statements.
+
+\section{Scope and limitations}\label{sec:limits}
+The bound depends on the residual $N$ and on the promised ambient graph or strong shadow. It is a subexponential upper bound for the stated class. Its logarithmic factor comes from charging the positions of long moves. The sufficient numerical constants of the certified model are given in the appendix; no tightness of those constants is asserted. The conventional binary proof applies to the promised encoding. Full Lean certification of the concrete binary implementation remains a separate obligation.
+
+\paragraph{Use of generative AI.}
+Generative AI tools assisted the underlying mathematical investigation, formulation and checking of arguments, computer-aided formalization in Lean, review and editing of the earlier manuscript, and the reorganization, drafting and internal consistency checks in this version. Lean's kernel, rather than the generative tools, checked the formal proof objects. Internal and AI-assisted checks do not constitute peer review. The human author is responsible for verifying the mathematics, citations and disclosure and for all material submitted.
