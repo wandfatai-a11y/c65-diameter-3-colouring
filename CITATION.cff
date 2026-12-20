@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: >-
   List 3-Colouring on Graphs of Diameter at Most Three and Its Correspondence
   Generalization — Lean 4 RAM Verification and a Binary Simulation Proof
-message: If you refer to this work, please cite it as below.
+message: Cite the refined article for its exposition and the software deposit for the archived Lean implementation.
 type: software
 authors:
   - family-names: Figueira de Ataide
@@ -39,3 +39,14 @@ keywords:
 license: Apache-2.0
 version: 1.1.0
 date-released: '2026-12-20'
+
+preferred-citation:
+  type: unpublished
+  title: List 3-Colouring at Diameter Three via Persistent Weighted Routes
+  authors:
+    - family-names: Figueira de Ataide
+      given-names: Wandson
+  year: 2026
+  month: 12
+  url: https://wandfatai-a11y.github.io/c65-diameter-3-colouring/
+  notes: Independent refined research article, published on GitHub on 20 December 2026.

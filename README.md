@@ -3,6 +3,8 @@
 
 ## Recommended scientific reading
 
+[Article page, abstract and citation](https://wandfatai-a11y.github.io/c65-diameter-3-colouring/) · [Direct PDF](https://wandfatai-a11y.github.io/c65-diameter-3-colouring/C65_RESEARCH_ARTICLE.pdf).
+
 **[List 3-Colouring at Diameter Three via Persistent Weighted Routes (PDF)](article/refined/C65_RESEARCH_ARTICLE.pdf)**, by Wandson Figueira de Ataide, Independent Researcher. The refined article expands the mathematical proofs and reorganizes the exposition of the same three certified results. The [Markdown article](article/refined/C65_RESEARCH_ARTICLE.md), [LaTeX sources](article/refined/), and [article reproduction instructions](article/refined/REPRODUCTION.md) are available here.
 
 | Resource | Link |

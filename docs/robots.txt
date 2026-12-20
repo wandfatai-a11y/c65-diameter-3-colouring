@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /c65-diameter-3-colouring/
+Sitemap: https://wandfatai-a11y.github.io/c65-diameter-3-colouring/sitemap.xml

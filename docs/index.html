@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Subexponential Algorithm for List 3-Colouring on Graphs of Diameter at Most Three</title>
+  <meta name="description" content="A subexponential algorithm for list 3-colouring of diameter-3 graphs, with formal verification of correctness and priced RAM time in Lean 4.">
+  <meta name="citation_title" content="List 3-Colouring at Diameter Three via Persistent Weighted Routes">
+  <meta name="citation_author" content="Wandson Figueira de Ataide">
+  <meta name="citation_publication_date" content="2026/12/20">
+  <meta name="citation_pdf_url" content="https://wandfatai-a11y.github.io/c65-diameter-3-colouring/C65_RESEARCH_ARTICLE.pdf">
+  <meta name="citation_abstract_html_url" content="https://wandfatai-a11y.github.io/c65-diameter-3-colouring/">
+  <meta name="citation_language" content="en">
+  <meta name="DC.title" content="List 3-Colouring at Diameter Three via Persistent Weighted Routes">
+  <meta name="DC.creator" content="Wandson Figueira de Ataide">
+  <meta name="DC.date" content="2026-12-20">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <meta name="DC.identifier" content="https://wandfatai-a11y.github.io/c65-diameter-3-colouring/">
+  <meta name="DC.relation" content="https://doi.org/10.5281/zenodo.25462747">
+  <meta name="DC.description" content="We give a deterministic algorithm that decides List 3-Colouring on simple graphs of diameter at most three and constructs a colouring when one exists. If n is the length of the encoded input and N is the number of three-element lists after initial singleton propagation, the running time is n^{O(1)}2^{O(√(N log₂(N+2)))}. The key step fixes weighted length-three routes in the current graph, chooses one affine sample by deterministic enumeration and trims excessive endpoint loads. In a surviving branch, a route can keep contributing when an interior list shrinks, by changing its target from that interior vertex to the original endpoint. A bound on the charge of each current target gives progress across a macro-phase. The same bound holds for three-colour binary constraint instances whose strong shadow has diameter at most three. The identity matching gives a second algorithm for ordinary list colouring.">
+  <meta name="DC.subject" content="List 3-colouring; List 3-coloring; bounded-diameter graphs; subexponential algorithms; exact algorithms for bounded-diameter graphs; diameter-3 graph colouring complexity; persistent weighted routes; correspondence colouring; Lean 4; machine-checked complexity bounds">
+  <meta property="og:title" content="A Subexponential Algorithm for List 3-Colouring on Graphs of Diameter at Most Three">
+  <meta property="og:description" content="A subexponential algorithm for list 3-colouring of diameter-3 graphs, with formal verification of correctness and priced RAM time in Lean 4.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://wandfatai-a11y.github.io/c65-diameter-3-colouring/">
+  <meta property="og:locale" content="en_GB">
+  <meta property="article:published_time" content="2026-12-20T22:17:27Z">
+  <link rel="canonical" href="https://wandfatai-a11y.github.io/c65-diameter-3-colouring/">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://wandfatai-a11y.github.io/c65-diameter-3-colouring/#article",
+  "url": "https://wandfatai-a11y.github.io/c65-diameter-3-colouring/",
+  "headline": "List 3-Colouring at Diameter Three via Persistent Weighted Routes",
+  "name": "List 3-Colouring at Diameter Three via Persistent Weighted Routes",
+  "author": {
+    "@type": "Person",
+    "name": "Wandson Figueira de Ataide"
+  },
+  "datePublished": "2026-12-20",
+  "inLanguage": "en",
+  "abstract": "We give a deterministic algorithm that decides List 3-Colouring on simple graphs of diameter at most three and constructs a colouring when one exists. If n is the length of the encoded input and N is the number of three-element lists after initial singleton propagation, the running time is n^{O(1)}2^{O(√(N log₂(N+2)))}. The key step fixes weighted length-three routes in the current graph, chooses one affine sample by deterministic enumeration and trims excessive endpoint loads. In a surviving branch, a route can keep contributing when an interior list shrinks, by changing its target from that interior vertex to the original endpoint. A bound on the charge of each current target gives progress across a macro-phase. The same bound holds for three-colour binary constraint instances whose strong shadow has diameter at most three. The identity matching gives a second algorithm for ordinary list colouring.",
+  "description": "A subexponential algorithm for list 3-colouring of diameter-3 graphs, with formal verification of correctness and priced RAM time in Lean 4.",
+  "keywords": [
+    "List 3-colouring",
+    "List 3-coloring",
+    "bounded-diameter graphs",
+    "subexponential algorithms",
+    "exact algorithms for bounded-diameter graphs",
+    "diameter-3 graph colouring complexity",
+    "persistent weighted routes",
+    "correspondence colouring",
+    "Lean 4",
+    "machine-checked complexity bounds"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://wandfatai-a11y.github.io/c65-diameter-3-colouring/"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://wandfatai-a11y.github.io/c65-diameter-3-colouring/C65_RESEARCH_ARTICLE.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "isBasedOn": {
+    "@type": "SoftwareSourceCode",
+    "name": "List 3-Colouring on Graphs of Diameter at Most Three and Its Correspondence Generalization — Lean 4 RAM Verification and a Binary Simulation Proof",
+    "softwareVersion": "1.1.0",
+    "identifier": "10.5281/zenodo.25462747",
+    "url": "https://doi.org/10.5281/zenodo.25462747",
+    "codeRepository": "https://github.com/wandfatai-a11y/c65-diameter-3-colouring"
+  },
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "url": "https://doi.org/10.1007/s00453-014-9949-6",
+      "description": "George B. Mertzios and Paul G. Spirakis. Algorithms and Almost Tight Results for 3-Colorability of Small Diameter Graphs. Algorithmica 74(1), 385–414, 2016."
+    },
+    {
+      "@type": "CreativeWork",
+      "url": "https://doi.org/10.4230/LIPIcs.ESA.2021.37",
+      "description": "Michał Dębski, Marta Piecyk, and Paweł Rzążewski. Faster 3-Coloring of Small-Diameter Graphs. ESA 2021, LIPIcs 204, 37:1–37:15."
+    },
+    {
+      "@type": "CreativeWork",
+      "url": "https://doi.org/10.4230/LIPIcs.WG.2026.19",
+      "description": "Carla Groenland, Hidde Koerts, and Sophie Spirkl. Faster 3-Colouring Algorithm for Graphs of Diameter 3. 52nd International Workshop on Graph-Theoretic Concepts in Computer Science (WG 2026), LIPIcs 376, 19:1–19:13."
+    },
+    {
+      "@type": "CreativeWork",
+      "url": "https://arxiv.org/abs/1508.03437",
+      "description": "Zdeněk Dvořák and Luke Postle. Correspondence coloring and its application to list-coloring planar graphs without cycles of lengths 4 to 8. Journal of Combinatorial Theory, Series B 129, 38–54, 2018."
+    },
+    {
+      "@type": "CreativeWork",
+      "url": "https://doi.org/10.1007/978-3-030-79876-5_37",
+      "description": "Leonardo de Moura and Sebastian Ullrich. The Lean 4 Theorem Prover and Programming Language. CADE 2021, LNCS 12699, 625–635."
+    },
+    {
+      "@type": "CreativeWork",
+      "url": "https://doi.org/10.1145/3372885.3373824",
+      "description": "The mathlib Community. The Lean Mathematical Library. CPP 2020, 367–381."
+    },
+    {
+      "@type": "CreativeWork",
+      "url": "https://doi.org/10.5281/zenodo.25462747",
+      "description": "Wandson Figueira de Ataide. List 3-Colouring on Graphs of Diameter at Most Three and Its Correspondence Generalization — Lean 4 RAM Verification and a Binary Simulation Proof. Zenodo software deposit v1.1.0, 20 December 2026."
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to article</a>
+  <nav class="layout top" aria-label="Article sections">
+    <a class="project" href="https://wandfatai-a11y.github.io/c65-diameter-3-colouring/">Research article</a>
+    <div><a href="#abstract">Abstract</a><a href="#verification">Verification</a><a href="#cite">Cite</a><a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring">GitHub</a></div>
+  </nav>
+  <main class="layout" id="content">
+    <article>
+      <header class="hero">
+        <h1>A Subexponential Algorithm for List 3-Colouring on Graphs of Diameter at Most Three</h1>
+        <p class="paper-title"><cite>List 3-Colouring at Diameter Three via Persistent Weighted Routes</cite></p>
+        <p class="byline">Wandson Figueira de Ataide <span>Independent Researcher</span></p>
+        <p class="edition">Refined research article · <time datetime="2026-12-20">20 December 2026</time></p>
+        <div class="reading">
+          <a class="primary" href="C65_RESEARCH_ARTICLE.pdf">Read the PDF <span>252 KiB</span></a>
+          <a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/article/refined/C65_RESEARCH_ARTICLE.md">Markdown</a>
+          <a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/tree/471859e1f0c31473e687a14b5f42ad88576da667/article/refined">LaTeX and figures</a>
+        </div>
+      </header>
+      <section id="abstract">
+        <h2>Abstract</h2>
+        <p>We give a deterministic algorithm that decides List 3-Colouring on simple graphs of diameter at most three and constructs a colouring when one exists. If n is the length of the encoded input and N is the number of three-element lists after initial singleton propagation, the running time is <span class="formula" aria-label="n to a constant power times two to order square root of N log base two of N plus two"><var>n</var><sup>O(1)</sup> · 2<sup>O(√(<var>N</var> log₂(<var>N</var>+2)))</sup></span>. The key step fixes weighted length-three routes in the current graph, chooses one affine sample by deterministic enumeration and trims excessive endpoint loads. In a surviving branch, a route can keep contributing when an interior list shrinks, by changing its target from that interior vertex to the original endpoint. A bound on the charge of each current target gives progress across a macro-phase. The same bound holds for three-colour binary constraint instances whose strong shadow has diameter at most three. The identity matching gives a second algorithm for ordinary list colouring.</p>
+      </section>
+      <section id="result">
+        <h2>Main result</h2>
+        <div class="theorem">
+          <p>On a canonically represented simple graph of diameter at most three with colour lists in {0, 1, 2}, C65 deterministically decides whether a valid colouring exists and reconstructs one when it does.</p>
+          <p class="math"><span class="formula" aria-label="n to a constant power times two to order square root of N log base two of N plus two"><var>n</var><sup>O(1)</sup> · 2<sup>O(√(<var>N</var> log₂(<var>N</var>+2)))</sup></span></p>
+          <p><var>n</var> is the binary input length and <var>N</var> counts the three-element lists after initial singleton propagation. The same asymptotic bound holds for C65-G under the strong-shadow diameter promise and for ordinary list colouring via the identity specialization.</p>
+        </div>
+        <h3>Persistent weighted routes</h3>
+        <p>The algorithm distinguishes the ambient graph from the subgraph on ternary vertices. When the preliminary rules do not apply, it fixes weighted short routes in the latter, selects an affine sample deterministically, and trims endpoint loads. After a pin, a route can keep contributing as its target migrates from an interior vertex to its original endpoint. A bound on mass per current target turns the surviving weight into distinct destinations. The runtime charges rejected attempts and uses a global potential to sum the work over recursive levels.</p>
+      </section>
+      <section id="literature">
+        <h2>Complexity of diameter-three graph colouring</h2>
+        <p>Writing <var>v</var> for the number of vertices, <a href="https://doi.org/10.1007/s00453-014-9949-6">Mertzios and Spirakis</a> give a 2<sup>O(√(<var>v</var> log <var>v</var>))</sup> algorithm for ordinary 3-colouring at diameter two and study structural and hardness bounds at diameter three. <a href="https://doi.org/10.4230/LIPIcs.ESA.2021.37">Dębski, Piecyk and Rzążewski</a> give a 2<sup>O((<var>v</var> log <var>v</var>)<sup>2/3</sup>)</sup> algorithm for List 3-Coloring at diameter three. <a href="https://doi.org/10.4230/LIPIcs.WG.2026.19">Groenland, Koerts and Spirkl</a> give 2<sup>O(<var>v</var><sup>2/3−ε</sup>)</sup> for each fixed 0 &lt; ε &lt; 1/33. C65 analyzes a different quiet-state rule for the same ordinary diameter-three task. Its subexponential dependence is expressed in the post-propagation measure <var>N</var>, with <var>N</var> ≤ <var>v</var>. The generalized problem uses binary tables and a bounded-diameter strong shadow.</p>
+      </section>
+      <section id="verification">
+        <h2>Formal verification in Lean 4</h2>
+        <p>Lean 4.19.0 and Mathlib verify deterministic execution, correctness, reconstruction and time in the declared priced RAM model. The polynomial degrees in the certified vertex-count bounds are 10,320, 5,220 and 5,220, respectively.</p>
+        <ul class="theorems">
+          <li><a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/SmallDiameterColoring/C65TimeBound20.lean"><code>c65_time_bound</code></a> — direct ordinary solver</li>
+          <li><a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/SmallDiameterColoring/C65GainTimeBound21.lean"><code>c65g_time_bound</code></a> — generalized constraints</li>
+          <li><a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/SmallDiameterColoring/C65IdentityTimeBound22.lean"><code>c65_identity_time_bound22</code></a> — identity specialization</li>
+        </ul>
+        <p>Appendix B gives a conventional mathematical transfer to deterministic binary multitape Turing machines with bit cost at most <var>A</var>(<var>T</var> + <var>L</var> + 1)<sup>3</sup>, where <var>T</var> is the certified RAM tariff and <var>L</var> is the input length. Full binary refinement and cost certification in Lean remain open. The bound applies to the stated promised inputs and concerns a subexponential algorithm for these classes.</p>
+        <p>AI tools assisted the research, formalization, audits and writing. The work is independent and has yet to undergo human academic peer review. The literature comparison does not establish scientific priority.</p>
+        <p><a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/CORRESPONDENCE.md">Article–Lean correspondence</a> · <a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/AXIOM_REPORT.md">Axiom report</a> · <a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/article/binary-appendix/C65_BINARY_SIMULATION_APPENDIX_EN.md">Binary simulation appendix</a></p>
+      </section>
+      <section id="reproduce">
+        <h2>Reproduction</h2>
+        <p>Use the <a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/REPRODUCIBILITY.md">Lean reproduction instructions</a> with the pinned dependencies for the three time theorems. The <a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/blob/471859e1f0c31473e687a14b5f42ad88576da667/article/refined/REPRODUCTION.md">article build instructions</a> cover LaTeX and the web rendering. The PDF served here is a byte-identical copy of the refined paper in the <a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/commit/471859e1f0c31473e687a14b5f42ad88576da667">reference commit</a>.</p>
+      </section>
+      <section id="cite">
+        <h2>Citation</h2>
+        <div class="citations">
+          <div><h3>Refined research article</h3><p>Figueira de Ataide, Wandson. <cite>List 3-Colouring at Diameter Three via Persistent Weighted Routes</cite>. Independent research article, GitHub, 20 December 2026. <a href="https://wandfatai-a11y.github.io/c65-diameter-3-colouring/">Article page</a>.</p></div>
+          <div><h3>Companion software deposit</h3><p>Figueira de Ataide, Wandson. <cite>List 3-Colouring on Graphs of Diameter at Most Three and Its Correspondence Generalization — Lean 4 RAM Verification and a Binary Simulation Proof</cite>. Zenodo, version 1.1.0, 20 December 2026. <a href="https://doi.org/10.5281/zenodo.25462747">Version DOI</a> · <a href="https://doi.org/10.5281/zenodo.25268876">Concept DOI</a> · <a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring/releases/tag/v1.1.0">GitHub release</a>.</p></div>
+        </div>
+        <p>The version DOI identifies the archived software and technical edition. Cite the refined article using this page or the pinned GitHub revision.</p>
+        <p><a href="references.bib">Download BibTeX for both works</a></p>
+      </section>
+      <section id="references">
+        <h2>References</h2>
+        <ol>
+        <li>George B. Mertzios and Paul G. Spirakis. <cite>Algorithms and Almost Tight Results for 3-Colorability of Small Diameter Graphs</cite>. Algorithmica 74(1), 385–414, 2016. <a href="https://doi.org/10.1007/s00453-014-9949-6">DOI</a></li>
+        <li>Michał Dębski, Marta Piecyk, and Paweł Rzążewski. <cite>Faster 3-Coloring of Small-Diameter Graphs</cite>. ESA 2021, LIPIcs 204, 37:1–37:15. <a href="https://doi.org/10.4230/LIPIcs.ESA.2021.37">DOI</a></li>
+        <li>Carla Groenland, Hidde Koerts, and Sophie Spirkl. <cite>Faster 3-Colouring Algorithm for Graphs of Diameter 3</cite>. 52nd International Workshop on Graph-Theoretic Concepts in Computer Science (WG 2026), LIPIcs 376, 19:1–19:13. <a href="https://doi.org/10.4230/LIPIcs.WG.2026.19">DOI</a></li>
+        <li>Zdeněk Dvořák and Luke Postle. <cite>Correspondence coloring and its application to list-coloring planar graphs without cycles of lengths 4 to 8</cite>. Journal of Combinatorial Theory, Series B 129, 38–54, 2018. <a href="https://arxiv.org/abs/1508.03437">arXiv</a></li>
+        <li>Leonardo de Moura and Sebastian Ullrich. <cite>The Lean 4 Theorem Prover and Programming Language</cite>. CADE 2021, LNCS 12699, 625–635. <a href="https://doi.org/10.1007/978-3-030-79876-5_37">DOI</a></li>
+        <li>The mathlib Community. <cite>The Lean Mathematical Library</cite>. CPP 2020, 367–381. <a href="https://doi.org/10.1145/3372885.3373824">DOI</a></li>
+        <li>Wandson Figueira de Ataide. <cite>List 3-Colouring on Graphs of Diameter at Most Three and Its Correspondence Generalization — Lean 4 RAM Verification and a Binary Simulation Proof</cite>. Zenodo software deposit v1.1.0, 20 December 2026. <a href="https://doi.org/10.5281/zenodo.25462747">DOI</a></li>
+        </ol>
+      </section>
+    </article>
+  </main>
+  <footer class="layout"><a href="https://github.com/wandfatai-a11y/c65-diameter-3-colouring">Source repository</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+</body>
+</html>
