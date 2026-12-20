@@ -1,0 +1,122 @@
+[
+  {
+    "command": "public_commit",
+    "status": 0,
+    "seconds": 0.02
+  },
+  {
+    "command": "lean_version",
+    "status": 0,
+    "seconds": 0.047
+  },
+  {
+    "command": "lake_version",
+    "status": 0,
+    "seconds": 0.046
+  },
+  {
+    "command": "dep_mathlib",
+    "status": 0,
+    "seconds": 0.021
+  },
+  {
+    "command": "dep_plausible",
+    "status": 0,
+    "seconds": 0.02
+  },
+  {
+    "command": "dep_LeanSearchClient",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_importGraph",
+    "status": 0,
+    "seconds": 0.018
+  },
+  {
+    "command": "dep_proofwidgets",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_aesop",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_Qq",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_batteries",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_Cli",
+    "status": 0,
+    "seconds": 0.018
+  },
+  {
+    "command": "Round25ControlCall",
+    "status": 0,
+    "seconds": 13.202
+  },
+  {
+    "command": "Round25ControlFrame",
+    "status": 0,
+    "seconds": 13.721
+  },
+  {
+    "command": "Round25ControlOuter",
+    "status": 0,
+    "seconds": 12.687
+  },
+  {
+    "command": "Round25ControlStack",
+    "status": 0,
+    "seconds": 12.753
+  },
+  {
+    "command": "Round25CostInput",
+    "status": 0,
+    "seconds": 12.063
+  },
+  {
+    "command": "Round25DispatchPair",
+    "status": 0,
+    "seconds": 9.152
+  },
+  {
+    "command": "Round25DispatchReadPair",
+    "status": 0,
+    "seconds": 9.655
+  },
+  {
+    "command": "Round25InputEntry",
+    "status": 0,
+    "seconds": 9.715
+  },
+  {
+    "command": "Round25CostTrace",
+    "status": 0,
+    "seconds": 10.0
+  },
+  {
+    "command": "Round25DispatchResource",
+    "status": 0,
+    "seconds": 8.654
+  },
+  {
+    "command": "Round25OutputHeader",
+    "status": 0,
+    "seconds": 9.991
+  },
+  {
+    "command": "Round25Audit",
+    "status": 0,
+    "seconds": 24.622
+  }
+]

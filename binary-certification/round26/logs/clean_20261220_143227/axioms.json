@@ -1,0 +1,545 @@
+{
+  "SmallDiameterColoring.D3C65.Gain.c65g_time_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.D3C65.c65_identity_time_bound22": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.D3C65.c65_time_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.stmtDepth.eq_1": [],
+  "SmallDiameterColoring.SIM24.stmtDepth.eq_2": [],
+  "SmallDiameterColoring.SIM24.stmtDepth.eq_3": [],
+  "SmallDiameterColoring.SIM24.stmtDepth.eq_4": [],
+  "SmallDiameterColoring.SIM24.stmtDepth.eq_5": [],
+  "SmallDiameterColoring.SIM24.stmtDepth.eq_6": [],
+  "SmallDiameterColoring.SIM24.stmtDepth.eq_7": [],
+  "SmallDiameterColoring.SIM26.BinaryProgram.mk.inj": [],
+  "SmallDiameterColoring.SIM26.BinaryProgram.mk.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.BinaryProgram.mk.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Catalog.mk.inj": [],
+  "SmallDiameterColoring.SIM26.Catalog.mk.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Catalog.mk.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.CatalogState.mk.inj": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.CatalogState.mk.injEq": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.CatalogState.mk.sizeOf_spec": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.CheckedResult.badPC.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.CheckedResult.done.inj": [],
+  "SmallDiameterColoring.SIM26.CheckedResult.done.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.CheckedResult.done.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.CheckedResult.exhausted.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Code._sizeOf_2_eq": [],
+  "SmallDiameterColoring.SIM26.Code._sizeOf_3_eq": [],
+  "SmallDiameterColoring.SIM26.Code.atom.inj": [],
+  "SmallDiameterColoring.SIM26.Code.atom.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Code.atom.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Code.branch.inj": [],
+  "SmallDiameterColoring.SIM26.Code.branch.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Code.branch.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Code.dispatch.inj": [],
+  "SmallDiameterColoring.SIM26.Code.dispatch.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Code.dispatch.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Code.loop.inj": [],
+  "SmallDiameterColoring.SIM26.Code.loop.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Code.loop.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Code.seq.inj": [],
+  "SmallDiameterColoring.SIM26.Code.seq.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Code.seq.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Code.skip.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Code.unaryEq.inj": [],
+  "SmallDiameterColoring.SIM26.Code.unaryEq.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Code.unaryEq.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Fixtures.Fixture.mk.inj": [],
+  "SmallDiameterColoring.SIM26.Fixtures.Fixture.mk.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Fixtures.Fixture.mk.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Fixtures.SourceStats.mk.inj": [],
+  "SmallDiameterColoring.SIM26.Fixtures.SourceStats.mk.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Fixtures.SourceStats.mk.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Fixtures.complete._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Fixtures.complete._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Fixtures.graphCases._proof_7": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Fixtures.graphCases._proof_8": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Instr.halt.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Instr.jump.inj": [],
+  "SmallDiameterColoring.SIM26.Instr.jump.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Instr.jump.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Instr.select.inj": [],
+  "SmallDiameterColoring.SIM26.Instr.select.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Instr.select.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Instr.step.inj": [],
+  "SmallDiameterColoring.SIM26.Instr.step.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Instr.step.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Instr.test.inj": [],
+  "SmallDiameterColoring.SIM26.Instr.test.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Instr.test.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.argsCollect.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.argsCons.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.argsFault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.argsNil.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.argsResume.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.binApply.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.binFault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.binPush.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.binSwitch.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.bindInstall.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.bindPush.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.callEnter.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.callMissing.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.callPush.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.done.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.enumList_getElem?_to_CtorIdx_eq": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.Case.fstFault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.fstPush.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.fstRead.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.iteFault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.itePush.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.iteSelect.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.literal.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.nilPush.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.nilTest.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.nilValue.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.pairBuild.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.pairPush.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.pairSwitch.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.retFault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.sndFault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.sndPush.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.sndRead.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.varFault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.varNext.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Case.varZero.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Outcome.advance.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Outcome.enumList_getElem?_to_CtorIdx_eq": [],
+  "SmallDiameterColoring.SIM26.Inventory.Outcome.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.Outcome.fault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Outcome.halt.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Inventory.Outcome.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM26.Inventory.booleanRows.eq_1": [],
+  "SmallDiameterColoring.SIM26.Inventory.boolean_classifier": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.boolean_row_count": [],
+  "SmallDiameterColoring.SIM26.Inventory.classifier_covers": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.classifier_exact": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.classify.eq_1": [],
+  "SmallDiameterColoring.SIM26.Inventory.executionOutcome.eq_1": [],
+  "SmallDiameterColoring.SIM26.Inventory.instDecidableEqCase._proof_1": [],
+  "SmallDiameterColoring.SIM26.Inventory.instDecidableEqCase._proof_2": [],
+  "SmallDiameterColoring.SIM26.Inventory.instDecidableEqOutcome._proof_4": [],
+  "SmallDiameterColoring.SIM26.Inventory.instDecidableEqOutcome._proof_5": [],
+  "SmallDiameterColoring.SIM26.Inventory.instFintypeCase._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.instFintypeOutcome._proof_6": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.legitimate.eq_1": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_1": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_10": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_2": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_3": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_4": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_5": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_6": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_7": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_8": [],
+  "SmallDiameterColoring.SIM26.Inventory.outcome.eq_9": [],
+  "SmallDiameterColoring.SIM26.Inventory.reachable_boolean_classifier": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.reachable_boolean_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.reachable_boolean_row._proof_7": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.reachable_literal_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.row_count": [],
+  "SmallDiameterColoring.SIM26.Inventory.row_exists": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Inventory.rows_nodup": [],
+  "SmallDiameterColoring.SIM26.Op.pop.inj": [],
+  "SmallDiameterColoring.SIM26.Op.pop.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Op.pop.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Op.push.inj": [],
+  "SmallDiameterColoring.SIM26.Op.push.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Op.push.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Op.transfer.inj": [],
+  "SmallDiameterColoring.SIM26.Op.transfer.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Op.transfer.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Row.mk.inj": [],
+  "SmallDiameterColoring.SIM26.Row.mk.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Row.mk.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Test.empty.inj": [],
+  "SmallDiameterColoring.SIM26.Test.empty.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Test.empty.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Test.head.inj": [],
+  "SmallDiameterColoring.SIM26.Test.head.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Test.head.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.Test.not.inj": [],
+  "SmallDiameterColoring.SIM26.Test.not.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.Test.not.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.TestState.mk.inj": [],
+  "SmallDiameterColoring.SIM26.TestState.mk.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.TestState.mk.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM26.bank._proof_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.billed_wire_heap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.billed_wire_heap._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.binary_micro_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.checked_halt_tapes_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.checked_input_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.checked_result_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.checker_run_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.compileTest.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.compileTest.eq_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.compileTest.eq_3": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.executeChecked.eq_1": [],
+  "SmallDiameterColoring.SIM26.executeChecked.eq_2": [],
+  "SmallDiameterColoring.SIM26.finiteMachine._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.finiteMachine._proof_3": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.finiteMachine._proof_4": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.finiteMachine._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.finiteMachine.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.finite_depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.finite_depth._proof_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.heap_read_null": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.heap_read_offset": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.heap_read_offset._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.heap_read_offset._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.index._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.index._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.index.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.instruction_depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.realCfg.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.tableStep.eq_1": [],
+  "SmallDiameterColoring.SIM26.table_step_keeps_size": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.table_step_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.tapeView.eq_1": [],
+  "SmallDiameterColoring.SIM26.testInitial.eq_1": [],
+  "SmallDiameterColoring.SIM26.testResult.eq_1": [],
+  "SmallDiameterColoring.SIM26.testResult.eq_2": [],
+  "SmallDiameterColoring.SIM26.testResult.eq_3": [],
+  "SmallDiameterColoring.SIM26.test_depth": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.test_initial_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.wireCell.eq_1": [],
+  "SmallDiameterColoring.SIM26.wireCell.eq_2": [],
+  "SmallDiameterColoring.SIM26.wireField.eq_1": [],
+  "SmallDiameterColoring.SIM26.wireHeap.eq_1": [],
+  "SmallDiameterColoring.SIM26.wireHeap_allocate": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.wireHeap_length_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.wireHeap_length_le._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM26.wireHeap_length_le._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Turing.haltList.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Turing.initList.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26Fixtures.0._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26Fixtures.0._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26Fixtures.0._proof_3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26Fixtures.0._proof_4": [
+    "propext"
+  ],
+  "_private.Round26HeapBound.0.SmallDiameterColoring.SIM26.flatLength": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26HeapBound.0.SmallDiameterColoring.SIM26.flatLength._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26HeapBound.0.SmallDiameterColoring.SIM26.wireCell.match_1.eq_1": [],
+  "_private.Round26HeapBound.0.SmallDiameterColoring.SIM26.wireCell.match_1.eq_2": [],
+  "_private.Round26HeapInvariant.0.SmallDiameterColoring.SIM26.readAt_index": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.classify.match_2.eq_1": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.classify.match_2.eq_2": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.classify.match_4.eq_1": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.classify.match_4.eq_2": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_1": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_10": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_2": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_3": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_4": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_5": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_6": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_7": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_8": [],
+  "_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_9": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_1": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_2": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_3": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_4": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_5": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_6": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_7": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_1": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_2": [],
+  "_private.Round26MicroBound.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_3": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.compiled_test": [
+    "propext"
+  ],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.executeChecked.match_1.eq_1": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.executeChecked.match_1.eq_2": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.execute_checked_trace": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.execute_checked_trace._proof_3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_1": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_2": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_3": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_4": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_5": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_6": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_7": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.table_step_real.match_1.eq_1": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.table_step_real.match_1.eq_2": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.tape_update": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.eq_1": [
+    "propext"
+  ],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.eq_2": [
+    "propext"
+  ],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.eq_3": [
+    "propext"
+  ],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.match_1.eq_1": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.match_1.eq_2": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.match_1.eq_3": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_1": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_2": [],
+  "_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_3": []
+}

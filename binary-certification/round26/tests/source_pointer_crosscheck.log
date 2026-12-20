@@ -1,0 +1,7 @@
+[("o-empty", Except.ok ["1", "empty", "0", "1040", "82", "51", "13"]),
+ ("g-empty", Except.ok ["1", "empty", "0", "1824", "143", "91", "13"]),
+ ("i-empty", Except.ok ["1", "empty", "0", "2089", "155", "105", "13"]),
+ ("o-unsat-edge-same-singleton", Except.ok ["0", "unsat-edge-same-singleton", "2", "10061", "1029", "331", "14"]),
+ ("g-unsat-edge-same-singleton", Except.ok ["0", "unsat-edge-same-singleton", "2", "29459", "3261", "828", "21"]),
+ ("i-unsat-edge-same-singleton", Except.ok ["0", "unsat-edge-same-singleton", "2", "42373", "4410", "1248", "43"])]
+EXIT 0 SECONDS 48.8388425

@@ -1,0 +1,112 @@
+{
+  "fuel": 4000000000000,
+  "timeout": 200,
+  "results": [
+    {
+      "halted": true,
+      "transitions": 1512258241,
+      "grouped": 1482362289,
+      "output_bits": "1",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 1512258242,
+      "seconds": 1.053,
+      "id": "o-empty"
+    },
+    {
+      "halted": true,
+      "transitions": 4869264968,
+      "grouped": 4821119516,
+      "output_bits": "1",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 4869264969,
+      "seconds": 1.443,
+      "id": "g-empty"
+    },
+    {
+      "halted": true,
+      "transitions": 8597928115,
+      "grouped": 8538596399,
+      "output_bits": "1",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 8597928116,
+      "seconds": 1.668,
+      "id": "i-empty"
+    },
+    {
+      "halted": true,
+      "transitions": 297978232562,
+      "grouped": 296602765876,
+      "output_bits": "0",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 297978232563,
+      "seconds": 34.256,
+      "id": "o-unsat-edge-same-singleton"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 200.029,
+      "id": "g-unsat-edge-same-singleton"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 200.031,
+      "id": "i-unsat-edge-same-singleton"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 200.022,
+      "id": "o-sat-edge-singleton-propagation"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 200.026,
+      "id": "g-sat-edge-singleton-propagation"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 200.024,
+      "id": "i-sat-edge-singleton-propagation"
+    },
+    {
+      "halted": false,
+      "transitions": 4000000000000,
+      "grouped": 3992619930872,
+      "output_bits": "",
+      "fault_bits": "",
+      "pc": 2872,
+      "clean": false,
+      "outcome": "fuel",
+      "seconds": 190.666,
+      "id": "o-sat-triangle-three-colors"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 200.022,
+      "id": "g-sat-triangle-three-colors"
+    },
+    {
+      "halted": false,
+      "transitions": 4000000000000,
+      "grouped": 3992679377314,
+      "output_bits": "",
+      "fault_bits": "",
+      "pc": 2683,
+      "clean": false,
+      "outcome": "fuel",
+      "seconds": 186.38,
+      "id": "i-sat-triangle-three-colors"
+    }
+  ]
+}

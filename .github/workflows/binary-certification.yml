@@ -1,0 +1,34 @@
+name: Binary certification extension
+
+on:
+  push:
+    branches: [binary-certification]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify public and extension integrity
+        run: python3 binary-certification/verify.py --cache "$RUNNER_TEMP/binary-lean" --logs "$RUNNER_TEMP/binary-logs" --integrity-only
+      - uses: leanprover/lean-action@50fcf42d2e460296f1a34b402e990d1b24f8b596
+        with:
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-github-cache: false
+          use-mathlib-cache: true
+          leanchecker: false
+          nanoda: false
+          mk_all-check: false
+          check-reservoir-eligibility: false
+      - name: Build and audit all 68 modules, then reproduce the eight completed tests
+        run: python3 binary-certification/verify.py --cache "$RUNNER_TEMP/binary-lean" --logs "$RUNNER_TEMP/binary-logs" --build-public --tests

@@ -1,0 +1,6 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_25_D3\\extension", "-o", "<historical-workspace>\\work\\r25_clean_20261220_130424\\Round25DispatchPair.olean", "<historical-workspace>\\outputs\\PNP_Lean_25_D3\\extension\\Round25DispatchPair.lean"]
+<historical-workspace>\outputs\PNP_Lean_25_D3\extension\Round25DispatchPair.lean:137:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SmallDiameterColoring.SIM25.Dispatch.split_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0 SECONDS 9.152

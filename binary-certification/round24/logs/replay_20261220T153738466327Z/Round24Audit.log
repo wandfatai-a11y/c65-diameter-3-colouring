@@ -1,0 +1,942 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_24_D3\\extension", "-o", "<historical-workspace>\\work\\r24_replay_clean\\Round24Audit.olean", "<historical-workspace>\\outputs\\PNP_Lean_24_D3\\extension\\Round24Audit.lean"]
+SmallDiameterColoring.SIM24.Loader.load_value (v : SmallDiameterColoring.SIM14.Value) :
+  let init := SmallDiameterColoring.CommonMemory14.initialize15 [] v;
+  let L := (SmallDiameterColoring.SIM24.Loader.wire v).length;
+  ∃ final,
+    Nonempty
+        (Turing.EvalsToInTime SmallDiameterColoring.SIM24.Loader.step
+          (Turing.initList SmallDiameterColoring.SIM24.Loader.machine (SmallDiameterColoring.SIM24.Loader.wire v))
+          (some final) (220 * (L + 1) ^ 2)) ∧
+      SmallDiameterColoring.SIM24.Loader.step final = none ∧
+        final.stk 5 = SmallDiameterColoring.Round23.Memory.heapCode init.memory ∧
+          final.stk 1 = SmallDiameterColoring.SIM24.Loader.refWord init.root ∧
+            final.stk 0 = [] ∧
+              final.stk 3 = [] ∧
+                final.stk 4 = [] ∧
+                  SmallDiameterColoring.CommonMemory14.InputBuild15 [] v init.memory init.root init.cost
+SmallDiameterColoring.SIM24.Control.load_read_root_quadratic (v : SmallDiameterColoring.SIM14.Value) :
+  let init := SmallDiameterColoring.CommonMemory14.initialize15 [] v;
+  let L := (SmallDiameterColoring.SIM24.Loader.wire v).length;
+  ∃ final,
+    Nonempty
+        (Turing.EvalsToInTime SmallDiameterColoring.SIM24.Control.bootStep
+          (Turing.initList SmallDiameterColoring.SIM24.Control.bootReadMachine
+            (SmallDiameterColoring.SIM24.Loader.wire v))
+          (some final) (1234 * (L + 1) ^ 2)) ∧
+      SmallDiameterColoring.SIM24.Control.bootStep final = none ∧
+        (if final.var = some true then some (final.stk 4) else none) =
+            Option.map SmallDiameterColoring.Round23.Memory.cellCode
+              (SmallDiameterColoring.SIM14.HeapControl14.readData init.memory init.root) ∧
+          final.stk 0 = SmallDiameterColoring.Round23.Memory.heapCode init.memory ∧
+            SmallDiameterColoring.CommonMemory14.InputBuild15 [] v init.memory init.root init.cost
+SmallDiameterColoring.SIM24.Emit.emit_reconstructed_ordinary {n : ℕ} (ans : Option (SmallDiameterColoring.Coloring n))
+  {h : SmallDiameterColoring.CommonMemory14.Heap} {root : ℕ}
+  (rep :
+    SmallDiameterColoring.CommonMemory14.Represents h root
+      (SmallDiameterColoring.D3C65.OrdinaryControl20.answerVal20 ans)) :
+  ∃ word,
+    SmallDiameterColoring.SIM23.readAnswer h n root = some word ∧
+      Nonempty
+        (Turing.TM2OutputsInTime SmallDiameterColoring.SIM24.Emit.machine
+          (SmallDiameterColoring.SIM16.BinaryInput.valueBits
+            (SmallDiameterColoring.D3C65.OrdinaryControl20.answerVal20 ans))
+          (some word) (3 * n + 5))
+SmallDiameterColoring.SIM24.Emit.emit_reconstructed_gain {n : ℕ} (ans : Option (SmallDiameterColoring.Coloring n))
+  {h : SmallDiameterColoring.CommonMemory14.Heap} {root : ℕ}
+  (rep :
+    SmallDiameterColoring.CommonMemory14.Represents h root
+      (SmallDiameterColoring.D3C65.Gain.Control21.answerVal21 ans)) :
+  ∃ word,
+    SmallDiameterColoring.SIM23.readAnswer h n root = some word ∧
+      Nonempty
+        (Turing.TM2OutputsInTime SmallDiameterColoring.SIM24.Emit.machine
+          (SmallDiameterColoring.SIM16.BinaryInput.valueBits
+            (SmallDiameterColoring.D3C65.Gain.Control21.answerVal21 ans))
+          (some word) (3 * n + 5))
+SmallDiameterColoring.SIM24.ordinary_lowered_with_exact_tariff {n : ℕ} (g : SmallDiameterColoring.Exec.EGraph n)
+  (s : SmallDiameterColoring.Exec.State n) (sc : List.length s ≤ 3 * n) (gc : g.edges.length ≤ n * n)
+  (diameter : SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf g)) {T : ℕ}
+  (run : SmallDiameterColoring.D3C65.OrdinaryControl20.ArticleRAMExecution20 g s T) :
+  SmallDiameterColoring.SIM23.PaidBitPointerRun SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20
+    [SmallDiameterColoring.SIM14.Propagation.edgesVal g, SmallDiameterColoring.SIM14.Propagation.stateVal s,
+      SmallDiameterColoring.SIM14.Value.nat n]
+    SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlBody20
+    (SmallDiameterColoring.D3C65.OrdinaryControl20.answerVal20
+      (SmallDiameterColoring.D3C65.Solver18.articleSolve18 g s))
+    T
+SmallDiameterColoring.SIM24.gain_lowered_with_exact_tariff {n : ℕ}
+  (s : SmallDiameterColoring.D3C65.Gain.Physical19.Flat19 n)
+  (cap : SmallDiameterColoring.D3C65.Gain.Control21.CanonicalFlat21 s) {T : ℕ}
+  (run : SmallDiameterColoring.D3C65.Gain.Control21.GainArticleRAMExecution21 s T) :
+  SmallDiameterColoring.SIM23.PaidBitPointerRun SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21
+    [SmallDiameterColoring.SIM14.Value.nat n, SmallDiameterColoring.SIM14.Propagation.stateVal s.domains,
+      SmallDiameterColoring.SIM14.Propagation.pairsVal s.tables]
+    SmallDiameterColoring.D3C65.Gain.Control21.gainArticleBody21
+    (SmallDiameterColoring.D3C65.Gain.Control21.answerVal21
+      (SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+        (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)))
+    T
+SmallDiameterColoring.SIM24.identity_lowered_with_exact_tariff {n : ℕ} (g : SmallDiameterColoring.Exec.EGraph n)
+  (s : SmallDiameterColoring.Exec.State n) (sc : List.length s ≤ 3 * n) (gc : g.edges.length ≤ n * n) {T : ℕ}
+  (run : SmallDiameterColoring.D3C65.Identity22.RAMExecution22 g s T) :
+  SmallDiameterColoring.SIM23.PaidBitPointerRun SmallDiameterColoring.D3C65.Identity22.program22
+    [SmallDiameterColoring.SIM14.Propagation.edgesVal g, SmallDiameterColoring.SIM14.Propagation.stateVal s,
+      SmallDiameterColoring.SIM14.Value.nat n]
+    SmallDiameterColoring.D3C65.Identity22.entry22
+    (SmallDiameterColoring.D3C65.Gain.Control21.answerVal21 (SmallDiameterColoring.D3C65.Identity22.solve22 g s)) T
+SmallDiameterColoring.SIM24.fintm2_paid_composition (tm : Turing.FinTM2) {p : SmallDiameterColoring.SIM14.Program}
+  {cw T L A k bootCost emitCost : ℕ} {a b : SmallDiameterColoring.SIM14.HeapControl14.Config}
+  {R : SmallDiameterColoring.SIM14.HeapControl14.Config → Turing.TM2.Cfg tm.Γ tm.Λ tm.σ → Prop}
+  (input : List (tm.Γ tm.k₀)) (output : List (tm.Γ tm.k₁)) (length_eq : L = input.length)
+  (run : SmallDiameterColoring.SIM14.HeapControl14.Runs p cw T a b)
+  (boot : ∃ first, R a first ∧ Nonempty (Turing.EvalsToInTime tm.step (Turing.initList tm input) (some first) bootCost))
+  (local_run :
+    ∀ {src dst : SmallDiameterColoring.SIM14.HeapControl14.Config} {spent c : ℕ}
+      {first : Turing.TM2.Cfg tm.Γ tm.Λ tm.σ},
+      SmallDiameterColoring.SIM14.HeapControl14.Runs p cw spent a src →
+        spent + c ≤ T →
+          SmallDiameterColoring.SIM14.HeapControl14.step p cw src = some (dst, c) →
+            R src first →
+              ∃ last, R dst last ∧ Nonempty (Turing.EvalsToInTime tm.step first (some last) (A * (T + L + 1) ^ k * c)))
+  (emit :
+    ∀ (last : Turing.TM2.Cfg tm.Γ tm.Λ tm.σ),
+      R b last → Nonempty (Turing.EvalsToInTime tm.step last (some (Turing.haltList tm output)) emitCost)) :
+  Nonempty (Turing.TM2OutputsInTime tm input (some output) (bootCost + A * (T + input.length + 1) ^ (k + 1) + emitCost))
+SmallDiameterColoring.SIM24.finite_global_budget {tm : Turing.FinTM2} {input : List (tm.Γ tm.k₀)}
+  {output : Option (List (tm.Γ tm.k₁))} {q T boot run emit A A₀ A₁ k k₀ k₁ : ℕ}
+  (clock : Nonempty (Turing.TM2OutputsInTime tm input output (boot + run + emit))) (ram : q ≤ T)
+  (bt : boot ≤ A₀ * (T + input.length + 1) ^ k₀) (rt : run ≤ A * (q + input.length + 1) ^ (k + 1))
+  (et : emit ≤ A₁ * (T + input.length + 1) ^ k₁) :
+  Nonempty (Turing.TM2OutputsInTime tm input output ((A₀ + A + A₁) * (T + input.length + 1) ^ max (max k₀ (k + 1)) k₁))
+SmallDiameterColoring.SIM24.bounded_micro_trace (tm : Turing.FinTM2) {a b : tm.Cfg} {t : ℕ}
+  (run : Nonempty (Turing.EvalsToInTime tm.step a (some b) t)) :
+  ∃ n ≤ SmallDiameterColoring.SIM24.machineDepth tm * t,
+    SmallDiameterColoring.SIM23.Counted (fun x y => SmallDiameterColoring.SIM24.microStep tm x = some y) n
+      (SmallDiameterColoring.SIM24.boundary tm a) (SmallDiameterColoring.SIM24.boundary tm b)
+'SmallDiameterColoring.SIM24.Emit.program.eq_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.step.eq_1' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.port_iter' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.atomToken' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_13._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.put1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.discard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.ready.eq_1' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlTransfer.0.Option.getD.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.routeStmt.eq_1' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_3' does not depend on any axioms
+'_private.Round24ControlTransfer.0.SmallDiameterColoring.SIM24.Control.keepTwo_left' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.Label.fail.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.inputAddress.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.memoryProgram.eq_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.refWord.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_le_certified_charge._proof_38' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.step_micro_trace' depends on axioms: [propext, Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_2._@.Round24Emit._hyg.280' does not depend on any axioms
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_2._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_10._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.program.eq_8' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Emit.statement_bound' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.program.eq_1' depends on axioms: [propext]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_1._@.Round24Emit._hyg.280' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_3._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.transfer_into_lookup._proof_28' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.transfer_into_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.put1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_1._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.instDecidableEqLabel._proof_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_12' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.ofNat_toCtorIdx' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Smoke.checkEmit._proof_2' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_5._@.Round24Loader._hyg.497' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.Label.done.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.banks.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.step.eq_1' depends on axioms: [propext]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.program.match_2.eq_3' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.statement_depth_bound' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_30' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.MemoryPC.allocate.injEq' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_16' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.statement_micro_trace' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.program.eq_10' depends on axioms: [propext]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_25._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.multiply_input_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.color_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.instructionDepth.eq_5' does not depend on any axioms
+'_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_2' does not depend on any axioms
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.program.eq_5' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.discard.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.statement_depth_bound' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.stuff.eq_1' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.reprCell.match_1.eq_1._@.SmallDiameterColoring.CommonMemory14._hyg.292' does not depend on any axioms
+'SmallDiameterColoring.SIM24.boundary_lowered_with_exact_tariff._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.BootPC.lookup.injEq' depends on axioms: [propext]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.addressBanks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_32' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.program.eq_3' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.BootPC.loader.injEq' depends on axioms: [propext]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_21._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.wire.match_1.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.TaggedReadPC.read.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.list_read_lower._proof_2' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.add' depends on axioms: [propext]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_22._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_3' does not depend on any axioms
+'_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.strip_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.reverseHeap_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_7' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.execution._proof_6' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_5' does not depend on any axioms
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.normalize_append_false' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.instFintypeControl._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.program.eq_3' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_9' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_11' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.instFintypeControl._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.TaggedReadPC.read.sizeOf_spec' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at3' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.enumList_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.Label.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.step.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_8' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.banks.eq_1' depends on axioms: [propext]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_9._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_24' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.cell_allocate_lower' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_13' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.instDecidableEqTest._proof_2' does not depend on any axioms
+'_private.Round24ControlRouting.0.Option.elim.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.program.eq_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.route_iter' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_8._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.reverseAddr_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.taggedReaderPorts._proof_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.load_read_root_quadratic._proof_14' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_6' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.wire.eq_3' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.instDecidableEqControl._proof_1' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_4' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.memoryProgram.eq_6' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.Label.atomBit.sizeOf_spec' does not depend on any axioms
+'_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_7' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_20._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.lift_raw_lower' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.program.eq_9' depends on axioms: [propext]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_10._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.keepTwo.eq_1' does not depend on any axioms
+'_private.Round24ControlTransfer.0.SmallDiameterColoring.SIM24.Control.keepTwo_source' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.wire_length' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_1._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_3._@.Round24Emit._hyg.280' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.memoryProgram._proof_27' depends on axioms: [propext]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.emit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.list_read_lower' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.inputWeight15.match_1.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.finish.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget._proof_3' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_28' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.routeStmt.eq_6' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at0' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.eval_heap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.expect.eq_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.go.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.portStmt.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.scan.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.allocate_lookup_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_26._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.pairToken._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.MicroCfg.mk.sizeOf_spec' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.program.eq_13' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.choose.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticCompare.instFintypeTest._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.program.eq_11' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.Label.copyCount.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.CommonMemory14.initialize15.eq_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.port_step' depends on axioms: [propext, Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_4._@.Round24Emit._hyg.280' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_10._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.MicroCfg.mk.injEq' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.put3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.upd0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.trim.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.cells.eq_1' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_7._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'SmallDiameterColoring.SIM24.boundary_lowered_with_exact_tariff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.port_aux' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.emit_answer._proof_5' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.depth_index' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.bind_iter_none' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_2' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.emit_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_6._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.public_heap' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.routeStmt.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticCompare.extend.eq_1' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.bit_pointer_of_certified_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_7' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_21' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.taggedReaderPorts.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.instFintypeLabel._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.emitRight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.memoryProgram.eq_5' depends on axioms: [propext]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.ports.eq_1' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.memoryProgram.eq_7' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.route_depth' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.taggedReadStep.eq_1' depends on axioms: [propext]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.extend_start._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_24._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.MemoryPC.allocate.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.routeStmt.eq_5' does not depend on any axioms
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_5._@.Round24Emit._hyg.280' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticCompare.Test.ofNat_toCtorIdx' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.popCase.eq_1' does not depend on any axioms
+'_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.instructionDepth.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.Label.scan.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_17' depends on axioms: [propext, Quot.sound]
+'Turing.TM2OutputsInTime.eq_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.iterate_counted' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.finishInitial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.inc.sizeOf_spec' does not depend on any axioms
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.instFintypeBootPC.match_2.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.MemoryPC.reverseHeap.sizeOf_spec' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_5._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.program.eq_4' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_6' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.go.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.emit_reconstructed_ordinary._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.heap_bound._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.cell_allocate_lower._proof_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.move_run._proof_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.statement_bound' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_8' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.at2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.routeStmt.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticCompare.statement.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.Label.enumList_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.portStmt.eq_6' does not depend on any axioms
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.single' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.takeLeft._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.cells_append' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_2' depends on axioms: [propext]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_12._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.stackWords._proof_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.statement_depth_bound' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.takeRight._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.installHeap_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.process._proof_6' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.one' depends on axioms: [propext]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.scan._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.portStmt.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.allocate_lookup_machine._proof_28' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.BootPC.terminal.sizeOf_spec' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_2._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.done.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_26' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.scan_bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.finite_global_budget._proof_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.step.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.nodes_weight._proof_5' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.at0' depends on axioms: [propext]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_18._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.move.eq_1' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.inputWeight15.match_1.eq_2' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_17._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.execution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.MemoryPC.installHeap.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.program.eq_5' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.pushBits.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.instructionDepth.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.fail.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.heap_bound._proof_6' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.readAtom.eq_1' depends on axioms: [propext]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_4._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.put0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.second.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.evals_heap_lower._proof_25' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlRouting.0.Option.elim.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Smoke.checkLoader._proof_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.BootPC.loader.sizeOf_spec' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_bit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.expect.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.program.eq_12' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.initialized_length' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.execution._unary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.program._proof_4' depends on axioms: [propext]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_19._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.MemoryPC.lookup.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM24.finite_global_budget._proof_3' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.TaggedReadPC.read.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_35' depends on axioms: [propext, Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.upd1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_11._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.at1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.heapBits.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.instDecidableEqLabel._proof_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.move_run._proof_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.tagged_read._proof_14' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_4' does not depend on any axioms
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_le_certified_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_9._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'SmallDiameterColoring.SIM24.list_read_lower._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.emitRight._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.counted_iterate' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.atomToken._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.BootPC.lookup.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.portStmt.eq_1' does not depend on any axioms
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.restore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.instFintypeBootPC.match_2.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.MemoryPC.lookup.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_6' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.expect.eq_3' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_8._@.Round24Loader._hyg.497' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_14._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.first.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.load_read_root_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_2' depends on axioms: [propext]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM16.Binary.normalizeBits16.match_1.eq_2' does not depend on any axioms
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.execution._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_8' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_4' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.Test.enumList_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.Label.enumList_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.push.eq_1' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_10._@.Round24Loader._hyg.497' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.add.sizeOf_spec' does not depend on any axioms
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.scan_done' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.memoryProgram.eq_3' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.program.eq_1' depends on axioms: [propext]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_7._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.expect.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.CommonMemory14.initialize15.eq_3' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.finite_global_budget' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.finite_time_raise' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.Steps.inTime' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.MemoryPC.stop.sizeOf_spec' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_23._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.move_run._proof_3' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_4._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_9._@.Round24Loader._hyg.497' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.BootPC.lookup.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.wire_length._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.TaggedReadPC.reverseAddr.sizeOf_spec' does not depend on any axioms
+'_private.Round24ControlTransfer.0.SmallDiameterColoring.SIM24.Control.keepTwo_right' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.cell_allocate_lower._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.instFintypeBootPC.match_2.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.bootStep.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_8._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_3' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.route_stepAux' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_4' depends on axioms: [propext]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.Steps.inTime' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.program.eq_4' depends on axioms: [propext]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_15._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.ports_update' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.Label.scan.sizeOf_spec' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.banks_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.heap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_33' depends on axioms: [propext, Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.restore._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.nodes_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.program.match_2.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.strip_address._proof_14' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.process._proof_7' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_1' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_7._@.Round24Loader._hyg.497' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_6._@.Round24Loader._hyg.497' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticCompare.instDecidableEqTest._proof_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.ofNat_toCtorIdx' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.route_run._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_5' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_7._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.instDecidableEqControl._proof_2' does not depend on any axioms
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_5._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.load_read_root._proof_14' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_6._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_9._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.TaggedReadPC.done.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.nodes.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_23' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.execution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.wire.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.payload.eq_1' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.restoreA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.at2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_5' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_5._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.takeLeft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.Label.takeRight.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.program.eq_6' depends on axioms: [propext]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.program.match_2.eq_4' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_13._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.installAddr_run' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.restoreCount.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticCompare.Test.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.Label.start.sizeOf_spec' does not depend on any axioms
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.execution._proof_6' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_12._@.Round24ControlBootRead._hyg.106' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.expect.eq_1' depends on axioms: [propext]
+'_private.Round24ControlTransfer.0.Option.getD.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.instDecidableEqControl._proof_1' does not depend on any axioms
+'_private.Round24ControlTransfer.0.SmallDiameterColoring.SIM24.Control.keepTwo_target' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.Steps.join' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.input_weight_wire._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.MemoryPC.reverseAddress.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.gain_lowered_with_exact_tariff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.taggedReaderPorts._proof_1' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.increment._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.instFintypeLabel._proof_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.clearA.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.heapBits._proof_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.process' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_9' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.input_weight_wire._proof_6' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.MemoryPC.lookup.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.move_run._proof_5' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.takeLeft.sizeOf_spec' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_3' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.stuff_append' depends on axioms: [propext]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_12._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_6._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.instructionDepth.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.instDecidableEqLabel._proof_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.cfg.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.enumList_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.taggedReadProgram._proof_13' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.reprCell.match_1.eq_2._@.SmallDiameterColoring.CommonMemory14._hyg.292' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.routeStmt.eq_7' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._unary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_2._@.Round24Loader._hyg.497' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_3._@.Round24Loader._hyg.497' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.nodes.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.MemoryPC.installAddress.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.color.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.instructionDepth.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.get.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.emit_reconstructed_ordinary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.copyCounter._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_1._@.Round24Loader._hyg.497' does not depend on any axioms
+'_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_5' does not depend on any axioms
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.execution._unary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.copyCounter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.restoreStatement.eq_1' does not depend on any axioms
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.at3' depends on axioms: [propext]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.Steps.inTime' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.bootProgram.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.restoreA.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.routeStmt.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.fintm2_paid_composition' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_18' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.route_run._proof_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_36' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.load_read_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget._proof_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.microStep.eq_1' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.one._proof_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.instDecidableEqControl._proof_2' does not depend on any axioms
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.expect.match_1.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_34' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.finishInitial._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._mutual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.finite_global_budget._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.cfg.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.step.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.Test.lt.sizeOf_spec' does not depend on any axioms
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_11._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.bootProgram.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_6' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.portStmt.eq_7' does not depend on any axioms
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.trim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_3' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.put0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.program.eq_3' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.allocation_dispatch_with_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.halted_ram_charge_unique' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.ofNat_toCtorIdx' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.TaggedReadPC.restoreAddr.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.bounded_micro_trace' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.takeRight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_29' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.extend_lift' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_done' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.initial_cfg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.real_trace' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_16._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.stackWords.eq_1' depends on axioms: [propext]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.at0' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Emit.Label.ofNat_toCtorIdx' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.stopped.eq_1' depends on axioms: [propext]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.program.match_2.eq_2' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_7' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_20' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.put2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.finish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_11._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.lift_raw_lower._proof_38' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.process._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_3' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.routeCfg.eq_1' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.scan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_8._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_14' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_5' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.frame_eq_stuff' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_6' depends on axioms: [propext]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at1' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.wire.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.route_step' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.Test.eq.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.memoryProgram.eq_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.step_micro_trace._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.memoryProgram.eq_1' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.pairToken' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.shift.sizeOf_spec' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.atomLoop._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.Test.le.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.bootProgram.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.restoreSum.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.memory_instruction_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.program.eq_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.nodes.eq_3' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.restoreSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.upd2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_2' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.clearA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.stackWords.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.instDecidableEqLabel._proof_2' does not depend on any axioms
+'SmallDiameterColoring.CommonMemory14.initialize15.eq_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.stopped.eq_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.identity_lowered_with_exact_tariff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.put.eq_1' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.inputWeight15.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.subtract_input_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.portStmt.eq_3' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.atomLoop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.emit_reconstructed_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.taggedReaderPorts._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.ordinary_lowered_with_exact_tariff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_15' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.Label.tag.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.load_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.instructionDepth.eq_4' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.runTicks' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_22' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.memoryStep.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._mutual' depends on axioms: [propext, Quot.sound]
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.stop_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at4' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_11._@.Round24Loader._hyg.497' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticCompare.stackWords._proof_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.wire.eq_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.heap_evals_runs_lower' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticCompare.compare_input_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_4._@.Round24ControlMemory._hyg.29' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.tagged_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Loader.Label.putRight.sizeOf_spec' does not depend on any axioms
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.TaggedReadPC.strip.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.wire.eq_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_27' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_31' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM16.Binary.normalizeBits16.match_1.eq_1' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.depth_allocate' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.portStmt.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_5' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.cells_singleton' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.emit.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.normalize_input_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_3._@.Round24ControlTaggedRead._hyg.19' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.program.eq_7' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.heap_evals_runs_lower._proof_37' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_10' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.halt_label' depends on axioms: [propext]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_12._@.Round24Loader._hyg.497' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.expect._proof_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.MemoryPC.allocate.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Control.keepTwo_wordBanks' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.put2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.eval_heap_lower._proof_19' depends on axioms: [propext, Quot.sound]
+'_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_2' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.finishHeap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.BootPC.loader.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM24.MicroCfg.mk.inj' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.restoreCounter._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.port_run' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.bounded_micro_trace._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.unary_shift' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_4._@.Round24Loader._hyg.497' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Emit.Label.restore.sizeOf_spec' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_13._@.Round24Loader._hyg.497' does not depend on any axioms
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.execution._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.count.eq_1' does not depend on any axioms
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.at1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.PortsRel.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.process._proof_8' depends on axioms: [propext, Quot.sound]
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.Loader.Label.atomTag.sizeOf_spec' does not depend on any axioms
+'_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Control.TaggedReadPC.fault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.ArithmeticSubtract.program.eq_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.evals_heap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.extend_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.normalize_append_true' does not depend on any axioms
+'_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.restoreCounter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Loader.input_weight_wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.program.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Control.instructionDepth.eq_1' does not depend on any axioms
+'_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.start_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+EXIT 0 SECONDS 33.621

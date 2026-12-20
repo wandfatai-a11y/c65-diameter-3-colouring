@@ -1,0 +1,5 @@
+ROM words: 12138
+nested calls with variable indices 1 and 2: steps=199509, halted=true, output=[true, false, false, false, true, true, false], fault=[]
+checked FinTM2 steps=199510 clean=true
+malformed serialized input: steps=1713, halted=true, output=[], fault=[false]
+EXIT 0

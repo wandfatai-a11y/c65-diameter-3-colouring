@@ -1,0 +1,3 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_25_D3\\extension", "-o", "<historical-workspace>\\work\\r25_clean_20261220_130424\\Round25InputEntry.olean", "<historical-workspace>\\outputs\\PNP_Lean_25_D3\\extension\\Round25InputEntry.lean"]
+
+EXIT 0 SECONDS 9.715

@@ -1,0 +1,10 @@
+["<historical-workspace>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe", "-B", "scripts/verify_integrity.py"]
+{
+  "verification_passed": true,
+  "manifest_entries": 632,
+  "bad_hashes": [],
+  "extra": [],
+  "missing": []
+}
+
+EXIT 0 SECONDS 0.294

@@ -1,0 +1,87 @@
+[
+  {
+    "command": "lean_version",
+    "status": 0,
+    "seconds": 0.047
+  },
+  {
+    "command": "lake_version",
+    "status": 0,
+    "seconds": 0.045
+  },
+  {
+    "command": "dep_mathlib",
+    "status": 0,
+    "seconds": 0.02
+  },
+  {
+    "command": "dep_plausible",
+    "status": 0,
+    "seconds": 0.018
+  },
+  {
+    "command": "dep_LeanSearchClient",
+    "status": 0,
+    "seconds": 0.018
+  },
+  {
+    "command": "dep_importGraph",
+    "status": 0,
+    "seconds": 0.018
+  },
+  {
+    "command": "dep_proofwidgets",
+    "status": 0,
+    "seconds": 0.018
+  },
+  {
+    "command": "dep_aesop",
+    "status": 0,
+    "seconds": 0.018
+  },
+  {
+    "command": "dep_Qq",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_batteries",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_Cli",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "Round24CostApplications",
+    "status": 0,
+    "seconds": 21.68
+  },
+  {
+    "command": "Round24Cost",
+    "status": 0,
+    "seconds": 12.561
+  },
+  {
+    "command": "Round24CostMicro",
+    "status": 0,
+    "seconds": 12.357
+  },
+  {
+    "command": "Round24Emit",
+    "status": 0,
+    "seconds": 15.708
+  },
+  {
+    "command": "Round24Smoke",
+    "status": 0,
+    "seconds": 13.241
+  },
+  {
+    "command": "Round24Audit",
+    "status": 0,
+    "seconds": 33.621
+  }
+]

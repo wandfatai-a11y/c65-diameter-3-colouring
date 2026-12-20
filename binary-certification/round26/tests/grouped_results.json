@@ -1,0 +1,126 @@
+{
+  "fuel": 2000000000000,
+  "timeout": 160,
+  "results": [
+    {
+      "halted": true,
+      "transitions": 1512258241,
+      "grouped": 1459692308,
+      "output_bits": "1",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 1512258242,
+      "seconds": 1.232,
+      "id": "o-empty"
+    },
+    {
+      "halted": true,
+      "transitions": 4869264968,
+      "grouped": 4723594558,
+      "output_bits": "1",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 4869264969,
+      "seconds": 2.631,
+      "id": "g-empty"
+    },
+    {
+      "halted": true,
+      "transitions": 8597928115,
+      "grouped": 8351868855,
+      "output_bits": "1",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 8597928116,
+      "seconds": 4.154,
+      "id": "i-empty"
+    },
+    {
+      "halted": true,
+      "transitions": 297978232562,
+      "grouped": 296471769380,
+      "output_bits": "0",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 297978232563,
+      "seconds": 23.572,
+      "id": "o-unsat-edge-same-singleton"
+    },
+    {
+      "halted": false,
+      "transitions": 2000000000000,
+      "grouped": 1993569574085,
+      "output_bits": "",
+      "fault_bits": "",
+      "pc": 2462,
+      "clean": false,
+      "outcome": "fuel",
+      "seconds": 151.519,
+      "id": "g-unsat-edge-same-singleton"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 160.028,
+      "id": "i-unsat-edge-same-singleton"
+    },
+    {
+      "halted": false,
+      "transitions": 2000000000000,
+      "grouped": 1994642843568,
+      "output_bits": "",
+      "fault_bits": "",
+      "pc": 2507,
+      "clean": false,
+      "outcome": "fuel",
+      "seconds": 122.469,
+      "id": "o-sat-edge-singleton-propagation"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 160.024,
+      "id": "g-sat-edge-singleton-propagation"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 160.026,
+      "id": "i-sat-edge-singleton-propagation"
+    },
+    {
+      "halted": false,
+      "transitions": 2000000000000,
+      "grouped": 1995150764928,
+      "output_bits": "",
+      "fault_bits": "",
+      "pc": 2827,
+      "clean": false,
+      "outcome": "fuel",
+      "seconds": 133.481,
+      "id": "o-sat-triangle-three-colors"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 160.033,
+      "id": "g-sat-triangle-three-colors"
+    },
+    {
+      "halted": false,
+      "transitions": 2000000000000,
+      "grouped": 1995446680085,
+      "output_bits": "",
+      "fault_bits": "",
+      "pc": 2865,
+      "clean": false,
+      "outcome": "fuel",
+      "seconds": 123.589,
+      "id": "i-sat-triangle-three-colors"
+    }
+  ]
+}

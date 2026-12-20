@@ -1,0 +1,7 @@
+case	steps	output	fault	matched-fintm2
+reject	82	81	[false]	false	true
+empty	1121	1120	[true]	false	true
+all-colors	98556	98555	[true, false, true, false, false, true, false, false, true]	false	true
+illegal-color	7842	7841	[]	true	true
+missing-tag	216	215	[]	true	true
+EXIT 0

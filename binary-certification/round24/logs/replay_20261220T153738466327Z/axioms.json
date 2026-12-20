@@ -1,0 +1,1758 @@
+{
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.compare_input_words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.statement_depth_bound": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.multiply_input_words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.statement_depth_bound": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.subtract_input_words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.normalize_input_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.statement_depth_bound": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.route_run": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.port_run": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.move_run": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.strip_address": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.tagged_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.wire_length": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.statement_bound": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.load_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.load_read_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.load_read_root_quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.transfer_into_lookup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.allocate_lookup_machine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.memory_instruction_depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.allocation_dispatch_with_readback": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.halted_ram_charge_unique": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_le_certified_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.bit_pointer_of_certified_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ordinary_lowered_with_exact_tariff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.gain_lowered_with_exact_tariff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.identity_lowered_with_exact_tariff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.counted_iterate": [],
+  "SmallDiameterColoring.SIM24.iterate_counted": [],
+  "SmallDiameterColoring.SIM24.fintm2_paid_composition": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.finite_global_budget": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.statement_micro_trace": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.bounded_micro_trace": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.statement_bound": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.emit_answer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.emit_reconstructed_ordinary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.emit_reconstructed_gain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.program.eq_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.step.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.port_iter": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.atomToken": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_13._@.Round24ControlBootRead._hyg.106": [],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.put1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.discard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.ready.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlTransfer.0.Option.getD.match_1.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.routeStmt.eq_1": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_3": [],
+  "_private.Round24ControlTransfer.0.SmallDiameterColoring.SIM24.Control.keepTwo_left": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.Label.fail.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Control.inputAddress.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.memoryProgram.eq_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.refWord.eq_1": [],
+  "SmallDiameterColoring.SIM24.eval_le_certified_charge._proof_38": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.step_micro_trace": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_2._@.Round24Emit._hyg.280": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_2._@.Round24ControlTaggedRead._hyg.19": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_10._@.Round24ControlTaggedRead._hyg.19": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop.match_1.eq_2": [],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_8": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_1": [
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_1._@.Round24Emit._hyg.280": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_3._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Control.transfer_into_lookup._proof_28": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.put1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_1._@.Round24ControlTaggedRead._hyg.19": [],
+  "SmallDiameterColoring.SIM24.Emit.instDecidableEqLabel._proof_1": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_12": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM24.Smoke.checkEmit._proof_2": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_5._@.Round24Loader._hyg.497": [],
+  "SmallDiameterColoring.SIM24.Emit.Label.done.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Emit.banks.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.step.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.program.match_2.eq_3": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_30": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.allocate.injEq": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_3": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_16": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_10": [
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_25._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.color_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.instructionDepth.eq_5": [],
+  "_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_2": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_5": [],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_5": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.discard.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.stuff.eq_1": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.reprCell.match_1.eq_1._@.SmallDiameterColoring.CommonMemory14._hyg.292": [],
+  "SmallDiameterColoring.SIM24.boundary_lowered_with_exact_tariff._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.BootPC.lookup.injEq": [
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.addressBanks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_32": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.program.eq_3": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.BootPC.loader.injEq": [
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_21._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.wire.match_1.eq_3": [],
+  "SmallDiameterColoring.SIM24.Control.TaggedReadPC.read.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_2": [],
+  "SmallDiameterColoring.SIM24.list_read_lower._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.add": [
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_22._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_3": [],
+  "_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_3": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.reverseHeap_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_7": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.execution._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_9": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_5": [],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.normalize_append_false": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.instFintypeControl._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_3": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_9": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_11": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.instFintypeControl._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.TaggedReadPC.read.sizeOf_spec": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at3": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.Label.enumList_getElem?_to_CtorIdx_eq": [],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.step.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_8": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.banks.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_9._@.Round24ControlBootRead._hyg.106": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_24": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.cell_allocate_lower": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_13": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.instDecidableEqTest._proof_2": [],
+  "_private.Round24ControlRouting.0.Option.elim.match_1.eq_2": [],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.route_iter": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_8._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.reverseAddr_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.taggedReaderPorts._proof_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.load_read_root_quadratic._proof_14": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.wire.eq_3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.instDecidableEqControl._proof_1": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_4": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.memoryProgram.eq_6": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.Label.atomBit.sizeOf_spec": [],
+  "_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_7": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_20._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.lift_raw_lower": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_9": [
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_10._@.Round24ControlBootRead._hyg.106": [],
+  "SmallDiameterColoring.SIM24.Control.keepTwo.eq_1": [],
+  "_private.Round24ControlTransfer.0.SmallDiameterColoring.SIM24.Control.keepTwo_source": [
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_1._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_3._@.Round24Emit._hyg.280": [],
+  "SmallDiameterColoring.SIM24.Control.memoryProgram._proof_27": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.emit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.list_read_lower": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.inputWeight15.match_1.eq_3": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.finish.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget._proof_3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_28": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.routeStmt.eq_6": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at0": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.expect.eq_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.go.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.portStmt.eq_5": [],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.scan.sizeOf_spec": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_26._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.pairToken._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.MicroCfg.mk.sizeOf_spec": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_13": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.choose.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.instFintypeTest._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_11": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.Label.copyCount.sizeOf_spec": [],
+  "SmallDiameterColoring.CommonMemory14.initialize15.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.port_step": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_4._@.Round24Emit._hyg.280": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_10._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.MicroCfg.mk.injEq": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.put3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.upd0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.trim.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.enumList_getElem?_to_CtorIdx_eq": [],
+  "_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_4": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.cells.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_7._@.Round24ControlBootRead._hyg.106": [],
+  "SmallDiameterColoring.SIM24.boundary_lowered_with_exact_tariff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.port_aux": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.emit_answer._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.depth_index": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.bind_iter_none": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_6._@.Round24ControlTaggedRead._hyg.19": [],
+  "SmallDiameterColoring.SIM24.Loader.public_heap": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.routeStmt.eq_4": [],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.extend.eq_1": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_1": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_6": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_7": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_21": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.taggedReaderPorts.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.instFintypeLabel._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.emitRight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.memoryProgram.eq_5": [
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_4": [],
+  "SmallDiameterColoring.SIM24.Control.ports.eq_1": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_6": [],
+  "SmallDiameterColoring.SIM24.Control.memoryProgram.eq_7": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_7": [],
+  "SmallDiameterColoring.SIM24.Control.route_depth": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.taggedReadStep.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.extend_start._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_24._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.allocate.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Control.routeStmt.eq_5": [],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.reprLabel.match_1.eq_5._@.Round24Emit._hyg.280": [],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.Test.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM24.Loader.popCase.eq_1": [],
+  "_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.instructionDepth.eq_3": [],
+  "SmallDiameterColoring.SIM24.Emit.Label.scan.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_17": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Turing.TM2OutputsInTime.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.finishInitial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_4": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.inc.sizeOf_spec": [],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.instFintypeBootPC.match_2.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.reverseHeap.sizeOf_spec": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_5._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Emit.program.eq_4": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.go.eq_1": [],
+  "SmallDiameterColoring.SIM24.Emit.emit_reconstructed_ordinary._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.heap_bound._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.cell_allocate_lower._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.move_run._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_8": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.at2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.routeStmt.eq_3": [],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.statement.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.Label.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.portStmt.eq_6": [],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.single": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.takeLeft._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.cells_append": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_2": [
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_12._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.stackWords._proof_4": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.takeRight._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.installHeap_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.process._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.one": [
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.scan._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.portStmt.eq_2": [],
+  "SmallDiameterColoring.SIM24.Control.allocate_lookup_machine._proof_28": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.BootPC.terminal.sizeOf_spec": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_2._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.done.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_26": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.scan_bit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.finite_global_budget._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.step.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.nodes_weight._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.at0": [
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_18._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Control.move.eq_1": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.inputWeight15.match_1.eq_2": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_17._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.execution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.installHeap.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Emit.program.eq_5": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.pushBits.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.instructionDepth.eq_7": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.fail.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.heap_bound._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.readAtom.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_4._@.Round24ControlBootRead._hyg.106": [],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.put0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.second.eq_1": [],
+  "SmallDiameterColoring.SIM24.evals_heap_lower._proof_25": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlRouting.0.Option.elim.match_1.eq_1": [],
+  "SmallDiameterColoring.SIM24.Smoke.checkLoader._proof_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.BootPC.loader.sizeOf_spec": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_bit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.expect.match_1.eq_2": [],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_12": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.initialized_length": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.execution._unary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.program._proof_4": [
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_19._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.lookup.inj": [],
+  "SmallDiameterColoring.SIM24.finite_global_budget._proof_3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.TaggedReadPC.read.inj": [],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_35": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.upd1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_11._@.Round24ControlBootRead._hyg.106": [],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.at1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.heapBits.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.instDecidableEqLabel._proof_1": [],
+  "SmallDiameterColoring.SIM24.Control.move_run._proof_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.tagged_read._proof_14": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_4": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.instFintypeTaggedReadPC.match_2.eq_1": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_9._@.Round24ControlTaggedRead._hyg.19": [],
+  "SmallDiameterColoring.SIM24.list_read_lower._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.emitRight._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.atomToken._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.BootPC.lookup.inj": [],
+  "SmallDiameterColoring.SIM24.Control.portStmt.eq_1": [],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.instFintypeBootPC.match_2.eq_3": [],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.lookup.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_2": [],
+  "SmallDiameterColoring.SIM24.Emit.expect.eq_3": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_8._@.Round24Loader._hyg.497": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_14._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.first.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_2": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM16.Binary.normalizeBits16.match_1.eq_2": [],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.execution._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_8": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_4": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.Test.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.Label.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.push.eq_1": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_10._@.Round24Loader._hyg.497": [],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.add.sizeOf_spec": [],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.scan_done": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.memoryProgram.eq_3": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.program.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_7._@.Round24ControlTaggedRead._hyg.19": [],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.expect.match_1.eq_1": [],
+  "SmallDiameterColoring.CommonMemory14.initialize15.eq_3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.finite_time_raise": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.Steps.inTime": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.stop.sizeOf_spec": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_23._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.move_run._proof_3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_4._@.Round24ControlTaggedRead._hyg.19": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_9._@.Round24Loader._hyg.497": [],
+  "SmallDiameterColoring.SIM24.Control.BootPC.lookup.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.wire_length._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.TaggedReadPC.reverseAddr.sizeOf_spec": [],
+  "_private.Round24ControlTransfer.0.SmallDiameterColoring.SIM24.Control.keepTwo_right": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.cell_allocate_lower._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.instFintypeBootPC.match_2.eq_2": [],
+  "SmallDiameterColoring.SIM24.Control.bootStep.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_8._@.Round24ControlBootRead._hyg.106": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.route_stepAux": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_4": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.Steps.inTime": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.program.eq_4": [
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_15._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.ports_update": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.Label.scan.sizeOf_spec": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.banks_change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_6": [],
+  "SmallDiameterColoring.SIM24.Loader.heap_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_33": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.restore._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.nodes_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.program.match_2.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.strip_address._proof_14": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.process._proof_7": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_1": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_7._@.Round24Loader._hyg.497": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_6._@.Round24Loader._hyg.497": [],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.instDecidableEqTest._proof_1": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM24.Control.route_run._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_5": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_7._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.instDecidableEqControl._proof_2": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_5._@.Round24ControlTaggedRead._hyg.19": [],
+  "SmallDiameterColoring.SIM24.Control.load_read_root._proof_14": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_6._@.Round24ControlBootRead._hyg.106": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_9._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Control.TaggedReadPC.done.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.nodes.eq_2": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_23": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.execution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.wire.match_1.eq_1": [],
+  "SmallDiameterColoring.SIM24.Loader.payload.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.restoreA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.at2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_5._@.Round24ControlBootRead._hyg.106": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.takeLeft": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.Label.takeRight.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_6": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.program.match_2.eq_4": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_13._@.Round24ControlMemory._hyg.29": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.installAddr_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_5": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.restoreCount.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.Test.enumList_getElem?_to_CtorIdx_eq": [],
+  "SmallDiameterColoring.SIM24.Emit.Label.start.sizeOf_spec": [],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.execution._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlBootRead.0.SmallDiameterColoring.SIM24.Control.decEqBootPC._proof_12._@.Round24ControlBootRead._hyg.106": [],
+  "SmallDiameterColoring.SIM24.Emit.expect.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ControlTransfer.0.Option.getD.match_1.eq_2": [],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.instDecidableEqControl._proof_1": [],
+  "_private.Round24ControlTransfer.0.SmallDiameterColoring.SIM24.Control.keepTwo_target": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.Steps.join": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.input_weight_wire._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.reverseAddress.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Control.taggedReaderPorts._proof_1": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.increment._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.instFintypeLabel._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.clearA.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.heapBits._proof_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.process": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_9": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.input_weight_wire._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.lookup.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Control.move_run._proof_5": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.takeLeft.sizeOf_spec": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_3": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.stuff_append": [
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_12._@.Round24ControlTaggedRead._hyg.19": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_6._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Control.instructionDepth.eq_6": [],
+  "SmallDiameterColoring.SIM24.Emit.instDecidableEqLabel._proof_2": [],
+  "SmallDiameterColoring.SIM24.Loader.cfg.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.taggedReadProgram._proof_13": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.reprCell.match_1.eq_2._@.SmallDiameterColoring.CommonMemory14._hyg.292": [],
+  "SmallDiameterColoring.SIM24.Control.routeStmt.eq_7": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._unary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_2._@.Round24Loader._hyg.497": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_3._@.Round24Loader._hyg.497": [],
+  "SmallDiameterColoring.SIM24.Loader.nodes.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.installAddress.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.enumList_getElem?_to_CtorIdx_eq": [],
+  "SmallDiameterColoring.SIM24.Emit.color.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.instructionDepth.eq_2": [],
+  "SmallDiameterColoring.SIM24.Emit.get.eq_1": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.copyCounter._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_1._@.Round24Loader._hyg.497": [],
+  "_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_5": [],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.execution._unary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.copyCounter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.restoreStatement.eq_1": [],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.at3": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.Steps.inTime": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.bootProgram.eq_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.restoreA.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Control.routeStmt.eq_2": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_18": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.route_run._proof_2": [],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_36": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.microStep.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlPorts.0.SmallDiameterColoring.SIM24.Control.portStmt.match_1.eq_6": [],
+  "SmallDiameterColoring.SIM24.Control.one._proof_1": [],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.instDecidableEqControl._proof_2": [],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.expect.match_1.eq_3": [],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_34": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.finishInitial._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._mutual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.finite_global_budget._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.cfg.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.step.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.Test.lt.sizeOf_spec": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_11._@.Round24ControlTaggedRead._hyg.19": [],
+  "SmallDiameterColoring.SIM24.Control.bootProgram.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_6": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.portStmt.eq_7": [],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.trim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_3": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd5": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.put0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.program.eq_3": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM24.Control.TaggedReadPC.restoreAddr.sizeOf_spec": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.takeRight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_29": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.extend_lift": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_done": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.initial_cfg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.real_trace": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_16._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.stackWords.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.at0": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.Label.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM24.Emit.stopped.eq_1": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.program.match_2.eq_2": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_7": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_6": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_20": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.put2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_11._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.lift_raw_lower._proof_38": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.process._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_3": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.program.match_2.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.routeCfg.eq_1": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.scan": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.add_phase._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_8._@.Round24ControlTaggedRead._hyg.19": [],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_14": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_5": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.frame_eq_stuff": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.program.eq_6": [
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at1": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.wire.match_1.eq_2": [],
+  "SmallDiameterColoring.SIM24.Control.route_step": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.Test.eq.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Control.memoryProgram.eq_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.step_micro_trace._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.memoryProgram.eq_1": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.pairToken": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.shift.sizeOf_spec": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.atomLoop._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.Test.le.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Control.bootProgram.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticMultiply.Control.restoreSum.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.nodes.eq_3": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.restoreSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.upd2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_2": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.clearA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.stackWords.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.instDecidableEqLabel._proof_2": [],
+  "SmallDiameterColoring.CommonMemory14.initialize15.eq_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.stopped.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.put.eq_1": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.CommonMemory14.inputWeight15.match_1.eq_1": [],
+  "SmallDiameterColoring.SIM24.Control.portStmt.eq_3": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.atomLoop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.taggedReaderPorts._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_15": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.put2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.Label.tag.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Control.instructionDepth.eq_4": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.runTicks": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_22": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.memoryStep.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._mutual": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.stop_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.at4": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_11._@.Round24Loader._hyg.497": [],
+  "SmallDiameterColoring.SIM24.ArithmeticCompare.stackWords._proof_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.wire.eq_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_evals_runs_lower": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.decEqMemoryPC._proof_4._@.Round24ControlMemory._hyg.29": [],
+  "SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.Label.putRight.sizeOf_spec": [],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.advance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.TaggedReadPC.strip.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.Loader.wire.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_27": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_eval_runs_lower._proof_31": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM16.Binary.normalizeBits16.match_1.eq_1": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.depth_allocate": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.portStmt.eq_4": [],
+  "SmallDiameterColoring.SIM24.Control.taggedReadProgram.eq_5": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.cells_singleton": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.emit.sizeOf_spec": [],
+  "_private.Round24ControlTaggedRead.0.SmallDiameterColoring.SIM24.Control.decEqTaggedReadPC._proof_3._@.Round24ControlTaggedRead._hyg.19": [],
+  "SmallDiameterColoring.SIM24.Loader.program.eq_7": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.heap_evals_runs_lower._proof_37": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_10": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.upd2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.halt_label": [
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_12._@.Round24Loader._hyg.497": [],
+  "SmallDiameterColoring.SIM24.Emit.expect._proof_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.MemoryPC.allocate.inj": [],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.Control.enumList_getElem?_to_CtorIdx_eq": [],
+  "_private.Round24ControlMemory.0.SmallDiameterColoring.SIM24.Control.instFintypeMemoryPC.match_2.eq_7": [],
+  "SmallDiameterColoring.SIM24.Control.keepTwo_wordBanks": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.put2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.eval_heap_lower._proof_19": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ControlRouting.0.SmallDiameterColoring.SIM24.Control.routeStmt.match_1.eq_2": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.finishHeap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.BootPC.loader.inj": [],
+  "SmallDiameterColoring.SIM24.MicroCfg.mk.inj": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.restoreCounter._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.bounded_micro_trace._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.unary_shift": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_4._@.Round24Loader._hyg.497": [],
+  "SmallDiameterColoring.SIM24.Emit.Label.restore.sizeOf_spec": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.reprLabel.match_1.eq_13._@.Round24Loader._hyg.497": [],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.execution._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.count.eq_1": [],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.at1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.PortsRel.eq_1": [],
+  "SmallDiameterColoring.SIM24.Loader.process._proof_8": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mulLoop.match_1.eq_1": [],
+  "SmallDiameterColoring.SIM24.Loader.Label.atomTag.sizeOf_spec": [],
+  "_private.Round24ArithmeticMultiply.0.SmallDiameterColoring.SIM24.ArithmeticMultiply.mul_execution._proof_10": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.TaggedReadPC.fault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM24.ArithmeticSubtract.program.eq_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.evals_heap_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticCompare.0.SmallDiameterColoring.SIM24.ArithmeticCompare.extend_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round24ArithmeticSubtract.0.SmallDiameterColoring.SIM24.ArithmeticSubtract.normalize_append_true": [],
+  "_private.Round24Loader.0.SmallDiameterColoring.SIM24.Loader.restoreCounter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Loader.input_weight_wire": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Emit.program.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM24.Control.instructionDepth.eq_1": [],
+  "_private.Round24Emit.0.SmallDiameterColoring.SIM24.Emit.start_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "base_commit": "9018388031c8be726195937ab9dfe7c0681d4da1",
+  "official_archive": {
+    "sha256": "3d98f85abc97e6298a691f4d90fe9a63612e7912f1f733b4676c97f5efe69b94",
+    "entries_in_manifest": 1160
+  },
+  "archived_rom": {
+    "path": "tests/common.rom",
+    "bytes": 21129237,
+    "sha256": "2599fde0eb369702c9cb67ea75a4a5356c7ceb3db5c1ed15fac371e32ba8bf42",
+    "instruction_rows": 1473496
+  },
+  "modules": [
+    {
+      "source": "base25/base24/base23/extension/Round23Arithmetic.lean",
+      "path": "round23/lean/Round23Arithmetic.lean",
+      "sha256": "c697e13b5a52bdc7bd1320ef48d2a610b6f4886efb9f006c0e1437676f0ebbff"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23ArithmeticAdder.lean",
+      "path": "round23/lean/Round23ArithmeticAdder.lean",
+      "sha256": "9191bdbb24d480f2984ee32f2325486853fd036af833712b0dca459b88451e7c"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23ArithmeticApplications.lean",
+      "path": "round23/lean/Round23ArithmeticApplications.lean",
+      "sha256": "c922c6307296bf7012c7827034ced10eb5b9c1ffec4dd4a2d70edf257f625195"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23ArithmeticCatalog.lean",
+      "path": "round23/lean/Round23ArithmeticCatalog.lean",
+      "sha256": "3bd540814e187e7bd517b2ecbbd044df192b5ba145cffc46a9a9f8c1c2ecae2e"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23ArithmeticControl.lean",
+      "path": "round23/lean/Round23ArithmeticControl.lean",
+      "sha256": "34b42390a73faaf28ce529e8a64d60c6dd0f92d99ad017fcd17896108e15ca91"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23ArithmeticInput.lean",
+      "path": "round23/lean/Round23ArithmeticInput.lean",
+      "sha256": "ca22dd74347c009eff87dc5c74b4cecc11f03d9e1c371cb6637d0a2af1cb234a"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23ArithmeticPointer.lean",
+      "path": "round23/lean/Round23ArithmeticPointer.lean",
+      "sha256": "57dd7c11b48172fd8ad0a3f6a2aed67fe2f854976088f1e4ea38456a7fae6d97"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23ArticleBridge.lean",
+      "path": "round23/lean/Round23ArticleBridge.lean",
+      "sha256": "c6c7040123788a4e1a6d65c0e69e2f9778d79946d474a35bdb705d0b5b64b3af"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23Axioms.lean",
+      "path": "round23/lean/Round23Axioms.lean",
+      "sha256": "934b376943f5c1c1d6f502a8bf8a02139b17a2228fce779f5de6c1a24c1b0792"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23ControlEncoding.lean",
+      "path": "round23/lean/Round23ControlEncoding.lean",
+      "sha256": "e25a975879265f1af5367533682edc3bf72b1ca639273f9ef55db80da7f08b4a"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23IO.lean",
+      "path": "round23/lean/Round23IO.lean",
+      "sha256": "647d57d3f78530d5cfd244f660d56be3e4f2f3106b9edb5983478a2cff603de3"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23Memory.lean",
+      "path": "round23/lean/Round23Memory.lean",
+      "sha256": "8e9828500196e357a1d22e7f24c9ca6c9e6f5f62ca2b4b1a5f088db339f23d55"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryDispatch.lean",
+      "path": "round23/lean/Round23MemoryDispatch.lean",
+      "sha256": "008bb8ffed8eff61ae047529f1b1ba3cefdaad7cc05a05e78c5455d709105b51"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryAllocateStack16.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryAllocateStack16.lean",
+      "sha256": "72e6707a12ca5f0dc6d0100daf8273a64e9414e51d0b6e5b0968668dab7a3f8d"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryAllocateTM216.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryAllocateTM216.lean",
+      "sha256": "cdab05d24bb80b9d3d4449c960b6e258d1fa822cf7f00f46c2c9d347eaf8f10a"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryControlFrame16.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryControlFrame16.lean",
+      "sha256": "cb8efe5776ec20179946c31f25d165c88574e5388e96a69b4634ee863ffd3b08"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryControlFrameTM216.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryControlFrameTM216.lean",
+      "sha256": "ff045715e3a143631c64789ad6222a5666e533409d2a9a67bf3171970838172d"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryIndexStack16.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryIndexStack16.lean",
+      "sha256": "0417e38e63cc937229739128dc43743b3d3f59f62f37c746497fe23d5d40e6ce"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryIndexTM216.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryIndexTM216.lean",
+      "sha256": "a42da5728f8b3e38ad8ab94fd66984fe4dd185ce79520bfc7ceac06ab132b8a4"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryPairStack16.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryPairStack16.lean",
+      "sha256": "13e3950215f896c609b31059609465b0a1d5c1866d86406eae64efc43a0e5376"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryTreeStack16.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryTreeStack16.lean",
+      "sha256": "6a3e36372b3205566f8d82d19de503655b6870903f024f841909334312f8138e"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_BinaryTreeTM216.lean",
+      "path": "round23/lean/Round23MemoryHistorical_BinaryTreeTM216.lean",
+      "sha256": "6b8812b506dd94b33003e7485c3698a796a188d21f7774094c1b0e2d57376e25"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryHistorical_UnaryAddressBound16.lean",
+      "path": "round23/lean/Round23MemoryHistorical_UnaryAddressBound16.lean",
+      "sha256": "24b1e585be17f068d12a1aa6a8823fc27d35a70a7e3503f9eeadbd79e1552354"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MemoryTest.lean",
+      "path": "round23/lean/Round23MemoryTest.lean",
+      "sha256": "722ba99a9a8e72738799108f6bd04910587dc960ff743d40763d345f6c389d73"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23MixedControl.lean",
+      "path": "round23/lean/Round23MixedControl.lean",
+      "sha256": "9faab011e8c26498c929c64cd388bfa74d7fbfa076d3947dc7ee34a4ff6ef094"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23Statements.lean",
+      "path": "round23/lean/Round23Statements.lean",
+      "sha256": "5aef922f81a8d8a06ad46cbf4c7593075d7983558a68a21cc1baf5226b9ad84e"
+    },
+    {
+      "source": "base25/base24/base23/extension/Round23Trace.lean",
+      "path": "round23/lean/Round23Trace.lean",
+      "sha256": "bae7e1db55d79ecc21d40929320103d2d793cc47f5dbeb99f152b171cdfc3886"
+    },
+    {
+      "source": "base25/base24/extension/Round24ArithmeticCompare.lean",
+      "path": "round24/lean/Round24ArithmeticCompare.lean",
+      "sha256": "bfdfd698d404c9bb100253da7555ed89a88eedd9e4c87474a0ef664aec6048bb"
+    },
+    {
+      "source": "base25/base24/extension/Round24ArithmeticMultiply.lean",
+      "path": "round24/lean/Round24ArithmeticMultiply.lean",
+      "sha256": "0f146aabbaaf9779a937f84dc62cddaeebf43b74bcf824d078af33be074cf9e1"
+    },
+    {
+      "source": "base25/base24/extension/Round24ArithmeticSubtract.lean",
+      "path": "round24/lean/Round24ArithmeticSubtract.lean",
+      "sha256": "cb5642bd2256d368f681c64f73d7a5b46577d7b21f87a88059568e9c997436f9"
+    },
+    {
+      "source": "base25/base24/extension/Round24Audit.lean",
+      "path": "round24/lean/Round24Audit.lean",
+      "sha256": "af5e7042fab0a26c84a74e56c985dc770c4c864c7403110b97c1dd2de52651b1"
+    },
+    {
+      "source": "base25/base24/extension/Round24ControlBootRead.lean",
+      "path": "round24/lean/Round24ControlBootRead.lean",
+      "sha256": "56c6989ebaf013dd87af491b95b8c81d72f5ffd3693b1d04a3383a1e32cc662e"
+    },
+    {
+      "source": "base25/base24/extension/Round24ControlMemory.lean",
+      "path": "round24/lean/Round24ControlMemory.lean",
+      "sha256": "0f76d522d4f6a5df862d329a8bdb6716cc39c8b49450edb996ea4f4dbaae226c"
+    },
+    {
+      "source": "base25/base24/extension/Round24ControlPorts.lean",
+      "path": "round24/lean/Round24ControlPorts.lean",
+      "sha256": "a7ee5a74ab2d3b0c610728a220aa1e8776e232ec2a337b713da77224266b67c7"
+    },
+    {
+      "source": "base25/base24/extension/Round24ControlRouting.lean",
+      "path": "round24/lean/Round24ControlRouting.lean",
+      "sha256": "26769c9b554f509a762c7bd876e93cb5b56f8050bad978c786ca694a0bd12602"
+    },
+    {
+      "source": "base25/base24/extension/Round24ControlTaggedRead.lean",
+      "path": "round24/lean/Round24ControlTaggedRead.lean",
+      "sha256": "3f216bd11d76a25c66b3caded4db6f64373090ae4284de28c53fd1ad52165204"
+    },
+    {
+      "source": "base25/base24/extension/Round24ControlTransfer.lean",
+      "path": "round24/lean/Round24ControlTransfer.lean",
+      "sha256": "39aba31477acc88b813ae480c59757e0d5808b98aa3ec582eb3947f450737cd4"
+    },
+    {
+      "source": "base25/base24/extension/Round24Cost.lean",
+      "path": "round24/lean/Round24Cost.lean",
+      "sha256": "04da13843f2b7bb239211fc15572ec0c46689ad8d722b7eef4bcfff0cccc4df4"
+    },
+    {
+      "source": "base25/base24/extension/Round24CostApplications.lean",
+      "path": "round24/lean/Round24CostApplications.lean",
+      "sha256": "d1ff78a189d15fb768219d743f172ab5c408999cdee4a0311091ec4165722e34"
+    },
+    {
+      "source": "base25/base24/extension/Round24CostMicro.lean",
+      "path": "round24/lean/Round24CostMicro.lean",
+      "sha256": "2fda8a31d624619130ac118c297b03a7bc4967458e62f1cf8a4ec3788225b64d"
+    },
+    {
+      "source": "base25/base24/extension/Round24CostPrice.lean",
+      "path": "round24/lean/Round24CostPrice.lean",
+      "sha256": "0bd2307d3eb1934b68aeed1724ede8f9e31f29a168362b103e3679c4c5fb6715"
+    },
+    {
+      "source": "base25/base24/extension/Round24Emit.lean",
+      "path": "round24/lean/Round24Emit.lean",
+      "sha256": "43455e2ea08cc485a3f345fb64a4d8479d6318ae503aa752983aca1aba4e9192"
+    },
+    {
+      "source": "base25/base24/extension/Round24Loader.lean",
+      "path": "round24/lean/Round24Loader.lean",
+      "sha256": "7cbe4189b8d3d87b4b2bf2468bbd3fa1bd72a811cc5600b381eded569ff26746"
+    },
+    {
+      "source": "base25/base24/extension/Round24Smoke.lean",
+      "path": "round24/lean/Round24Smoke.lean",
+      "sha256": "96202b60274332961df8780c83f96bcd786bfb2c5094878c08ef7b1e9990c7ee"
+    },
+    {
+      "source": "base25/extension/Round25Audit.lean",
+      "path": "round25/lean/Round25Audit.lean",
+      "sha256": "9fd4020ab5d0dafe88df654135634114356d6754b673d7d2404c7cf1070fc229"
+    },
+    {
+      "source": "base25/extension/Round25ControlCall.lean",
+      "path": "round25/lean/Round25ControlCall.lean",
+      "sha256": "3c0ab645e614090974660ad5f3cf6349d82e8744f6181581bbd8f2cbe46fbbb6"
+    },
+    {
+      "source": "base25/extension/Round25ControlFrame.lean",
+      "path": "round25/lean/Round25ControlFrame.lean",
+      "sha256": "43d43ce9bf29222cd522edb24cfe17db2a47d0af3020dbc21ca0ce8e63832e31"
+    },
+    {
+      "source": "base25/extension/Round25ControlOuter.lean",
+      "path": "round25/lean/Round25ControlOuter.lean",
+      "sha256": "bcddc0d15c0814afb64adde209a2ad9a9485d4607b5b8defa20a39113f6297fc"
+    },
+    {
+      "source": "base25/extension/Round25ControlStack.lean",
+      "path": "round25/lean/Round25ControlStack.lean",
+      "sha256": "2ffd5d6f8b65a33cccaf856a88d3f418f940b69b853cc5f62f4e49348ca0057b"
+    },
+    {
+      "source": "base25/extension/Round25CostInput.lean",
+      "path": "round25/lean/Round25CostInput.lean",
+      "sha256": "e34eff8c1c783d0fef797fff8605cba9e3a23405b61188fec3b454f8113f9a7c"
+    },
+    {
+      "source": "base25/extension/Round25CostTrace.lean",
+      "path": "round25/lean/Round25CostTrace.lean",
+      "sha256": "7a41dbae5b0d63ee808326ca1a7fbb6983da01f4450564a59642f9bbf71275fd"
+    },
+    {
+      "source": "base25/extension/Round25DispatchPair.lean",
+      "path": "round25/lean/Round25DispatchPair.lean",
+      "sha256": "f076279eaa1d998bfa22b780a1fa5def310a7ff2da89aebb8f258675e2e7bed4"
+    },
+    {
+      "source": "base25/extension/Round25DispatchReadPair.lean",
+      "path": "round25/lean/Round25DispatchReadPair.lean",
+      "sha256": "0772929a3e45ed1d670087d093bb2c1704b71e7d434be08bac8435bdaa11103f"
+    },
+    {
+      "source": "base25/extension/Round25DispatchResource.lean",
+      "path": "round25/lean/Round25DispatchResource.lean",
+      "sha256": "34b007535ad84a807ce9ab197c16cc249fa9aa7c6a8eaf9c12d633c40a7a48d7"
+    },
+    {
+      "source": "base25/extension/Round25InputEntry.lean",
+      "path": "round25/lean/Round25InputEntry.lean",
+      "sha256": "d535103aad004444c5c719507d8a5bb4ce268d8d1e3cc54a644d4b6520bc3a30"
+    },
+    {
+      "source": "base25/extension/Round25OutputHeader.lean",
+      "path": "round25/lean/Round25OutputHeader.lean",
+      "sha256": "245295c07f672c1fe85502dc50f8ae5482de5f7efe378ef22bd50a871b423193"
+    },
+    {
+      "source": "extension/Round26Audit.lean",
+      "path": "round26/lean/Round26Audit.lean",
+      "sha256": "4597204791053001703531398b2225d2b7977af562af937c421c6e3ecc0f5c4b"
+    },
+    {
+      "source": "extension/Round26Controller.lean",
+      "path": "round26/lean/Round26Controller.lean",
+      "sha256": "b387dfd49b43676bc956bb9d4245a8cfdeb64027ececf48786cf9db53eedcfea"
+    },
+    {
+      "source": "extension/Round26Fixtures.lean",
+      "path": "round26/lean/Round26Fixtures.lean",
+      "sha256": "453ae845d46cd42033258285bdcd7ecd1b9c5268524462b2e24d958292ee1521"
+    },
+    {
+      "source": "extension/Round26Heap.lean",
+      "path": "round26/lean/Round26Heap.lean",
+      "sha256": "59aa2402df78e5dca73c4edbf43060334d617fb635ff83065f85d63fbc4c91f9"
+    },
+    {
+      "source": "extension/Round26HeapBound.lean",
+      "path": "round26/lean/Round26HeapBound.lean",
+      "sha256": "d784f6675c97fa9fa8bc91b05ec7f5485a823c9c58dc72dba1b416f9784a8ca1"
+    },
+    {
+      "source": "extension/Round26HeapInvariant.lean",
+      "path": "round26/lean/Round26HeapInvariant.lean",
+      "sha256": "45708a227ba52bcd143345e87d1a2aa9e89bf0058f414c7b7966d9359ddd9b10"
+    },
+    {
+      "source": "extension/Round26Inventory.lean",
+      "path": "round26/lean/Round26Inventory.lean",
+      "sha256": "c007d07639d5fdc472ba0f0013d410712774c5138dac862932dc7b6d51a8c5cc"
+    },
+    {
+      "source": "extension/Round26Machine.lean",
+      "path": "round26/lean/Round26Machine.lean",
+      "sha256": "e0404d61135efeb9c2f5156bedcd460a3c62c040b17eb56fcbbbba748076ab51"
+    },
+    {
+      "source": "extension/Round26MicroBound.lean",
+      "path": "round26/lean/Round26MicroBound.lean",
+      "sha256": "19b5a86dd211dc41c1bb4078e5f8b19ca265251b52a862f6889fc25575c0f40c"
+    },
+    {
+      "source": "extension/Round26Output.lean",
+      "path": "round26/lean/Round26Output.lean",
+      "sha256": "ce348bec9269531e3031c570a4bc11d513b883af726a0b15f9bbee154431f99c"
+    },
+    {
+      "source": "extension/Round26OutputTests.lean",
+      "path": "round26/lean/Round26OutputTests.lean",
+      "sha256": "61df07938c2313f248584ac4b44eec8b50f687b614a3208853bcd42a69137dd7"
+    },
+    {
+      "source": "extension/Round26TableAgreement.lean",
+      "path": "round26/lean/Round26TableAgreement.lean",
+      "sha256": "ab9459d7c11d8378e1015a8c2a3490b00286128abd16524381317c03121646d2"
+    }
+  ]
+}

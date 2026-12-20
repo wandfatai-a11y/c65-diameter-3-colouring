@@ -1,0 +1,1047 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "build"]
+⚠ [2797/3128] Replayed SmallDiameterColoring.C65Parameters17
+warning: .\.\.\.\SmallDiameterColoring\C65Parameters17.lean:105:51: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65Parameters17.lean:143:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65Parameters17.lean:161:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65Parameters17.lean:176:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [2799/3128] Replayed SmallDiameterColoring.Basic
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:139:0: 'SmallDiameterColoring.ordinary_iff_full' does not depend on any axioms
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:140:0: 'SmallDiameterColoring.valid_of_restricts' does not depend on any axioms
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:141:0: 'SmallDiameterColoring.assign_iff' does not depend on any axioms
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:142:0: 'SmallDiameterColoring.delete_iff' does not depend on any axioms
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:143:0: 'SmallDiameterColoring.branch_cover' does not depend on any axioms
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:144:0: 'SmallDiameterColoring.empty_list_reject' does not depend on any axioms
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:145:0: 'SmallDiameterColoring.propagate_restricts' does not depend on any axioms
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:146:0: 'SmallDiameterColoring.propagate_iff' does not depend on any axioms
+info: .\.\.\.\SmallDiameterColoring\Basic.lean:147:0: 'SmallDiameterColoring.propagation_iff' does not depend on any axioms
+⚠ [2883/3128] Replayed SmallDiameterColoring.C65Geometry17
+warning: .\.\.\.\SmallDiameterColoring\C65Geometry17.lean:156:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\C65Geometry17.lean:158:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2888/3128] Replayed SmallDiameterColoring.C65Weighted17
+warning: .\.\.\.\SmallDiameterColoring\C65Weighted17.lean:108:20: `List.countP_pos` has been deprecated: use `List.countP_pos_iff` instead
+warning: .\.\.\.\SmallDiameterColoring\C65Weighted17.lean:145:43: `List.countP_pos` has been deprecated: use `List.countP_pos_iff` instead
+⚠ [2891/3128] Replayed SmallDiameterColoring.C65Trimming17
+warning: .\.\.\.\SmallDiameterColoring\C65Trimming17.lean:14:20: unused variable `vertices`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65Trimming17.lean:32:0: automatically included section variable(s) unused in theorem 'SmallDiameterColoring.D3C65.trim_endpoint_cap17':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\SmallDiameterColoring\C65Trimming17.lean:53:0: automatically included section variable(s) unused in theorem 'SmallDiameterColoring.D3C65.removed_mass_le_endpoint_sum17':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\SmallDiameterColoring\C65Trimming17.lean:82:0: automatically included section variable(s) unused in theorem 'SmallDiameterColoring.D3C65.trim_mass_identity17':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\SmallDiameterColoring\C65Trimming17.lean:94:0: automatically included section variable(s) unused in theorem 'SmallDiameterColoring.D3C65.endpointLoad_nonneg17':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\SmallDiameterColoring\C65Trimming17.lean:101:0: automatically included section variable(s) unused in theorem 'SmallDiameterColoring.D3C65.trim_loss_charge17':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\SmallDiameterColoring\C65Trimming17.lean:134:0: automatically included section variable(s) unused in theorem 'SmallDiameterColoring.D3C65.overloaded_square_charge17':
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\SmallDiameterColoring\C65Trimming17.lean:135:16: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2894/3128] Replayed SmallDiameterColoring.C65GoodSample17
+warning: .\.\.\.\SmallDiameterColoring\C65GoodSample17.lean:121:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2902/3128] Replayed SmallDiameterColoring.C65Survival17
+warning: .\.\.\.\SmallDiameterColoring\C65Survival17.lean:30:0: automatically included section variable(s) unused in theorem 'SmallDiameterColoring.D3C65.Survival.live_removed_identity':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\SmallDiameterColoring\C65Survival17.lean:56:0: automatically included section variable(s) unused in theorem 'SmallDiameterColoring.D3C65.Survival.source_scores_total':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2904/3128] Replayed SmallDiameterColoring.C65MacroProgress17
+warning: .\.\.\.\SmallDiameterColoring\C65MacroProgress17.lean:59:8: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2912/3128] Replayed SmallDiameterColoring.C65Solver18
+warning: .\.\.\.\SmallDiameterColoring\C65Solver18.lean:31:7: unused variable `G`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65Solver18.lean:31:9: unused variable `s`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2917/3128] Replayed SmallDiameterColoring.ArithmeticPrograms14
+warning: .\.\.\.\SmallDiameterColoring\ArithmeticPrograms14.lean:43:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ArithmeticPrograms14.lean:43:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ArithmeticPrograms14.lean:75:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ArithmeticPrograms14.lean:75:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ArithmeticPrograms14.lean:93:99: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2925/3128] Replayed SmallDiameterColoring.SATEvaluation14
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:42:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:42:101: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:58:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:58:109: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:61:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:61:88: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:72:67: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:72:67: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:70:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:126:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:126:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:150:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:150:86: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:239:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:239:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:290:114: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEvaluation14.lean:300:127: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2926/3128] Replayed SmallDiameterColoring.SATPivot14
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:46:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:46:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:67:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:67:95: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:89:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:89:111: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:303:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:482:98: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATPivot14.lean:492:111: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2927/3128] Replayed SmallDiameterColoring.SATElimination15
+warning: .\.\.\.\SmallDiameterColoring\SATElimination15.lean:167:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATElimination15.lean:167:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATElimination15.lean:206:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATElimination15.lean:207:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATElimination15.lean:278:116: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2928/3128] Replayed SmallDiameterColoring.SATEquality15
+warning: .\.\.\.\SmallDiameterColoring\SATEquality15.lean:71:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEquality15.lean:71:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEquality15.lean:89:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEquality15.lean:89:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEquality15.lean:136:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEquality15.lean:215:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATEquality15.lean:228:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2929/3128] Replayed SmallDiameterColoring.SATCanonical15
+warning: .\.\.\.\SmallDiameterColoring\SATCanonical15.lean:41:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATCanonical15.lean:41:107: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATCanonical15.lean:73:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATCanonical15.lean:123:131: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATCanonical15.lean:133:131: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATCanonical15.lean:183:106: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2931/3128] Replayed SmallDiameterColoring.HeapEval14
+warning: .\.\.\.\SmallDiameterColoring\HeapEval14.lean:216:24: '(try unfold scalarCost)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2932/3128] Replayed SmallDiameterColoring.HeapCost14
+warning: .\.\.\.\SmallDiameterColoring\HeapCost14.lean:186:24: '(try unfold scalarCost)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2933/3128] Replayed SmallDiameterColoring.HeapControlMachine14
+warning: .\.\.\.\SmallDiameterColoring\HeapControlMachine14.lean:272:24: '(try dsimp only)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\HeapControlMachine14.lean:291:24: '(try dsimp only)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2934/3128] Replayed SmallDiameterColoring.HeapControlBounds14
+warning: .\.\.\.\SmallDiameterColoring\HeapControlBounds14.lean:40:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\HeapControlBounds14.lean:56:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\HeapControlBounds14.lean:59:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\HeapControlBounds14.lean:68:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2941/3128] Replayed SmallDiameterColoring.ControlMachine14
+warning: .\.\.\.\SmallDiameterColoring\ControlMachine14.lean:125:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ControlMachine14.lean:154:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2943/3128] Replayed SmallDiameterColoring.HeapCodeInvariant14
+warning: .\.\.\.\SmallDiameterColoring\HeapCodeInvariant14.lean:122:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\HeapCodeInvariant14.lean:125:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\HeapCodeInvariant14.lean:134:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2946/3128] Replayed SmallDiameterColoring.MoveGeneration14
+warning: .\.\.\.\SmallDiameterColoring\MoveGeneration14.lean:75:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\MoveGeneration14.lean:75:94: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\MoveGeneration14.lean:112:117: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\MoveGeneration14.lean:150:119: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\MoveGeneration14.lean:175:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\MoveGeneration14.lean:175:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2947/3128] Replayed SmallDiameterColoring.PropagationProgram14
+warning: .\.\.\.\SmallDiameterColoring\PropagationProgram14.lean:157:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2957/3128] Replayed SmallDiameterColoring.ParameterPrograms14
+warning: .\.\.\.\SmallDiameterColoring\ParameterPrograms14.lean:38:140: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterPrograms14.lean:41:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterPrograms14.lean:47:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterPrograms14.lean:52:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterPrograms14.lean:61:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterPrograms14.lean:105:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterPrograms14.lean:112:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterPrograms14.lean:116:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2962/3128] Replayed SmallDiameterColoring.ColoringProgram15
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:45:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:45:94: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:65:115: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:76:105: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:83:63: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:85:63: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:83:63: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:85:63: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:115:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:115:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:122:33: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:123:97: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:123:97: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:123:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:145:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:163:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:164:112: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:191:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ColoringProgram15.lean:204:99: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2966/3128] Replayed SmallDiameterColoring.AsymmetricRecurrence
+warning: .\.\.\.\SmallDiameterColoring\AsymmetricRecurrence.lean:117:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\AsymmetricRecurrence.lean:131:82: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\AsymmetricRecurrence.lean:131:112: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2973/3128] Replayed SmallDiameterColoring.FinalEnumerationExponent
+warning: .\.\.\.\SmallDiameterColoring\FinalEnumerationExponent.lean:49:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\FinalEnumerationExponent.lean:49:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\FinalEnumerationExponent.lean:59:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\FinalEnumerationExponent.lean:59:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\FinalEnumerationExponent.lean:84:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\FinalEnumerationExponent.lean:84:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\FinalEnumerationExponent.lean:84:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2981/3128] Replayed SmallDiameterColoring.CubePrograms15
+warning: .\.\.\.\SmallDiameterColoring\CubePrograms15.lean:42:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\CubePrograms15.lean:76:95: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\CubePrograms15.lean:84:95: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\CubePrograms15.lean:153:31: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\CubePrograms15.lean:153:31: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [2982/3128] Replayed SmallDiameterColoring.ParameterComposition15
+warning: .\.\.\.\SmallDiameterColoring\ParameterComposition15.lean:24:6: 'simp only [powExpr, powTime, evalOp, Nat.pow_succ]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterComposition15.lean:24:58: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterComposition15.lean:24:6: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterComposition15.lean:24:58: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterComposition15.lean:102:82: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterComposition15.lean:118:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\ParameterComposition15.lean:122:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2983/3128] Replayed SmallDiameterColoring.PrimePrograms15
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:45:70: 'simp [evalOp]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:45:70: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:30:105: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:41:97: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:49:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:49:82: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:62:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:66:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:93:33: '(try simp only [trialsBody, Sampling.trialsC])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:93:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:93:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:114:126: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:121:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:125:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:194:68: 'simp [evalOp]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:194:68: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:205:84: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:212:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:216:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:281:101: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:286:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:289:86: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:297:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:298:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:364:29: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:367:30: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:364:29: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\PrimePrograms15.lean:367:30: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [2984/3128] Replayed SmallDiameterColoring.ParameterUniform15
+warning: .\.\.\.\SmallDiameterColoring\ParameterUniform15.lean:62:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2985/3128] Replayed SmallDiameterColoring.OutputSerialization15
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:52:4: '(try simp only [prefixExpr15, boolVal])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:51:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:52:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:74:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:74:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:78:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:78:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:83:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:83:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:109:33: '(try simp only [serializeBody15, serialize15, List.flatMap_cons])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:109:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\OutputSerialization15.lean:109:97: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2986/3128] Replayed SmallDiameterColoring.InputInitialization15
+warning: .\.\.\.\SmallDiameterColoring\InputInitialization15.lean:59:47: 'simp only [inputWeight15]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\InputInitialization15.lean:59:77: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\InputInitialization15.lean:59:47: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\InputInitialization15.lean:59:77: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [2987/3128] Replayed SmallDiameterColoring.InputPairing15
+warning: .\.\.\.\SmallDiameterColoring\InputPairing15.lean:47:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\InputPairing15.lean:47:115: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\InputPairing15.lean:65:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\InputPairing15.lean:65:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2994/3128] Replayed SmallDiameterColoring.C65Representation18
+warning: .\.\.\.\SmallDiameterColoring\C65Representation18.lean:205:33: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2998/3128] Replayed SmallDiameterColoring.C65SamplingQueries19
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingQueries19.lean:15:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingQueries19.lean:22:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingQueries19.lean:27:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2999/3128] Replayed SmallDiameterColoring.C65Gain17
+warning: .\.\.\.\SmallDiameterColoring\C65Gain17.lean:195:4: try 'simp at bad' instead of 'simpa using bad'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3001/3128] Replayed SmallDiameterColoring.C65PhaseWords17
+warning: .\.\.\.\SmallDiameterColoring\C65PhaseWords17.lean:37:11: `List.length_eq_zero` has been deprecated: use `List.length_eq_zero_iff` instead
+warning: .\.\.\.\SmallDiameterColoring\C65PhaseWords17.lean:54:8: try 'simp at hz' instead of 'simpa using hz'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\C65PhaseWords17.lean:57:8: try 'simp at hz' instead of 'simpa using hz'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\C65PhaseWords17.lean:71:14: `List.length_eq_zero` has been deprecated: use `List.length_eq_zero_iff` instead
+⚠ [3002/3128] Replayed SmallDiameterColoring.C65Asymmetric17
+warning: .\.\.\.\SmallDiameterColoring\C65Asymmetric17.lean:86:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65Asymmetric17.lean:86:92: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65Asymmetric17.lean:103:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65Asymmetric17.lean:103:94: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3004/3437] Replayed SmallDiameterColoring.SATSolver15
+warning: .\.\.\.\SmallDiameterColoring\SATSolver15.lean:124:67: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATSolver15.lean:124:67: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATSolver15.lean:84:113: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATSolver15.lean:93:163: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATSolver15.lean:126:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATSolver15.lean:137:131: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATSolver15.lean:166:150: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3007/3437] Replayed SmallDiameterColoring.SATDomain15
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:35:73: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:35:73: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:40:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:52:40: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:55:95: 'norm_num [domainChecks, domainTicks15, domainFlags, domainVal, boolVal]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:55:95: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:61:106: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:255:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATDomain15.lean:268:40: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3008/3437] Replayed SmallDiameterColoring.PinProgram15
+warning: .\.\.\.\SmallDiameterColoring\PinProgram15.lean:20:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3013/3437] Replayed SmallDiameterColoring.SATReductionPrograms15
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:109:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:109:93: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:148:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:148:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:189:38: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:201:26: '(try simp only [edgeClausesBody15, edge_values_three15, cl0, cl1, cl2, ctx, a, b, encEdge])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:201:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:201:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:254:122: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:334:118: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:350:125: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:414:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:414:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SATReductionPrograms15.lean:474:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3016/3437] Replayed SmallDiameterColoring.LeafPrograms15
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:73:26: '(try simp only [leafTrialBody15, Sampling.leafTrialFirstOrderC, leafContext15, child, answer])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:73:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:73:117: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:129:121: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:148:121: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:195:131: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:243:26: '(try
+    simp only [leafBody15, leafContextExpr15, Sampling.leafFirstOrderC, vertices, guesses, found])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:243:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\LeafPrograms15.lean:243:121: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3017/3437] Replayed SmallDiameterColoring.PhysicalUnionProgram15
+warning: .\.\.\.\SmallDiameterColoring\PhysicalUnionProgram15.lean:41:98: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\PhysicalUnionProgram15.lean:49:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3018/3437] Replayed SmallDiameterColoring.AffineProgram15
+warning: .\.\.\.\SmallDiameterColoring\AffineProgram15.lean:20:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\AffineProgram15.lean:43:90: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\AffineProgram15.lean:52:97: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\AffineProgram15.lean:163:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\AffineProgram15.lean:163:119: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3020/3437] Replayed SmallDiameterColoring.FullFamilyTopCode15
+warning: .\.\.\.\SmallDiameterColoring\FullFamilyTopCode15.lean:39:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\FullFamilyTopCode15.lean:39:106: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3021/3437] Replayed SmallDiameterColoring.SampleUnionProgram15
+warning: .\.\.\.\SmallDiameterColoring\SampleUnionProgram15.lean:28:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\SampleUnionProgram15.lean:28:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3022/3437] Replayed SmallDiameterColoring.AcceptedSamplesProgram15
+warning: .\.\.\.\SmallDiameterColoring\AcceptedSamplesProgram15.lean:44:58: The syntax is now 'structure S : Type extends P' rather than 'structure S extends P : Type'.
+
+The purpose of this change is to accommodate 'structure S extends toP : P' syntax for naming parent projections.
+⚠ [3025/3437] Replayed SmallDiameterColoring.SamplingFamilyProgram15
+warning: .\.\.\.\SmallDiameterColoring\SamplingFamilyProgram15.lean:26:66: The syntax is now 'structure S : Type extends P' rather than 'structure S extends P : Type'.
+
+The purpose of this change is to accommodate 'structure S extends toP : P' syntax for naming parent projections.
+warning: .\.\.\.\SmallDiameterColoring\SamplingFamilyProgram15.lean:63:84: 'simp only [evalOp]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SamplingFamilyProgram15.lean:63:107: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SamplingFamilyProgram15.lean:63:84: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SamplingFamilyProgram15.lean:63:107: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\SamplingFamilyProgram15.lean:76:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3030/3437] Replayed SmallDiameterColoring.PreparedFamilyProgram15
+warning: .\.\.\.\SmallDiameterColoring\PreparedFamilyProgram15.lean:14:72: The syntax is now 'structure S : Type extends P' rather than 'structure S extends P : Type'.
+
+The purpose of this change is to accommodate 'structure S extends toP : P' syntax for naming parent projections.
+⚠ [3031/3437] Replayed SmallDiameterColoring.FullFamilyInterface15
+warning: .\.\.\.\SmallDiameterColoring\FullFamilyInterface15.lean:9:70: The syntax is now 'structure S : Type extends P' rather than 'structure S extends P : Type'.
+
+The purpose of this change is to accommodate 'structure S extends toP : P' syntax for naming parent projections.
+⚠ [3033/3437] Replayed SmallDiameterColoring.FullFamilyTop15
+warning: .\.\.\.\SmallDiameterColoring\FullFamilyTop15.lean:100:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\FullFamilyTop15.lean:101:132: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3035/3437] Replayed SmallDiameterColoring.B2Selection15
+warning: .\.\.\.\SmallDiameterColoring\B2Selection15.lean:93:33: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\B2Selection15.lean:101:44: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\B2Selection15.lean:101:44: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\B2Selection15.lean:101:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3038/3437] Replayed SmallDiameterColoring.D2Branches15
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:56:59: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:120:31: '(try simp only [branchesBody15])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:136:36: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:136:36: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:90:130: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:92:102: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:95:119: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:106:111: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:120:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:120:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:149:136: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:152:121: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:162:114: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:173:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:173:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:190:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:202:124: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:205:122: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:216:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:216:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Branches15.lean:234:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3040/3437] Replayed SmallDiameterColoring.D2Executor15
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:68:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:91:123: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:139:67: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:141:67: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:139:67: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:141:67: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:119:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:137:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:158:119: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:183:100: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Executor15.lean:188:119: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3041/3437] Replayed SmallDiameterColoring.D2Article15
+warning: .\.\.\.\SmallDiameterColoring\D2Article15.lean:40:144: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Article15.lean:74:98: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Article15.lean:81:143: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Article15.lean:127:143: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Article15.lean:146:130: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3042/3437] Replayed SmallDiameterColoring.D2Node15
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:80:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:82:130: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:100:158: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:114:132: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:128:101: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:138:173: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:162:153: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:181:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:191:186: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:221:103: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:229:108: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\D2Node15.lean:238:179: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3047/3437] Replayed SmallDiameterColoring.D2Catalog15
+warning: .\.\.\.\SmallDiameterColoring\D2Catalog15.lean:50:2: 'all_goals rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\D2Catalog15.lean:50:12: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3048/3437] Replayed SmallDiameterColoring.C65SamplingPrime19
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingPrime19.lean:32:38: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingPrime19.lean:49:31: '(try rfl)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingPrime19.lean:38:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingPrime19.lean:39:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingPrime19.lean:49:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingPrime19.lean:49:41: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingPrime19.lean:49:95: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3052/3437] Replayed SmallDiameterColoring.C65SamplingLabels19
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingLabels19.lean:85:47: unused variable `hp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3074/3437] Replayed SmallDiameterColoring.C65SamplingBudgetComposition19
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingBudgetComposition19.lean:133:15: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingBudgetComposition19.lean:133:15: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3075/3437] Replayed SmallDiameterColoring.C65SamplingQueries20
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingQueries20.lean:121:53: '(try simp only [ternariesBody20, ternaries19, rangeFin19, vertexListVal, vs])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingQueries20.lean:121:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingQueries20.lean:121:127: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3087/3437] Replayed SmallDiameterColoring.C65GeometryOrientation20
+warning: .\.\.\.\SmallDiameterColoring\C65GeometryOrientation20.lean:23:67: The syntax is now 'structure S : Type extends P' rather than 'structure S extends P : Type'.
+
+The purpose of this change is to accommodate 'structure S extends toP : P' syntax for naming parent projections.
+⚠ [3096/3437] Replayed SmallDiameterColoring.C65GainMacro18
+warning: .\.\.\.\SmallDiameterColoring\C65GainMacro18.lean:59:8: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3114/3437] Replayed SmallDiameterColoring.C65OrdinaryReconstruction20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryReconstruction20.lean:52:119: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryReconstruction20.lean:56:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3116/3437] Replayed SmallDiameterColoring.C65OrdinaryControlData20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryControlData20.lean:41:5: unused variable `k`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3130/3437] Replayed SmallDiameterColoring.C65SamplingGuards20
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGuards20.lean:73:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGuards20.lean:73:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3136/3437] Replayed SmallDiameterColoring.C65SamplingGrow20
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGrow20.lean:13:43: unused variable `e`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGrow20.lean:13:45: unused variable `s`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGrow20.lean:13:47: unused variable `d`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGrow20.lean:19:45: unused variable `s`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGrow20.lean:19:47: unused variable `d`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGrow20.lean:25:45: unused variable `s`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGrow20.lean:25:47: unused variable `d`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingGrow20.lean:31:47: unused variable `d`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3142/3437] Replayed SmallDiameterColoring.C65SamplingSeedFamily20
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingSeedFamily20.lean:19:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingSeedFamily20.lean:19:97: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3143/3437] Replayed SmallDiameterColoring.C65SamplingSeeds20
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingSeeds20.lean:24:101: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingSeeds20.lean:29:101: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3148/3437] Replayed SmallDiameterColoring.C65GeometryPolynomial20
+warning: .\.\.\.\SmallDiameterColoring\C65GeometryPolynomial20.lean:44:13: 'first
+| exact hr
+| assumption
+| omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65GeometryPolynomial20.lean:44:13: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3155/3437] Replayed SmallDiameterColoring.C65SamplingExits20
+warning: .\.\.\.\SmallDiameterColoring\C65SamplingExits20.lean:24:122: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3159/3437] Replayed SmallDiameterColoring.C65OrdinaryB3Dest20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB3Dest20.lean:43:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB3Dest20.lean:92:74: unused variable `c`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB3Dest20.lean:161:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3166/3437] Replayed SmallDiameterColoring.C65OrdinaryB4Uniform20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB4Uniform20.lean:82:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB4Uniform20.lean:82:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB4Uniform20.lean:85:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB4Uniform20.lean:85:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3168/3437] Replayed SmallDiameterColoring.C65OrdinaryParameters20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:28:204: 'simp [evalOp]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:39:220: 'simp [evalOp]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:28:204: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:39:220: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:32:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:35:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:44:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:48:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:51:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:55:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:58:152: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:62:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryParameters20.lean:70:82: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3171/3437] Replayed SmallDiameterColoring.C65OrdinarySamplingParameters20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinarySamplingParameters20.lean:26:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinarySamplingParameters20.lean:27:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3180/3437] Replayed SmallDiameterColoring.C65GainFinderRAM19
+warning: .\.\.\.\SmallDiameterColoring\C65GainFinderRAM19.lean:66:8: 'change _ ≤ finderFee19 p n * ((eligibleC19 s m).2 + 1)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainFinderRAM19.lean:80:8: 'change _ ≤ finderFee19 p n * ((eligibleC19 s m).2 + 1 + (findC19 s ms).2)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3182/3437] Replayed SmallDiameterColoring.C65GainNormalizeRAM19
+warning: .\.\.\.\SmallDiameterColoring\C65GainNormalizeRAM19.lean:63:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainNormalizeRAM19.lean:63:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainNormalizeRAM19.lean:70:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3184/3437] Replayed SmallDiameterColoring.C65GainCandidatesRAM19
+warning: .\.\.\.\SmallDiameterColoring\C65GainCandidatesRAM19.lean:64:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainCandidatesRAM19.lean:66:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainCandidatesRAM19.lean:95:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3192/3437] Replayed SmallDiameterColoring.C65GainPreferredRAM20
+warning: .\.\.\.\SmallDiameterColoring\C65GainPreferredRAM20.lean:19:113: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainPreferredRAM20.lean:20:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainPreferredRAM20.lean:60:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3197/3437] Replayed SmallDiameterColoring.C65GainTerminal17
+warning: .\.\.\.\SmallDiameterColoring\C65GainTerminal17.lean:197:4: try 'simp at mem' instead of 'simpa using mem'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3199/3437] Replayed SmallDiameterColoring.C65GainTerminalPrimitives20
+warning: .\.\.\.\SmallDiameterColoring\C65GainTerminalPrimitives20.lean:25:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainTerminalPrimitives20.lean:26:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainTerminalPrimitives20.lean:31:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainTerminalPrimitives20.lean:32:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainTerminalPrimitives20.lean:41:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3205/3437] Replayed SmallDiameterColoring.C65GainQuotientQueries20
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientQueries20.lean:24:75: unused variable `a`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3211/3437] Replayed SmallDiameterColoring.C65GainQuotientTablePrograms20
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientTablePrograms20.lean:88:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientTablePrograms20.lean:89:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientTablePrograms20.lean:94:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientTablePrograms20.lean:95:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3212/3437] Replayed SmallDiameterColoring.C65GainQuotientTablesRAM20
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientTablesRAM20.lean:45:118: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientTablesRAM20.lean:49:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3217/3437] Replayed SmallDiameterColoring.C65GainAtomsRAM20
+warning: .\.\.\.\SmallDiameterColoring\C65GainAtomsRAM20.lean:53:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainAtomsRAM20.lean:55:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainAtomsRAM20.lean:75:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainAtomsRAM20.lean:75:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3219/3437] Replayed SmallDiameterColoring.C65OrdinaryB4Program19
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB4Program19.lean:47:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryB4Program19.lean:53:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3224/3437] Replayed SmallDiameterColoring.C65OrdinaryThresholdBounds20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryThresholdBounds20.lean:78:33: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3227/3437] Replayed SmallDiameterColoring.BinaryWords16
+warning: .\.\.\.\SmallDiameterColoring\BinaryWords16.lean:15:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3242/3437] Replayed SmallDiameterColoring.BinaryInput16
+warning: .\.\.\.\SmallDiameterColoring\BinaryInput16.lean:74:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\BinaryInput16.lean:75:104: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\BinaryInput16.lean:116:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\BinaryInput16.lean:117:119: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\BinaryInput16.lean:140:128: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3255/3437] Replayed SmallDiameterColoring.C65GainDispatcher18
+warning: .\.\.\.\SmallDiameterColoring\C65GainDispatcher18.lean:25:7: unused variable `I`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3273/3437] Replayed SmallDiameterColoring.C65GainQuotientDomainsRAM20
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientDomainsRAM20.lean:99:121: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainQuotientDomainsRAM20.lean:103:110: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3278/3437] Replayed SmallDiameterColoring.C65GainOrdinaryBridge20
+warning: .\.\.\.\SmallDiameterColoring\C65GainOrdinaryBridge20.lean:52:8: try 'simp at bad' instead of 'simpa using bad'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3284/3437] Replayed SmallDiameterColoring.C65OrdinaryStraight20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryStraight20.lean:50:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3290/3437] Replayed SmallDiameterColoring.C65OrdinaryComputedBounds20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryComputedBounds20.lean:77:4: 'change
+  muTime P n + deltaTime20 P m + longTime20 P m + selectorTime20 P n L edges (delta18 m) (longThreshold18 m) +
+        4 * P.length +
+      46 ≤
+    _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3293/3437] Replayed SmallDiameterColoring.C65OrdinaryControlPreliminary20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryControlPreliminary20.lean:79:69: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3297/3437] Replayed SmallDiameterColoring.C65OrdinaryControlAuxCosts20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryControlAuxCosts20.lean:19:15: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryControlAuxCosts20.lean:19:15: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3299/3437] Replayed SmallDiameterColoring.C65OrdinaryRAM20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryRAM20.lean:96:2: exponent 5100 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryRAM20.lean:130:4: exponent 5100 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3300/3437] Replayed SmallDiameterColoring.C65OrdinaryControlCounts20
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryControlCounts20.lean:39:65: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65OrdinaryControlCounts20.lean:39:65: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3309/3437] Replayed SmallDiameterColoring.C65TimeBound20
+warning: .\.\.\.\SmallDiameterColoring\C65TimeBound20.lean:32:46: exponent 5100 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3312/3437] Replayed SmallDiameterColoring.C65GainB1RAM20
+warning: .\.\.\.\SmallDiameterColoring\C65GainB1RAM20.lean:8:31: unused variable `s`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3321/3437] Replayed SmallDiameterColoring.C65GainCommonClassRAM21
+warning: .\.\.\.\SmallDiameterColoring\C65GainCommonClassRAM21.lean:13:77: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainCommonClassRAM21.lean:13:77: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainCommonClassRAM21.lean:12:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3323/3437] Replayed SmallDiameterColoring.C65GainClassTargetsRAM21
+warning: .\.\.\.\SmallDiameterColoring\C65GainClassTargetsRAM21.lean:19:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainClassTargetsRAM21.lean:20:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3328/3437] Replayed SmallDiameterColoring.C65GainClassRuleEnumeration21
+warning: .\.\.\.\SmallDiameterColoring\C65GainClassRuleEnumeration21.lean:36:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainClassRuleEnumeration21.lean:37:105: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3340/3437] Replayed SmallDiameterColoring.C65GainControlData21
+warning: .\.\.\.\SmallDiameterColoring\C65GainControlData21.lean:37:5: unused variable `k`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3352/3437] Replayed SmallDiameterColoring.C65GainB4PalettePairs21
+warning: .\.\.\.\SmallDiameterColoring\C65GainB4PalettePairs21.lean:18:95: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainB4PalettePairs21.lean:20:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3382/3437] Replayed SmallDiameterColoring.C65GainLeafFind21
+warning: .\.\.\.\SmallDiameterColoring\C65GainLeafFind21.lean:82:113: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainLeafFind21.lean:97:113: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3424/3437] Replayed SmallDiameterColoring.C65GainGlobalExecution21
+warning: .\.\.\.\SmallDiameterColoring\C65GainGlobalExecution21.lean:37:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainGlobalExecution21.lean:37:6: try 'simp at rep' instead of 'simpa using rep'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainGlobalExecution21.lean:37:6: try 'simp at rep' instead of 'simpa using rep'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3428/3437] Replayed SmallDiameterColoring.C65GainControlCounts21
+warning: .\.\.\.\SmallDiameterColoring\C65GainControlCounts21.lean:32:53: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: .\.\.\.\SmallDiameterColoring\C65GainControlCounts21.lean:32:53: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3431/3437] Replayed SmallDiameterColoring.C65GainRAMCosts21
+warning: .\.\.\.\SmallDiameterColoring\C65GainRAMCosts21.lean:48:26: exponent 5100 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [3436/3437] Replayed SmallDiameterColoring.C65IdentityRAM22
+warning: .\.\.\.\SmallDiameterColoring\C65IdentityRAM22.lean:86:26: exponent 5100 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Build completed successfully.
+
+EXIT 0 SECONDS 1.928

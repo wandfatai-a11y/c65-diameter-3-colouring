@@ -1,0 +1,5 @@
+id	status	output_bits	transitions	seconds	diagnostics
+i-empty	fuel		4000000000	22.487	"{""halted"": false, ""transitions"": 4000000000, ""output_bits"": """", ""fault_bits"": """", ""pc"": 1472372, ""row"": {""0"": 2, ""1"": 94, ""2"": 0, ""3"": 1472368, ""4"": 0}}"
+i-unsat-edge-same-singleton	fuel		4000000000	22.304	"{""halted"": false, ""transitions"": 4000000000, ""output_bits"": """", ""fault_bits"": """", ""pc"": 3535, ""row"": {""0"": 3, ""1"": 6, ""2"": 3534, ""3"": 0, ""4"": 0}}"
+i-sat-edge-singleton-propagation	host_timeout			65.032	{}
+i-sat-triangle-three-colors	fuel		4000000000	42.302	"{""halted"": false, ""transitions"": 4000000000, ""output_bits"": """", ""fault_bits"": """", ""clean"": false, ""pc"": 4651, ""row"": {""0"": 2, ""1"": 12, ""2"": 0, ""3"": 4650, ""4"": 0}}"

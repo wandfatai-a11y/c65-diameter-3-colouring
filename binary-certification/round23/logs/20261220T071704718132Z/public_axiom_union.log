@@ -1,0 +1,7 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "<historical-workspace>\\outputs\\PNP_Lean_23_D3\\AuditPublicUnion.lean"]
+'SmallDiameterColoring.D3C65.c65_time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.D3C65.Gain.c65g_time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.D3C65.c65_identity_time_bound22' depends on axioms: [propext, Classical.choice, Quot.sound]
+Public declarations checked: 6567. Union of transitive axioms: [propext, Quot.sound, Classical.choice].
+
+EXIT 0 SECONDS 27.728

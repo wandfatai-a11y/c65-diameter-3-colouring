@@ -1,0 +1,7 @@
+Suite inicial agrupada: python tests/run_grouped.py tests/common.rom tests/grouped_results.json --fuel 2000000000000 --timeout 160 --workers 4
+EXIT 1
+Suite final: python tests/run_grouped.py tests/common.rom tests/grouped_final.json --fuel 4000000000000 --timeout 200 --workers 4
+EXIT 1
+Controles adicionais: python tests/run_grouped.py tests/common.rom tests/grouped_additional.json --fixtures tests/expected_additional.tsv --fuel 1500000000000 --timeout 120 --workers 3
+EXIT 1
+As três saídas de código um são emitidas pelo script quando pelo menos um caso não conclui com a saída esperada. Os JSONs registram o desfecho de cada instância.

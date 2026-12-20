@@ -1,0 +1,7 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_26_D3\\extension", "-o", "<historical-workspace>\\work\\r26_clean_20261220_143227\\Round26TableAgreement.olean", "<historical-workspace>\\outputs\\PNP_Lean_26_D3\\extension\\Round26TableAgreement.lean"]
+'SmallDiameterColoring.SIM26.table_step_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.checker_run_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.checked_input_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.checked_halt_tapes_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0 SECONDS 9.720

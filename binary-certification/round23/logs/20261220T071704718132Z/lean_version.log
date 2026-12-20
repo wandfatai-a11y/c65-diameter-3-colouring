@@ -1,0 +1,4 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lean.EXE", "--version"]
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+EXIT 0 SECONDS 0.039

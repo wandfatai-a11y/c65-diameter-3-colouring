@@ -1,0 +1,90 @@
+{
+  "fuel": 1500000000000,
+  "timeout": 120,
+  "results": [
+    {
+      "halted": true,
+      "transitions": 142805038367,
+      "grouped": 141566429085,
+      "output_bits": "101",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 142805038368,
+      "seconds": 32.49,
+      "id": "o-one-forced-color"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 120.03,
+      "id": "g-one-forced-color"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 120.029,
+      "id": "i-one-forced-color"
+    },
+    {
+      "halted": true,
+      "transitions": 1615782326,
+      "grouped": 1587720640,
+      "output_bits": "0",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 1615782327,
+      "seconds": 1.007,
+      "id": "o-one-empty-domain"
+    },
+    {
+      "halted": true,
+      "transitions": 28950976237,
+      "grouped": 28657769682,
+      "output_bits": "0",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 28950976238,
+      "seconds": 6.229,
+      "id": "g-one-empty-domain"
+    },
+    {
+      "halted": true,
+      "transitions": 74188538449,
+      "grouped": 73584537547,
+      "output_bits": "0",
+      "fault_bits": "",
+      "pc": 0,
+      "clean": true,
+      "outcome": "match",
+      "finite_tm2_steps": 74188538450,
+      "seconds": 13.523,
+      "id": "i-one-empty-domain"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 120.031,
+      "id": "o-edge-two-forced-colors"
+    },
+    {
+      "halted": false,
+      "transitions": 1500000000000,
+      "grouped": 1495747030990,
+      "output_bits": "",
+      "fault_bits": "",
+      "pc": 2864,
+      "clean": false,
+      "outcome": "fuel",
+      "seconds": 107.541,
+      "id": "g-edge-two-forced-colors"
+    },
+    {
+      "outcome": "timeout",
+      "seconds": 120.028,
+      "id": "i-edge-two-forced-colors"
+    }
+  ]
+}

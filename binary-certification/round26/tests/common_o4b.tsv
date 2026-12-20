@@ -1,0 +1,5 @@
+id	status	output_bits	transitions	seconds	diagnostics
+o-empty	halted	1	1512258241	7.964	"{""halted"": true, ""transitions"": 1512258241, ""output_bits"": ""1"", ""fault_bits"": """", ""pc"": 0, ""row"": {""0"": 0, ""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}}"
+o-unsat-edge-same-singleton	fuel		4000000000	21.207	"{""halted"": false, ""transitions"": 4000000000, ""output_bits"": """", ""fault_bits"": """", ""pc"": 2429, ""row"": {""0"": 3, ""1"": 93, ""2"": 2428, ""3"": 0, ""4"": 0}}"
+o-sat-edge-singleton-propagation	fuel		4000000000	21.399	"{""halted"": false, ""transitions"": 4000000000, ""output_bits"": """", ""fault_bits"": """", ""pc"": 2827, ""row"": {""0"": 4, ""1"": 32, ""2"": 2, ""3"": 2826, ""4"": 0}}"
+o-sat-triangle-three-colors	fuel		4000000000	21.387	"{""halted"": false, ""transitions"": 4000000000, ""output_bits"": """", ""fault_bits"": """", ""pc"": 2729, ""row"": {""0"": 4, ""1"": 2, ""2"": 32, ""3"": 2728, ""4"": 0}}"

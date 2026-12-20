@@ -1,0 +1,369 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "ReleaseStatements.lean"]
+SmallDiameterColoring.D3C65.c65_time_bound :
+  ∃ K,
+    0 < K ∧
+      ∀ (p : SmallDiameterColoring.D3C65.Solver18.Problem18),
+        SmallDiameterColoring.D3C65.Ordinary19.Canonical19 p →
+          SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf p.graph) →
+            ∃ ticks,
+              SmallDiameterColoring.D3C65.OrdinaryControl20.ArticleRAMExecution20 p.graph p.state ticks ∧
+                ↑ticks ≤
+                    K * (↑p.vertices + 100) ^ 10320 *
+                      SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                        ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 p.graph p.state) ∧
+                  (∀ (f : SmallDiameterColoring.Coloring p.vertices),
+                      SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f →
+                        SmallDiameterColoring.Valid p.graph.graph (SmallDiameterColoring.Exec.sem p.state) f) ∧
+                    ((∃ f, SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f) ↔
+                        ∃ f, SmallDiameterColoring.Valid p.graph.graph (SmallDiameterColoring.Exec.sem p.state) f) ∧
+                      (∀ (f g : SmallDiameterColoring.Coloring p.vertices),
+                          SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f →
+                            SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some g → f = g) ∧
+                        ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20 cfg =
+                              some x →
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20 cfg =
+                                some y →
+                              x = y
+theorem SmallDiameterColoring.D3C65.c65_time_bound : ∃ K,
+  0 < K ∧
+    ∀ (p : SmallDiameterColoring.D3C65.Solver18.Problem18),
+      SmallDiameterColoring.D3C65.Ordinary19.Canonical19 p →
+        SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf p.graph) →
+          ∃ ticks,
+            SmallDiameterColoring.D3C65.OrdinaryControl20.ArticleRAMExecution20 p.graph p.state ticks ∧
+              ↑ticks ≤
+                  K * (↑p.vertices + 100) ^ 10320 *
+                    SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                      ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 p.graph p.state) ∧
+                (∀ (f : SmallDiameterColoring.Coloring p.vertices),
+                    SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f →
+                      SmallDiameterColoring.Valid p.graph.graph (SmallDiameterColoring.Exec.sem p.state) f) ∧
+                  ((∃ f, SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f) ↔
+                      ∃ f, SmallDiameterColoring.Valid p.graph.graph (SmallDiameterColoring.Exec.sem p.state) f) ∧
+                    (∀ (f g : SmallDiameterColoring.Coloring p.vertices),
+                        SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f →
+                          SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some g → f = g) ∧
+                      ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                        SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                              SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20 cfg =
+                            some x →
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20 cfg =
+                              some y →
+                            x = y :=
+Exists.casesOn
+  (SmallDiameterColoring.D3C65.Analysis20.full_run_absorption20
+    (SmallDiameterColoring.D3C65.OrdinaryControl20.articleRAMCoefficient20
+      SmallDiameterColoring.D3C65.OrdinaryControl20.articleRuntimeCoefficient20)
+    5100 120)
+  fun K h =>
+  And.casesOn h fun kp bound =>
+    Exists.intro K
+      ⟨kp, fun p canonical diameter =>
+        Exists.casesOn
+          (SmallDiameterColoring.D3C65.OrdinaryControl20.article_initialized_RAM_bound20 p.graph p.state canonical.left
+            canonical.right diameter)
+          fun ticks h =>
+          And.casesOn h fun execution paid =>
+            let_fun time := bound p canonical diameter ticks paid;
+            let_fun exponent :=
+              of_eq_true
+                (Eq.trans
+                  (Eq.trans
+                    (congrArg (fun x => x = 128849018880)
+                      (Mathlib.Meta.NormNum.IsNat.to_eq
+                        (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                          (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 120))
+                          (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 1073741824)) (Eq.refl 128849018880))
+                        (Eq.refl 128849018880)))
+                    (eq_self 128849018880))
+                  (eq_true True.intro));
+            let_fun finalTime :=
+              Eq.mp
+                (congrArg (LE.le ↑ticks)
+                  (congr
+                    (congrArg (fun x => HMul.hMul (K * (↑p.vertices + 100) ^ x))
+                      (let_fun this := Eq.refl (2 * 5100 + 120);
+                      this))
+                    (congrArg
+                      (fun x =>
+                        SmallDiameterColoring.D3C65.Analysis.weight x
+                          ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 p.graph p.state))
+                      exponent)))
+                time;
+            Exists.intro ticks
+              ⟨execution,
+                ⟨finalTime,
+                  ⟨SmallDiameterColoring.D3C65.Solver18.articleSolve_sound18 p.graph p.state diameter,
+                    ⟨SmallDiameterColoring.D3C65.Solver18.articleSolve_decides18 p.graph p.state diameter,
+                      ⟨SmallDiameterColoring.D3C65.Solver18.articleSolve_deterministic18 p.graph p.state,
+                        fun x x_1 x_2 hx hy => Option.some.inj (Eq.trans (Eq.symm hx) hy)⟩⟩⟩⟩⟩⟩
+SmallDiameterColoring.D3C65.Gain.c65g_time_bound :
+  ∃ K,
+    0 < K ∧
+      ∀ {n : ℕ} (s : SmallDiameterColoring.D3C65.Gain.Physical19.Flat19 n),
+        SmallDiameterColoring.D3C65.Gain.Control21.CanonicalFlat21 s →
+          SmallDiameterColoring.D3.DiameterAtMostThree
+              (SmallDiameterColoring.D3C65.Gain.strongShadow (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)) →
+            ∃ ticks,
+              SmallDiameterColoring.D3C65.Gain.Control21.GainArticleRAMExecution21 s ticks ∧
+                ↑ticks ≤
+                    K * (↑n + 100) ^ 5220 *
+                      SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                        ↑(SmallDiameterColoring.D3C65.Gain.Solver18.articleMeasure18
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)) ∧
+                  (∀ (f : SmallDiameterColoring.Coloring n),
+                      SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                          some f →
+                        SmallDiameterColoring.D3C65.Gain.Models (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)
+                          f) ∧
+                    ((∃ f,
+                          SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                              (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                            some f) ↔
+                        ∃ f,
+                          SmallDiameterColoring.D3C65.Gain.Models
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) f) ∧
+                      (∀ (f g : SmallDiameterColoring.Coloring n),
+                          SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                                (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                              some f →
+                            SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                                  (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                                some g →
+                              f = g) ∧
+                        ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21 cfg =
+                              some x →
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21 cfg =
+                                some y →
+                              x = y
+theorem SmallDiameterColoring.D3C65.Gain.c65g_time_bound : ∃ K,
+  0 < K ∧
+    ∀ {n : ℕ} (s : SmallDiameterColoring.D3C65.Gain.Physical19.Flat19 n),
+      SmallDiameterColoring.D3C65.Gain.Control21.CanonicalFlat21 s →
+        SmallDiameterColoring.D3.DiameterAtMostThree
+            (SmallDiameterColoring.D3C65.Gain.strongShadow (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)) →
+          ∃ ticks,
+            SmallDiameterColoring.D3C65.Gain.Control21.GainArticleRAMExecution21 s ticks ∧
+              ↑ticks ≤
+                  K * (↑n + 100) ^ 5220 *
+                    SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                      ↑(SmallDiameterColoring.D3C65.Gain.Solver18.articleMeasure18
+                          (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)) ∧
+                (∀ (f : SmallDiameterColoring.Coloring n),
+                    SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                          (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                        some f →
+                      SmallDiameterColoring.D3C65.Gain.Models (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)
+                        f) ∧
+                  ((∃ f,
+                        SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                          some f) ↔
+                      ∃ f,
+                        SmallDiameterColoring.D3C65.Gain.Models (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)
+                          f) ∧
+                    (∀ (f g : SmallDiameterColoring.Coloring n),
+                        SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                              (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                            some f →
+                          SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                                (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                              some g →
+                            f = g) ∧
+                      ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                        SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                              SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21 cfg =
+                            some x →
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21 cfg =
+                              some y →
+                            x = y :=
+Exists.casesOn SmallDiameterColoring.D3C65.Gain.Control21.gain_article_initialized_RAM_bound21 fun A ramBound =>
+  Exists.casesOn (SmallDiameterColoring.D3C65.Gain.Analysis21.gain_full_run_absorption21 A 5100 120) fun K h =>
+    And.casesOn h fun kp bound =>
+      Exists.intro K
+        ⟨kp, fun {n} s cap diameter =>
+          Exists.casesOn (ramBound s cap diameter) fun ticks h =>
+            And.casesOn h fun execution paid =>
+              let_fun time := bound (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) diameter ticks paid;
+              let_fun exponent :=
+                of_eq_true
+                  (Eq.trans
+                    (Eq.trans
+                      (congrArg (fun x => x = 128849018880)
+                        (Mathlib.Meta.NormNum.IsNat.to_eq
+                          (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                            (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 120))
+                            (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 1073741824)) (Eq.refl 128849018880))
+                          (Eq.refl 128849018880)))
+                      (eq_self 128849018880))
+                    (eq_true True.intro));
+              let_fun finalTime :=
+                Eq.mp
+                  (congrArg (LE.le ↑ticks)
+                    (congr
+                      (congrArg (fun x => HMul.hMul (K * (↑n + 100) ^ x))
+                        (let_fun this := Eq.refl (5100 + 120);
+                        this))
+                      (congrArg
+                        (fun x =>
+                          SmallDiameterColoring.D3C65.Analysis.weight x
+                            ↑(SmallDiameterColoring.D3C65.Gain.Solver18.articleMeasure18
+                                (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)))
+                        exponent)))
+                  time;
+              Exists.intro ticks
+                ⟨execution,
+                  ⟨finalTime,
+                    ⟨SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve_sound18
+                        (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) diameter,
+                      ⟨SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve_decides18
+                          (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) diameter,
+                        ⟨SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve_deterministic18
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s),
+                          fun x x_1 x_2 hx hy => Option.some.inj (Eq.trans (Eq.symm hx) hy)⟩⟩⟩⟩⟩⟩
+SmallDiameterColoring.D3C65.c65_identity_time_bound22 :
+  ∃ K,
+    0 < K ∧
+      ∀ {n : ℕ} (G : SmallDiameterColoring.Exec.EGraph n) (s : SmallDiameterColoring.Exec.State n),
+        List.length s ≤ 3 * n →
+          G.edges.length ≤ n * n →
+            SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf G) →
+              ∃ ticks,
+                SmallDiameterColoring.D3C65.Identity22.RAMExecution22 G s ticks ∧
+                  ↑ticks ≤
+                      K * (↑n + 100) ^ 5220 *
+                        SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                          ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 G s) ∧
+                    (∀ (f : SmallDiameterColoring.Coloring n),
+                        SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f →
+                          SmallDiameterColoring.Valid G.graph (SmallDiameterColoring.Exec.sem s) f) ∧
+                      ((∃ f, SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f) ↔
+                          ∃ f, SmallDiameterColoring.Valid G.graph (SmallDiameterColoring.Exec.sem s) f) ∧
+                        (∀ (f g : SmallDiameterColoring.Coloring n),
+                            SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f →
+                              SmallDiameterColoring.D3C65.Identity22.solve22 G s = some g → f = g) ∧
+                          ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.Identity22.program22 cfg =
+                                some x →
+                              SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                    SmallDiameterColoring.D3C65.Identity22.program22 cfg =
+                                  some y →
+                                x = y
+theorem SmallDiameterColoring.D3C65.c65_identity_time_bound22 : ∃ K,
+  0 < K ∧
+    ∀ {n : ℕ} (G : SmallDiameterColoring.Exec.EGraph n) (s : SmallDiameterColoring.Exec.State n),
+      List.length s ≤ 3 * n →
+        G.edges.length ≤ n * n →
+          SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf G) →
+            ∃ ticks,
+              SmallDiameterColoring.D3C65.Identity22.RAMExecution22 G s ticks ∧
+                ↑ticks ≤
+                    K * (↑n + 100) ^ 5220 *
+                      SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                        ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 G s) ∧
+                  (∀ (f : SmallDiameterColoring.Coloring n),
+                      SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f →
+                        SmallDiameterColoring.Valid G.graph (SmallDiameterColoring.Exec.sem s) f) ∧
+                    ((∃ f, SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f) ↔
+                        ∃ f, SmallDiameterColoring.Valid G.graph (SmallDiameterColoring.Exec.sem s) f) ∧
+                      (∀ (f g : SmallDiameterColoring.Coloring n),
+                          SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f →
+                            SmallDiameterColoring.D3C65.Identity22.solve22 G s = some g → f = g) ∧
+                        ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.Identity22.program22 cfg =
+                              some x →
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.Identity22.program22 cfg =
+                                some y →
+                              x = y :=
+Exists.casesOn SmallDiameterColoring.D3C65.Identity22.ram_bound22 fun A ram =>
+  Exists.casesOn (SmallDiameterColoring.D3C65.Gain.Analysis21.gain_full_run_absorption21 A 5100 120) fun K h =>
+    And.casesOn h fun kp bound =>
+      Exists.intro K
+        ⟨kp, fun {n} G s hs he hd =>
+          Exists.casesOn (ram G s hs he hd) fun ticks h =>
+            And.casesOn h fun run paid =>
+              let_fun time :=
+                bound
+                  (SmallDiameterColoring.D3C65.Gain.Physical19.decode19
+                    (SmallDiameterColoring.D3C65.Identity22.transformed22 G s))
+                  (Eq.symm (SmallDiameterColoring.D3C65.Identity22.transformed_shadow22 G s) ▸ hd) ticks paid;
+              let_fun exponent :=
+                of_eq_true
+                  (Eq.trans
+                    (Eq.trans
+                      (congrArg (fun x => x = 128849018880)
+                        (Mathlib.Meta.NormNum.IsNat.to_eq
+                          (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                            (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 120))
+                            (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 1073741824)) (Eq.refl 128849018880))
+                          (Eq.refl 128849018880)))
+                      (eq_self 128849018880))
+                    (eq_true True.intro));
+              let_fun finalTime :=
+                Eq.mp
+                  (congrArg (LE.le ↑ticks)
+                    (congr
+                      (congrArg (fun x => HMul.hMul (K * (↑n + 100) ^ x))
+                        (let_fun this := Eq.refl (5100 + 120);
+                        this))
+                      (congr (congrArg SmallDiameterColoring.D3C65.Analysis.weight exponent)
+                        (congrArg Nat.cast (SmallDiameterColoring.D3C65.Identity22.transformed_measure22 G s)))))
+                  time;
+              Exists.intro ticks
+                ⟨run,
+                  ⟨finalTime,
+                    ⟨SmallDiameterColoring.D3C65.Identity22.solve_sound22 G s hd,
+                      ⟨SmallDiameterColoring.D3C65.Identity22.solve_complete22 G s hd,
+                        ⟨fun x x_1 a b => Option.some.inj (Eq.trans (Eq.symm a) b), fun x x_1 x_2 a b =>
+                          Option.some.inj (Eq.trans (Eq.symm a) b)⟩⟩⟩⟩⟩⟩
+def SmallDiameterColoring.D3C65.OrdinaryControl20.ArticleRAMExecution20 : {n : ℕ} →
+  SmallDiameterColoring.Exec.EGraph n → SmallDiameterColoring.Exec.State n → ℕ → Prop :=
+fun {n} G s ticks =>
+  let input := SmallDiameterColoring.CommonMemory14.graphInputValue15 G s;
+  let initial := SmallDiameterColoring.CommonMemory14.initialize15 [] input;
+  ∃ finalHeap out charge,
+    SmallDiameterColoring.CommonMemory14.InputBuild15 [] input initial.memory initial.root initial.cost ∧
+      SmallDiameterColoring.SIM14.HeapControl14.Runs
+          SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20
+          SmallDiameterColoring.D3C65.OrdinaryControl20.articleRAMWidth20 charge
+          { heap := initial.memory,
+            mode :=
+              SmallDiameterColoring.SIM14.HeapControl14.Mode.eval initial.root
+                SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlBody20,
+            stack := [] }
+          { heap := finalHeap, mode := SmallDiameterColoring.SIM14.HeapControl14.Mode.ret out, stack := [] } ∧
+        SmallDiameterColoring.SIM14.HeapControl14.DataRuns
+            SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20
+            { heap := initial.memory,
+              mode :=
+                SmallDiameterColoring.SIM14.HeapControl14.Mode.eval initial.root
+                  SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlBody20,
+              stack := [] }
+            { heap := finalHeap, mode := SmallDiameterColoring.SIM14.HeapControl14.Mode.ret out, stack := [] } ∧
+          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20
+                { heap := finalHeap, mode := SmallDiameterColoring.SIM14.HeapControl14.Mode.ret out, stack := [] } =
+              none ∧
+            SmallDiameterColoring.CommonMemory14.Represents finalHeap out
+                (SmallDiameterColoring.D3C65.OrdinaryControl20.answerVal20
+                  (SmallDiameterColoring.D3C65.Solver18.articleSolve18 G s)) ∧
+              ticks = initial.cost + charge
+def SmallDiameterColoring.D3C65.Ordinary19.Canonical19 : SmallDiameterColoring.D3C65.Solver18.Problem18 → Prop :=
+fun p => List.length p.state ≤ 3 * p.vertices ∧ p.graph.edges.length ≤ p.vertices * p.vertices
+def SmallDiameterColoring.D3C65.Solver18.articleMeasure18 : {n : ℕ} →
+  SmallDiameterColoring.Exec.EGraph n → SmallDiameterColoring.Exec.State n → ℕ :=
+fun {n} G s => SmallDiameterColoring.Exec.mu (SmallDiameterColoring.Exec.saturate G s)
+
+EXIT 0 SECONDS 13.846

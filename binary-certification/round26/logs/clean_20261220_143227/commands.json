@@ -1,0 +1,122 @@
+[
+  {
+    "command": "public_commit",
+    "status": 0,
+    "seconds": 0.02
+  },
+  {
+    "command": "lean_version",
+    "status": 0,
+    "seconds": 0.038
+  },
+  {
+    "command": "lake_version",
+    "status": 0,
+    "seconds": 0.039
+  },
+  {
+    "command": "dep_mathlib",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_plausible",
+    "status": 0,
+    "seconds": 0.018
+  },
+  {
+    "command": "dep_LeanSearchClient",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_importGraph",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_proofwidgets",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_aesop",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_Qq",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_batteries",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "dep_Cli",
+    "status": 0,
+    "seconds": 0.019
+  },
+  {
+    "command": "Round26Machine",
+    "status": 0,
+    "seconds": 8.776
+  },
+  {
+    "command": "Round26Heap",
+    "status": 0,
+    "seconds": 8.545
+  },
+  {
+    "command": "Round26Output",
+    "status": 0,
+    "seconds": 8.739
+  },
+  {
+    "command": "Round26Controller",
+    "status": 0,
+    "seconds": 9.721
+  },
+  {
+    "command": "Round26Fixtures",
+    "status": 0,
+    "seconds": 9.77
+  },
+  {
+    "command": "Round26HeapBound",
+    "status": 0,
+    "seconds": 8.966
+  },
+  {
+    "command": "Round26HeapInvariant",
+    "status": 0,
+    "seconds": 9.502
+  },
+  {
+    "command": "Round26Inventory",
+    "status": 0,
+    "seconds": 10.004
+  },
+  {
+    "command": "Round26MicroBound",
+    "status": 0,
+    "seconds": 9.077
+  },
+  {
+    "command": "Round26OutputTests",
+    "status": 0,
+    "seconds": 9.143
+  },
+  {
+    "command": "Round26TableAgreement",
+    "status": 0,
+    "seconds": 9.72
+  },
+  {
+    "command": "Round26Audit",
+    "status": 0,
+    "seconds": 22.858
+  }
+]

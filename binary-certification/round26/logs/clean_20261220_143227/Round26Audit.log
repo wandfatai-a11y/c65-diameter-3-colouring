@@ -1,0 +1,483 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_26_D3\\extension", "-o", "<historical-workspace>\\work\\r26_clean_20261220_143227\\Round26Audit.olean", "<historical-workspace>\\outputs\\PNP_Lean_26_D3\\extension\\Round26Audit.lean"]
+Compiler internal axiom entry List.mapTR.loop._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.finishController._spec_2 in Round26Controller (unsafe=true)
+Compiler internal axiom entry List.forIn'.loop._at.SmallDiameterColoring.SIM26.buildCatalog._spec_2 in Round26Controller (unsafe=true)
+Compiler internal axiom entry List.mapTR.loop._at.SmallDiameterColoring.SIM26.buildCatalog._spec_1 in Round26Controller (unsafe=true)
+Compiler internal axiom entry List.flatMapTR.go._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.rowCode._spec_1 in Round26Controller (unsafe=true)
+Compiler internal axiom entry List.filterTR.loop._at.SmallDiameterColoring.SIM26.Inventory.booleanRows._spec_1 in Round26Inventory (unsafe=true)
+Compiler internal axiom entry List.foldl._at.SmallDiameterColoring.SIM26.lower._spec_3 in Round26Machine (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM26.realCfg._elambda_1 in Round26TableAgreement (unsafe=true)
+Compiler internal axiom entry List.flatMapTR.go._at.SmallDiameterColoring.SIM26.Fixtures.fixtures._spec_1 in Round26Fixtures (unsafe=true)
+Compiler internal axiom entry Array.foldrMUnsafe.fold._at.SmallDiameterColoring.SIM26.lower._spec_1 in Round26Machine (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM26.compileTest._elambda_2 in Round26Machine (unsafe=true)
+Compiler internal axiom entry List.mapTR.loop._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.rowCode._spec_2 in Round26Controller (unsafe=true)
+Compiler internal axiom entry Std.Range.forIn'.loop._at._private.Round26OutputTests.0.SmallDiameterColoring.SIM26.evalOutputTable._spec_1 in Round26OutputTests (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM26.compileTest._elambda_1 in Round26Machine (unsafe=true)
+Compiler internal axiom entry List.forIn'.loop._at.SmallDiameterColoring.SIM26.Fixtures.runFixtures._spec_1 in Round26Fixtures (unsafe=true)
+Compiler internal axiom entry List.forIn'.loop._at.SmallDiameterColoring.SIM26.Fixtures.runQuickFixtures._spec_1 in Round26Fixtures (unsafe=true)
+Compiler internal axiom entry List.mapTR.loop._at.SmallDiameterColoring.SIM26.setWide._spec_1 in Round26Machine (unsafe=true)
+Compiler internal axiom entry Array.mapMUnsafe.map._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.fetch._spec_1 in Round26Controller (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM26.finiteMachine._elambda_1 in Round26Machine (unsafe=true)
+Compiler internal axiom entry List.beq._at.SmallDiameterColoring.SIM26.runEmissionTrials._spec_1 in Round26OutputTests (unsafe=true)
+Compiler internal axiom entry List.flatMapTR.go._at.SmallDiameterColoring.SIM26.Fixtures.complete._spec_3 in Round26Fixtures (unsafe=true)
+Compiler internal axiom entry List.filterTR.loop._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.finishController._spec_1 in Round26Controller (unsafe=true)
+Compiler internal axiom entry Std.DHashMap.Internal.AssocList.get?._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.newRow._spec_1 in Round26Controller (unsafe=true)
+Compiler internal axiom entry Std.DHashMap.Internal.AssocList.contains._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.newRow._spec_2 in Round26Controller (unsafe=true)
+Compiler internal axiom entry Std.DHashMap.Internal.AssocList.foldlM._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.newRow._spec_5 in Round26Controller (unsafe=true)
+Compiler internal axiom entry Array.foldrMUnsafe.fold._at.SmallDiameterColoring.SIM26.seqs._spec_2 in Round26Machine (unsafe=true)
+Compiler internal axiom entry List.forIn'.loop._at.SmallDiameterColoring.SIM26.runEmissionTrials._spec_2 in Round26OutputTests (unsafe=true)
+Compiler internal axiom entry List.flatMapTR.go._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.operandBits._spec_1 in Round26Controller (unsafe=true)
+Compiler internal axiom entry Array.mapMUnsafe.map._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.commonCode._spec_1 in Round26Controller (unsafe=true)
+Compiler internal axiom entry List.mapTR.loop._at.SmallDiameterColoring.SIM26.Fixtures.bitsText._spec_1 in Round26Fixtures (unsafe=true)
+Compiler internal axiom entry List.mapTR.loop._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.fetch._spec_2 in Round26Controller (unsafe=true)
+Compiler internal axiom entry List.mapTR.loop._at.SmallDiameterColoring.SIM26.Fixtures.complete._spec_2 in Round26Fixtures (unsafe=true)
+Compiler internal axiom entry List.foldrTR._at.SmallDiameterColoring.SIM26.seqs._spec_1 in Round26Machine (unsafe=true)
+Compiler internal axiom entry Std.Range.forIn'.loop._at.SmallDiameterColoring.SIM26.executeTable._spec_1 in Round26Machine (unsafe=true)
+Compiler internal axiom entry _private.Round26OutputTests.0.SmallDiameterColoring.SIM26.stabilize._elambda_1 in Round26OutputTests (unsafe=true)
+Compiler internal axiom entry List.flatMapTR.go._at.SmallDiameterColoring.SIM26.wireHeap._spec_1 in Round26HeapBound (unsafe=true)
+Compiler internal axiom entry Array.foldrMUnsafe.fold._at.SmallDiameterColoring.SIM26.lower._spec_2 in Round26Machine (unsafe=true)
+Compiler internal axiom entry Array.mapMUnsafe.map._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.commonCode._spec_2 in Round26Controller (unsafe=true)
+Compiler internal axiom entry Std.DHashMap.Internal.Raw₀.expand.go._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.newRow._spec_4 in Round26Controller (unsafe=true)
+Compiler internal axiom entry List.filterTR.loop._at.SmallDiameterColoring.SIM26.Fixtures.complete._spec_1 in Round26Fixtures (unsafe=true)
+Compiler internal axiom entry Std.DHashMap.Internal.AssocList.replace._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.newRow._spec_6 in Round26Controller (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM26.finiteMachine._elambda_2 in Round26Machine (unsafe=true)
+Compiler internal axiom entry Std.DHashMap.Internal.Raw₀.expand._at._private.Round26Controller.0.SmallDiameterColoring.SIM26.newRow._spec_3 in Round26Controller (unsafe=true)
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Instr.select.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.pairPush.sizeOf_spec' does not depend on any axioms
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.executeChecked.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Instr.step.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Instr.select.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.Case.sndPush.sizeOf_spec' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM26.testResult.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Fixtures.complete._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Test.not.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.classify.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.index._proof_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Case.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Instr.jump.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.TestState.mk.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.testInitial.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.binSwitch.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.literal.sizeOf_spec' does not depend on any axioms
+'_private.Round26HeapBound.0.SmallDiameterColoring.SIM26.wireCell.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.binPush.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Instr.test.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.pairSwitch.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.wireField.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.nilTest.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.index.eq_1' depends on axioms: [propext, Quot.sound]
+'Turing.initList.eq_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Instr.halt.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.dispatch.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.CheckedResult.done.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.Case.varFault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.atom.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.finiteMachine._proof_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Case.ofNat_toCtorIdx' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.nilValue.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.instFintypeOutcome._proof_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM26.Code.skip.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Instr.step.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.finiteMachine.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.finiteMachine._proof_5' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Outcome.advance.sizeOf_spec' does not depend on any axioms
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_2' does not depend on any axioms
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.classify.match_4.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Test.not.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.reachable_boolean_classifier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.table_step_real.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Op.pop.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Outcome.fault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.branch.injEq' depends on axioms: [propext]
+'_private.Round26HeapBound.0.SmallDiameterColoring.SIM26.wireCell.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.binFault.sizeOf_spec' does not depend on any axioms
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_10' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.execute_checked_trace' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round26HeapInvariant.0.SmallDiameterColoring.SIM26.readAt_index' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.heap_read_null' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Case.callPush.sizeOf_spec' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.executeChecked.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Test.empty.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.compileTest.eq_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Instr.test.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Fixtures.Fixture.mk.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.argsFault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.reachable_boolean_row._proof_7' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.instDecidableEqCase._proof_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.tableStep.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.booleanRows.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.iteSelect.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Row.mk.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.heap_read_offset._proof_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Code.seq.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Fixtures.graphCases._proof_8' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.row_exists' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Row.mk.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Test.head.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.retFault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.instFintypeCase._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.classify.match_2.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM24.stmtDepth.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM26.billed_wire_heap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM26.binary_micro_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.executeChecked.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.instruction_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.wireHeap.eq_1' does not depend on any axioms
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_1' does not depend on any axioms
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.sndFault.sizeOf_spec' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_6' does not depend on any axioms
+'_private.Round26HeapBound.0.SmallDiameterColoring.SIM26.flatLength._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Fixtures.complete._proof_6' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Code._sizeOf_3_eq' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.unaryEq.injEq' depends on axioms: [propext]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.tape_update' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.finiteMachine._proof_4' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Code.loop.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.branch.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.table_step_keeps_size' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.CheckedResult.badPC.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Test.empty.sizeOf_spec' does not depend on any axioms
+'_private.Round26Fixtures.0._proof_1' depends on axioms: [propext, Quot.sound]
+'Turing.haltList.eq_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.realCfg.eq_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.CheckedResult.done.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM24.stmtDepth.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM24.stmtDepth.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.instDecidableEqCase._proof_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.executionOutcome.eq_1' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.execute_checked_trace._proof_3' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM26.compileTest.eq_3' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Test.not.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.BinaryProgram.mk.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.enumList_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.Instr.test.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Op.pop.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Op.transfer.sizeOf_spec' does not depend on any axioms
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Op.push.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Outcome.enumList_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_9' does not depend on any axioms
+'SmallDiameterColoring.SIM24.stmtDepth.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM24.stmtDepth.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.instDecidableEqOutcome._proof_5' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.argsCons.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Outcome.halt.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.callMissing.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.finite_depth._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Case.sndRead.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.unaryEq.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Instr.jump.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Fixtures.SourceStats.mk.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.pairBuild.sizeOf_spec' does not depend on any axioms
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.loop.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Op.push.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.bindInstall.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.compileTest.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.Case.binApply.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.classifier_covers' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Code._sizeOf_2_eq' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.argsCollect.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.wireHeap_length_le._proof_2' depends on axioms: [propext, Quot.sound]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.eq_2' depends on axioms: [propext]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.executeChecked.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Outcome.ofNat_toCtorIdx' does not depend on any axioms
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.fstFault.sizeOf_spec' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.boolean_row_count' does not depend on any axioms
+'SmallDiameterColoring.SIM26.wireHeap_allocate' depends on axioms: [propext, Quot.sound]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.reachable_literal_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM26.Test.empty.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.TestState.mk.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.finite_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM26.wireCell.eq_1' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.table_step_real.match_1.eq_2' does not depend on any axioms
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_3' does not depend on any axioms
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Catalog.mk.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.test_depth' depends on axioms: [propext]
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.classify.match_4.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.seq.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.reachable_boolean_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.checker_run_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.CatalogState.mk.injEq' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.CheckedResult.exhausted.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.checked_input_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.seq.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.callEnter.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Fixtures.Fixture.mk.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.TestState.mk.injEq' depends on axioms: [propext]
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.classify.match_2.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.row_count' does not depend on any axioms
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.classifier_exact' depends on axioms: [propext]
+'_private.Round26Inventory.0.SmallDiameterColoring.SIM26.Inventory.outcome.match_1.eq_8' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.bindPush.sizeOf_spec' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.fstPush.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.itePush.sizeOf_spec' does not depend on any axioms
+'_private.Round26Fixtures.0._proof_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Instr.step.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.heap_read_offset' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.rows_nodup' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.dispatch.inj' does not depend on any axioms
+'_private.Round26HeapBound.0.SmallDiameterColoring.SIM26.flatLength' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.bank._proof_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.CheckedResult.done.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.branch.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.billed_wire_heap._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.BinaryProgram.mk.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Op.transfer.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.Case.iteFault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.legitimate.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.testResult.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_9' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Fixtures.Fixture.mk.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.testResult.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Row.mk.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.nilPush.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.BinaryProgram.mk.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.tapeView.eq_1' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.CatalogState.mk.inj' depends on axioms: [propext, Quot.sound]
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_4' does not depend on any axioms
+'_private.Round26Fixtures.0._proof_3' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Code.atom.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.wireHeap_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.wireCell.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Fixtures.SourceStats.mk.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Op.pop.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Catalog.mk.injEq' depends on axioms: [propext]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.match_1.eq_3' does not depend on any axioms
+'_private.Round26Fixtures.0._proof_2' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Instr.select.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_10' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_2' does not depend on any axioms
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_3' does not depend on any axioms
+'SmallDiameterColoring.SIM26.table_step_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Outcome.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'SmallDiameterColoring.SIM26.test_initial_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Case.argsResume.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.instDecidableEqOutcome._proof_4' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Fixtures.graphCases._proof_7' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Code.loop.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Code.atom.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM26.heap_read_offset._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.stmtDepth.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Op.push.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Code.dispatch.sizeOf_spec' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testResult.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_2' does not depend on any axioms
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Catalog.mk.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.wireHeap_length_le._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.compiled_test' depends on axioms: [propext]
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM26.index._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Case.done.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.Case.argsNil.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Test.head.sizeOf_spec' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.eq_3' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.boolean_classifier' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.Case.varNext.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM26.checked_result_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.Test.head.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Code.unaryEq.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM24.stmtDepth.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM26.checked_halt_tapes_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM26.Inventory.Case.varZero.sizeOf_spec' does not depend on any axioms
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Fixtures.SourceStats.mk.inj' does not depend on any axioms
+'_private.Round26MicroBound.0.SmallDiameterColoring.SIM24.stmtDepth.match_1.eq_3' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.finiteMachine.match_1.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Instr.jump.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM26.Inventory.outcome.eq_8' does not depend on any axioms
+'SmallDiameterColoring.SIM26.CatalogState.mk.sizeOf_spec' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM26.finiteMachine._proof_3' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Op.transfer.inj' does not depend on any axioms
+'_private.Round26TableAgreement.0.SmallDiameterColoring.SIM26.testRegister.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM26.Inventory.Case.fstRead.sizeOf_spec' does not depend on any axioms
+Round 26 theorem declarations audited: 270
+SmallDiameterColoring.D3C65.c65_time_bound :
+  ∃ K,
+    0 < K ∧
+      ∀ (p : SmallDiameterColoring.D3C65.Solver18.Problem18),
+        SmallDiameterColoring.D3C65.Ordinary19.Canonical19 p →
+          SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf p.graph) →
+            ∃ ticks,
+              SmallDiameterColoring.D3C65.OrdinaryControl20.ArticleRAMExecution20 p.graph p.state ticks ∧
+                ↑ticks ≤
+                    K * (↑p.vertices + 100) ^ 10320 *
+                      SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                        ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 p.graph p.state) ∧
+                  (∀ (f : SmallDiameterColoring.Coloring p.vertices),
+                      SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f →
+                        SmallDiameterColoring.Valid p.graph.graph (SmallDiameterColoring.Exec.sem p.state) f) ∧
+                    ((∃ f, SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f) ↔
+                        ∃ f, SmallDiameterColoring.Valid p.graph.graph (SmallDiameterColoring.Exec.sem p.state) f) ∧
+                      (∀ (f g : SmallDiameterColoring.Coloring p.vertices),
+                          SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f →
+                            SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some g → f = g) ∧
+                        ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20 cfg =
+                              some x →
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20 cfg =
+                                some y →
+                              x = y
+SmallDiameterColoring.D3C65.Gain.c65g_time_bound :
+  ∃ K,
+    0 < K ∧
+      ∀ {n : ℕ} (s : SmallDiameterColoring.D3C65.Gain.Physical19.Flat19 n),
+        SmallDiameterColoring.D3C65.Gain.Control21.CanonicalFlat21 s →
+          SmallDiameterColoring.D3.DiameterAtMostThree
+              (SmallDiameterColoring.D3C65.Gain.strongShadow (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)) →
+            ∃ ticks,
+              SmallDiameterColoring.D3C65.Gain.Control21.GainArticleRAMExecution21 s ticks ∧
+                ↑ticks ≤
+                    K * (↑n + 100) ^ 5220 *
+                      SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                        ↑(SmallDiameterColoring.D3C65.Gain.Solver18.articleMeasure18
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)) ∧
+                  (∀ (f : SmallDiameterColoring.Coloring n),
+                      SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                          some f →
+                        SmallDiameterColoring.D3C65.Gain.Models (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)
+                          f) ∧
+                    ((∃ f,
+                          SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                              (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                            some f) ↔
+                        ∃ f,
+                          SmallDiameterColoring.D3C65.Gain.Models
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) f) ∧
+                      (∀ (f g : SmallDiameterColoring.Coloring n),
+                          SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                                (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                              some f →
+                            SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                                  (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                                some g →
+                              f = g) ∧
+                        ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21 cfg =
+                              some x →
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21 cfg =
+                                some y →
+                              x = y
+SmallDiameterColoring.D3C65.c65_identity_time_bound22 :
+  ∃ K,
+    0 < K ∧
+      ∀ {n : ℕ} (G : SmallDiameterColoring.Exec.EGraph n) (s : SmallDiameterColoring.Exec.State n),
+        List.length s ≤ 3 * n →
+          G.edges.length ≤ n * n →
+            SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf G) →
+              ∃ ticks,
+                SmallDiameterColoring.D3C65.Identity22.RAMExecution22 G s ticks ∧
+                  ↑ticks ≤
+                      K * (↑n + 100) ^ 5220 *
+                        SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                          ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 G s) ∧
+                    (∀ (f : SmallDiameterColoring.Coloring n),
+                        SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f →
+                          SmallDiameterColoring.Valid G.graph (SmallDiameterColoring.Exec.sem s) f) ∧
+                      ((∃ f, SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f) ↔
+                          ∃ f, SmallDiameterColoring.Valid G.graph (SmallDiameterColoring.Exec.sem s) f) ∧
+                        (∀ (f g : SmallDiameterColoring.Coloring n),
+                            SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f →
+                              SmallDiameterColoring.D3C65.Identity22.solve22 G s = some g → f = g) ∧
+                          ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.Identity22.program22 cfg =
+                                some x →
+                              SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                    SmallDiameterColoring.D3C65.Identity22.program22 cfg =
+                                  some y →
+                                x = y
+'SmallDiameterColoring.D3C65.c65_time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.D3C65.Gain.c65g_time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.D3C65.c65_identity_time_bound22' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallDiameterColoring.SIM26.commonMachine : Turing.FinTM2
+SmallDiameterColoring.SIM26.Inventory.classifier_covers (p : SmallDiameterColoring.SIM14.Program)
+  (cfg : SmallDiameterColoring.SIM14.HeapControl14.Config) :
+  ∃! key,
+    key = SmallDiameterColoring.SIM26.Inventory.classify p cfg ∧
+      match SmallDiameterColoring.SIM26.Inventory.outcome key with
+      | SmallDiameterColoring.SIM26.Inventory.Outcome.advance =>
+        ∃ dst, SmallDiameterColoring.SIM14.HeapControl14.dataStep p cfg = some dst
+      | SmallDiameterColoring.SIM26.Inventory.Outcome.halt =>
+        SmallDiameterColoring.SIM14.HeapControl14.dataStep p cfg = none ∧
+          SmallDiameterColoring.SIM26.Inventory.legitimate cfg = true
+      | SmallDiameterColoring.SIM26.Inventory.Outcome.fault =>
+        SmallDiameterColoring.SIM14.HeapControl14.dataStep p cfg = none ∧
+          SmallDiameterColoring.SIM26.Inventory.legitimate cfg = false
+SmallDiameterColoring.SIM26.Inventory.reachable_boolean_row {p : SmallDiameterColoring.SIM14.Program}
+  {a b : SmallDiameterColoring.SIM14.HeapControl14.Config} (safe : SmallDiameterColoring.SIM23.BitConfig a)
+  (run : SmallDiameterColoring.SIM14.HeapControl14.DataRuns (SmallDiameterColoring.SIM23.bitProgram p) a b) :
+  SmallDiameterColoring.SIM26.Inventory.classify (SmallDiameterColoring.SIM23.bitProgram p) b ∈
+    SmallDiameterColoring.SIM26.Inventory.booleanRows
+SmallDiameterColoring.SIM26.checked_halt_tapes_real (p : SmallDiameterColoring.SIM26.BinaryProgram) (fuel : ℕ)
+  (input : List Bool) (z : SmallDiameterColoring.SIM26.TestState) (total : ℕ)
+  (run :
+    SmallDiameterColoring.SIM26.executeChecked p fuel (SmallDiameterColoring.SIM26.testInitial p input) 0 =
+      SmallDiameterColoring.SIM26.CheckedResult.done total z)
+  (clean : ∀ (k : SmallDiameterColoring.SIM26.Banks), k ≠ 1 → SmallDiameterColoring.SIM26.tapeView z.tapes k = []) :
+  (flip bind (Turing.TM2.step (SmallDiameterColoring.SIM26.finiteMachine p).m))^[total]
+      (some (Turing.initList (SmallDiameterColoring.SIM26.finiteMachine p) input)) =
+    some
+      (Turing.haltList (SmallDiameterColoring.SIM26.finiteMachine p) (SmallDiameterColoring.SIM26.tapeView z.tapes 1))
+SmallDiameterColoring.SIM26.billed_wire_heap {p : SmallDiameterColoring.SIM14.Program}
+  {e : SmallDiameterColoring.SIM14.Expr} {width charge : ℕ} (input : SmallDiameterColoring.SIM14.Value)
+  {cfg : SmallDiameterColoring.SIM14.HeapControl14.Config}
+  (trace :
+    SmallDiameterColoring.SIM14.HeapControl14.Runs p width charge
+      { heap := (SmallDiameterColoring.CommonMemory14.initialize15 [] input).memory,
+        mode :=
+          SmallDiameterColoring.SIM14.HeapControl14.Mode.eval
+            (SmallDiameterColoring.CommonMemory14.initialize15 [] input).root e,
+        stack := [] }
+      cfg)
+  (atoms : SmallDiameterColoring.SIM16.Binary.BooleanHeap cfg.heap) :
+  let bound := (SmallDiameterColoring.CommonMemory14.initialize15 [] input).cost + charge + 1;
+  (SmallDiameterColoring.SIM26.wireHeap cfg.heap).length ≤ bound * (2 * bound + 4)
+SmallDiameterColoring.SIM26.binary_micro_bound (p : SmallDiameterColoring.SIM26.BinaryProgram)
+  {initial final : (SmallDiameterColoring.SIM26.finiteMachine p).Cfg} {B : ℕ}
+  (run : Nonempty (Turing.EvalsToInTime (SmallDiameterColoring.SIM26.finiteMachine p).step initial (some final) B)) :
+  ∃ cost ≤ 4 * B,
+    SmallDiameterColoring.SIM23.Counted
+      (fun start stop =>
+        SmallDiameterColoring.SIM24.microStep (SmallDiameterColoring.SIM26.finiteMachine p) start = some stop)
+      cost (SmallDiameterColoring.SIM24.boundary (SmallDiameterColoring.SIM26.finiteMachine p) initial)
+      (SmallDiameterColoring.SIM24.boundary (SmallDiameterColoring.SIM26.finiteMachine p) final)
+
+EXIT 0 SECONDS 22.858

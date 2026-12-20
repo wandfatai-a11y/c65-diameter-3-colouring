@@ -1,0 +1,6 @@
+{"case": "o-empty", "halted": false, "transitions": 100000000, "output_bits": "", "fault_bits": "", "pc": 3798, "clean": false}
+{"case": "g-empty", "halted": false, "transitions": 100000000, "output_bits": "", "fault_bits": "", "pc": 4670, "clean": false}
+{"case": "i-empty", "halted": false, "transitions": 100000000, "output_bits": "", "fault_bits": "", "pc": 3726, "clean": false}
+{"case": "invalid-selector", "halted": true, "transitions": 28, "output_bits": "", "fault_bits": "0", "pc": 0, "clean": false}
+{"case": "missing-pair-operands", "halted": true, "transitions": 57781, "output_bits": "", "fault_bits": "0", "pc": 0, "clean": false}
+EXIT 0

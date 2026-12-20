@@ -1,0 +1,11 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_24_D3\\extension", "-o", "<historical-workspace>\\work\\r24_replay_clean\\Round24Emit.olean", "<historical-workspace>\\outputs\\PNP_Lean_24_D3\\extension\\Round24Emit.lean"]
+<historical-workspace>\outputs\PNP_Lean_24_D3\extension\Round24Emit.lean:99:48: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'SmallDiameterColoring.SIM24.Emit.statement_bound' depends on axioms: [propext]
+'SmallDiameterColoring.SIM24.Emit.emit_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.emit_reconstructed_ordinary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.Emit.emit_reconstructed_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT 0 SECONDS 15.708

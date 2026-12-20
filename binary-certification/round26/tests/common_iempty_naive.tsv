@@ -1,0 +1,2 @@
+id	status	output_bits	transitions	seconds	diagnostics
+i-empty	halted	1	8597928115	90.282	"{""halted"": true, ""transitions"": 8597928115, ""output_bits"": ""1"", ""fault_bits"": """", ""clean"": true, ""pc"": 0, ""row"": {""0"": 0, ""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}}"

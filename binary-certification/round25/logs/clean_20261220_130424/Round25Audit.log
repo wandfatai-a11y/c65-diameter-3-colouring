@@ -1,0 +1,1038 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_25_D3\\extension", "-o", "<historical-workspace>\\work\\r25_clean_20261220_130424\\Round25Audit.olean", "<historical-workspace>\\outputs\\PNP_Lean_25_D3\\extension\\Round25Audit.lean"]
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.CallLabel.proxyTypeEquiv._elambda_2 in Round25ControlCall (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.outerROM._elambda_1 in Round25ControlOuter (unsafe=true)
+Compiler internal axiom entry List.mapTR.loop._at.SmallDiameterColoring.SIM25.Cost.expandedInput._spec_1 in Round25CostInput (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.CallLabel.proxyTypeEquiv._elambda_1 in Round25ControlCall (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.readPort._elambda_1 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Output.outputProgram._elambda_1 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.projectionProgram._elambda_1 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.frameMachine._elambda_1 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.outerROM._elambda_2 in Round25ControlOuter (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.projectionStart._elambda_1 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.callROM._elambda_1 in Round25ControlCall (unsafe=true)
+Compiler internal axiom entry Fintype.ofBijective._at.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel._spec_2 in Round25ControlStack (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.FrameLabel.proxyTypeEquiv._elambda_2 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.pairCfg._elambda_1 in Round25DispatchPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.projectionMachine._elambda_1 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Input.InputPC.proxyTypeEquiv._elambda_1 in Round25InputEntry (unsafe=true)
+Compiler internal axiom entry Function.update._at.SmallDiameterColoring.SIM25.Dispatch.projectionStep._spec_3 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Input.inputMachine._elambda_1 in Round25InputEntry (unsafe=true)
+Compiler internal axiom entry Fintype.ofEquiv._at.SmallDiameterColoring.SIM25.Output.instFintypeOutputPC._spec_1 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.jump._elambda_1 in Round25DispatchPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Output.OutputPC.proxyTypeEquiv._elambda_2 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry Fintype.ofEquiv._at.SmallDiameterColoring.SIM25.Control.instFintypeCallLabel._spec_1 in Round25ControlCall (unsafe=true)
+Compiler internal axiom entry Turing.TM2.stepAux._at.SmallDiameterColoring.SIM25.Output.outputStep._spec_2 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry Turing.TM2.step._at._private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._spec_1 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Turing.TM2.stepAux._at._private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._spec_2 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Turing.TM2.step._at.SmallDiameterColoring.SIM25.Control.scanROM._spec_1 in Round25ControlCall (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.callMachine._elambda_2 in Round25ControlCall (unsafe=true)
+Compiler internal axiom entry Fintype.ofBijective._at.SmallDiameterColoring.SIM25.Input.instFintypeInputPC._spec_2 in Round25InputEntry (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.frameROM._elambda_2 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Turing.TM2.step._at._private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._spec_1 in Round25ControlOuter (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.frameROM._elambda_4 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Function.update._at.SmallDiameterColoring.SIM25.Output.outputStep._spec_3 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.outerROM._elambda_3 in Round25ControlOuter (unsafe=true)
+Compiler internal axiom entry Turing.TM2.stepAux._at._private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._spec_2 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Fintype.ofBijective._at.SmallDiameterColoring.SIM25.Output.instFintypeOutputPC._spec_2 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.callMachine._elambda_1 in Round25ControlCall (unsafe=true)
+Compiler internal axiom entry Fintype.ofBijective._at.SmallDiameterColoring.SIM25.Control.instFintypeCallLabel._spec_2 in Round25ControlCall (unsafe=true)
+Compiler internal axiom entry Turing.TM2.stepAux._at.SmallDiameterColoring.SIM25.Dispatch.pairStep._spec_2 in Round25DispatchPair (unsafe=true)
+Compiler internal axiom entry Fintype.ofBijective._at.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC._spec_2 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry Turing.TM2.step._at._private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._spec_1 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Turing.TM2.step._at.SmallDiameterColoring.SIM25.Dispatch.projectionStep._spec_1 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.frameMachine._elambda_2 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Fintype.ofEquiv._at.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel._spec_1 in Round25ControlStack (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Input.InputPC.proxyTypeEquiv._elambda_2 in Round25InputEntry (unsafe=true)
+Compiler internal axiom entry Turing.TM2.stepAux._at.SmallDiameterColoring.SIM25.Dispatch.projectionStep._spec_2 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry Turing.TM2.step._at._private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._spec_3 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Output.OutputPC.proxyTypeEquiv._elambda_1 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.StackLabel.proxyTypeEquiv._elambda_1 in Round25ControlStack (unsafe=true)
+Compiler internal axiom entry Turing.TM2.step._at.SmallDiameterColoring.SIM25.Dispatch.pairStep._spec_1 in Round25DispatchPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.parseTag._elambda_1 in Round25DispatchPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Output.outputMachine._elambda_1 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry Turing.TM2.step._at.SmallDiameterColoring.SIM25.Output.outputStep._spec_1 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.frameROM._elambda_1 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Turing.TM2.stepAux._at._private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._spec_4 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Input.inputPorts._elambda_1 in Round25InputEntry (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Output.projectionPorts._elambda_1 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.frameROM._elambda_3 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.StackLabel.proxyTypeEquiv._elambda_2 in Round25ControlStack (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.proxyTypeEquiv._elambda_2 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry Fintype.ofEquiv._at.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel._spec_1 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Fintype.ofBijective._at.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel._spec_2 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.proxyTypeEquiv._elambda_1 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Control.FrameLabel.proxyTypeEquiv._elambda_1 in Round25ControlFrame (unsafe=true)
+Compiler internal axiom entry Fintype.ofEquiv._at.SmallDiameterColoring.SIM25.Input.instFintypeInputPC._spec_1 in Round25InputEntry (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.projectionProgram._elambda_2 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Input.loadPort._elambda_1 in Round25InputEntry (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Output.outputStart._elambda_1 in Round25OutputHeader (unsafe=true)
+Compiler internal axiom entry Fintype.ofEquiv._at.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC._spec_1 in Round25DispatchReadPair (unsafe=true)
+Compiler internal axiom entry Turing.TM2.stepAux._at._private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._spec_2 in Round25ControlOuter (unsafe=true)
+Compiler internal axiom entry SmallDiameterColoring.SIM25.Dispatch.checkBit._elambda_1 in Round25DispatchPair (unsafe=true)
+Compiler internal axiom entry Turing.TM2.stepAux._at.SmallDiameterColoring.SIM25.Control.scanROM._spec_2 in Round25ControlCall (unsafe=true)
+'SmallDiameterColoring.SIM25.Input.inputMachine.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.StackLabel.inside.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_45' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.scanROM._proof_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.endRecord.inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.StackLabel.fault.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_8._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.variable_zero_data_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.address_head' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.callMachine._proof_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_5._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.rightDigit.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.dispatch_call_from_stack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Input.InputPC.load.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.dispatch_call_from_stack._proof_20' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Output.ordinary_output_header._proof_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.call_record_run._proof_63' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.done.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.splitIndex._proof_22' depends on axioms: [propext]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_9._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.left_read._proof_6' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.ofNat_toCtorIdx' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.StackLabel.outer.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Input.InputPC.project.inj' does not depend on any axioms
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.scanROM._proof_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callStackROM.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_13._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_11._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.call_record_run._proof_64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_30._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Output.OutputPC.project.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.call_by_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.splitIndex._proof_23' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.bodyPC.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_4._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Cost.paid_expanded_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_2._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM14.Code.pool.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Turing.initList.eq_1' depends on axioms: [propext, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_6._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_8' does not depend on any axioms
+'_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.instFintypeOutputPC.match_2.eq_1' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_10._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.enumList_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_12._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_8' depends on axioms: [propext]
+'_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.environment_weight._proof_1' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.instDecidableEqPairPC._proof_1' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.outerROM.eq_6' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Input.load_and_project_environment._proof_19' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairBanks.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.scanROM._proof_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callROM._proof_12' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.OuterLabel.ready.sizeOf_spec' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_53' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.lookup_cons' depends on axioms: [propext, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_56' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Cost.expanded_wire_paid_by_ram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_3._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_14._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel.match_2.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.prefix.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.instDecidableEqOuterLabel._proof_1' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.splitPort._proof_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_10._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_19._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25CostTrace.0.SmallDiameterColoring.SIM25.Cost.initialization_pays_weight' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Cost.absorb_tape_price._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.CallLabel.fault.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.left_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.frameROM._proof_32' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Output.outputStep.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Output.OutputPC.project.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.CallLabel.seek.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.decEqOutputPC._proof_1._@.Round25OutputHeader._hyg.18' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.frameROM.eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.jump.eq_1' does not depend on any axioms
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_2._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outer_update_scratch' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.CallLabel.seek.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_15._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Input.InputPC.load.inj' does not depend on any axioms
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_7._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_9._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Output.outputProgram.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.right_read._proof_6' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_49' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_7._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_6._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_51' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.readPort._proof_21' depends on axioms: [propext, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_18._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.addressUpdate.eq_1' depends on axioms: [propext]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_5' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_2._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Cost.absorb_tape_price._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_17._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_35' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.parseTag.eq_1' depends on axioms: [propext]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_6' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_7' depends on axioms: [propext]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outer_source' depends on axioms: [propext]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_3' does not depend on any axioms
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.upd1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_21._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.data.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.outerROM.eq_4' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Dispatch.heap_projection_fault' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.scanROM._proof_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.code_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_60' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM14.lookup.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.read.sizeOf_spec' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_58' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.outerROM.eq_3' depends on axioms: [propext]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_10._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset.match_1.eq_1' does not depend on any axioms
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outer_scratch' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.fault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.call_by_position._proof_23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_1._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.word_weight' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Input.InputPC.ready.sizeOf_spec' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_59' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Output.ordinary_output_header_micro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.onMatch.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.environment_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.split_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_12._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.projectionStep.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callStackROM._proof_19' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.heap_projection_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_5._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_28._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.frameROM_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.upd0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_57' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.seq' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.frameMachine._proof_34' does not depend on any axioms
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_7._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.scanROM._proof_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Output.projectionPorts._proof_6' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.outerROM._proof_4' depends on axioms: [propext]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_14._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_1._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_3._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.instFintypeOuterLabel._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Output.outputProgram.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.StackLabel.outer.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.exit.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.bit.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Cost.load_expanded_environment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_48' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_1._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_5' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.instFintypeOutputPC.match_2.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.StackLabel.outer.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_4._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_26._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_11._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel.match_2.eq_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.frameROM._proof_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_18._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_11._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Output.pair_header_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Input.load_and_project_environment._proof_17' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.call_port_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outer_update_source' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.splitIndex.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Input.inputPorts._proof_15' depends on axioms: [propext]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_8._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.leftTag.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.frameROM.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.toMove' depends on axioms: [propext]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_3' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_24._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.outerROM.eq_5' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.bodyPC_correct._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.source_call_record_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.instDecidableEqOuterLabel._proof_2' does not depend on any axioms
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset_correct.match_1.eq_2' does not depend on any axioms
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_3._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.CallLabel.enter.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_42' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_9._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.projection_micro_bound._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.OuterLabel.payload.sizeOf_spec' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_22._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.outerROM.eq_2' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.inspect.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.read.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.projection_micro_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_4' does not depend on any axioms
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_4._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_18._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_4._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.prefix.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_54' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.tree_weight._proof_1' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Cost.expanded_wire_paid_by_ram._proof_1' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM23.unaryRecord.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Input.inputPorts._proof_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.OuterLabel.ofNat_toCtorIdx' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Output.ordinary_output_header._proof_10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_16._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_14._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_16._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_9._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.callPrefix.eq_1' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_50' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.decEqOutputPC._proof_2._@.Round25OutputHeader._hyg.18' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Input.InputPC.load.injEq' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.bodyOffset.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_8._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.outer_record_run._proof_10' depends on axioms: [propext, Quot.sound]
+'_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.decEqOutputPC._proof_3._@.Round25OutputHeader._hyg.18' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.OuterLabel.marker.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.callMachine._proof_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel.match_2.eq_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_16._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.StackLabel.finish.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_10._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.StackLabel.inside.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Cost.absorb_paid_ram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Output.OutputPC.header.sizeOf_spec' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_37' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_3' depends on axioms: [propext]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_55' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.prefix.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_41' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.instFintypePairPC._proof_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.pair_witness' depends on axioms: [propext, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_39' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_3._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Output.projectionPorts._proof_7' depends on axioms: [propext, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_6._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_5' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.OuterLabel.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_5' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_4' depends on axioms: [propext]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_6' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.bodyOffset.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_9._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_7._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_1._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callStackROM.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.onePair._proof_5' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.fault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Output.outputProgram._proof_8' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Output.ordinary_output_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_8._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.FrameLabel.endRecord.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.last.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.StackLabel.inside.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_10._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.middle.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.CallLabel.enter.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.scanROM._proof_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.parse.sizeOf_spec' does not depend on any axioms
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_7' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Cost.absorb_tape_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_7._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairCfg.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_25._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callStackROM.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_6' depends on axioms: [propext]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_62' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset_correct.match_1.eq_1' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_20._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.frameROM.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_2._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_44' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25CostTrace.0.SmallDiameterColoring.SIM25.Cost.segment_le_halted' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel.match_2.eq_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Output.pair_header_run._proof_9' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Input.loadPort._proof_11' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.CallLabel.enter.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25CostTrace.0.SmallDiameterColoring.SIM25.Cost.initialization_pays_weight._proof_1' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.OuterLabel.enumList_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset_correct._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_2' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.pairStep.eq_1' depends on axioms: [propext]
+'_private.Round25CostTrace.0.SmallDiameterColoring.SIM25.Cost.initialization_pays_weight._proof_2' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_15._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.scanROM._proof_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Input.InputPC.project.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.checkBit._proof_4' depends on axioms: [propext]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_36' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.done.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.heap_projection_fault._proof_25' depends on axioms: [propext, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.onMatch.match_1.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.CallLabel.seek.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.heap_projection_run._proof_25' depends on axioms: [propext, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_3' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_7' depends on axioms: [propext,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_6._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.frameROM.eq_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_2._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_9' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.read.injEq' depends on axioms: [propext]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_17._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callROM_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_6._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Input.loadPort._proof_12' depends on axioms: [propext, Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.instFintypeCallLabel.match_2.eq_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.endRecord.injEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.scanROM._proof_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.right_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.outer_record_run' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.enumList_getElem?_to_CtorIdx_eq' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_46' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.start.sizeOf_spec' does not depend on any axioms
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_1._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_5._@.Round25ControlCall._hyg.384' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Input.loadPort._proof_13' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Output.gain_output_header' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.data.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_17._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Input.inputPorts._proof_14' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Cost.expanded_wire_length._proof_1' depends on axioms: [propext, Quot.sound]
+'_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.word_weight._proof_1' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Input.load_and_project_environment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.tree_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.onMatch.match_1.eq_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Input.InputPC.project.injEq' depends on axioms: [propext]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.unarys' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.FrameLabel.data.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Output.OutputPC.project.inj' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_61' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Output.ordinary_output_header' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.tree_weight._proof_2' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callROM.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callROM.eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.parse.injEq' depends on axioms: [propext]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_43' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_5._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_4' does not depend on any axioms
+'_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_4' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_9' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.call_record_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_52' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_38' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Cost.absorb_paid_ram._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Output.projectionPorts._proof_5' depends on axioms: [propext, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_8._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.OuterLabel.tag.sizeOf_spec' does not depend on any axioms
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_15._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.exit.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.readPort._proof_20' depends on axioms: [propext, Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.instFintypeCallLabel.match_2.eq_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.projection_data_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_13._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_5' does not depend on any axioms
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_2' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.call_by_frame_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_11._@.Round25ControlStack._hyg.33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.parse.inj' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.OuterLabel.fault.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.callStackROM.eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Cost.paid_expanded_trace._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Input.load_and_project_environment._proof_18' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.instDecidableEqPairPC._proof_2' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.rightTag.sizeOf_spec' does not depend on any axioms
+'_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.decEqOutputPC._proof_4._@.Round25OutputHeader._hyg.18' does not depend on any axioms
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_12._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_23._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Output.gain_output_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.frameROM._proof_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_3._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_4._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.frameROM.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_27._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_9' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.OuterLabel.reverse.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.split_pair._proof_6' depends on axioms: [propext, Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_1' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.FrameLabel.bit.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.instFintypeCallLabel.match_2.eq_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_40' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_13._@.Round25DispatchReadPair._hyg.26' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Dispatch.checkBit.eq_1' depends on axioms: [propext]
+'SmallDiameterColoring.SIM25.Control.outerROM.eq_1' depends on axioms: [propext]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_29._@.Round25ControlFrame._hyg.120' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.readPort._proof_19' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.exit.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_47' depends on axioms: [propext,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.PairPC.leftDigit.sizeOf_spec' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Control.bodyPC_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.upd2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM25.Control.callROM.eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.FrameLabel.bit.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_8' depends on axioms: [propext]
+'_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_5._@.Round25InputEntry._hyg.27' does not depend on any axioms
+'SmallDiameterColoring.SIM25.Cost.expanded_wire_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Control.outerBanks.eq_1' depends on axioms: [propext]
+Round 25 theorem declarations audited: 413
+SmallDiameterColoring.D3C65.c65_time_bound :
+  ∃ K,
+    0 < K ∧
+      ∀ (p : SmallDiameterColoring.D3C65.Solver18.Problem18),
+        SmallDiameterColoring.D3C65.Ordinary19.Canonical19 p →
+          SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf p.graph) →
+            ∃ ticks,
+              SmallDiameterColoring.D3C65.OrdinaryControl20.ArticleRAMExecution20 p.graph p.state ticks ∧
+                ↑ticks ≤
+                    K * (↑p.vertices + 100) ^ 10320 *
+                      SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                        ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 p.graph p.state) ∧
+                  (∀ (f : SmallDiameterColoring.Coloring p.vertices),
+                      SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f →
+                        SmallDiameterColoring.Valid p.graph.graph (SmallDiameterColoring.Exec.sem p.state) f) ∧
+                    ((∃ f, SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f) ↔
+                        ∃ f, SmallDiameterColoring.Valid p.graph.graph (SmallDiameterColoring.Exec.sem p.state) f) ∧
+                      (∀ (f g : SmallDiameterColoring.Coloring p.vertices),
+                          SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some f →
+                            SmallDiameterColoring.D3C65.Solver18.articleSolve18 p.graph p.state = some g → f = g) ∧
+                        ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20 cfg =
+                              some x →
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20 cfg =
+                                some y →
+                              x = y
+SmallDiameterColoring.D3C65.Gain.c65g_time_bound :
+  ∃ K,
+    0 < K ∧
+      ∀ {n : ℕ} (s : SmallDiameterColoring.D3C65.Gain.Physical19.Flat19 n),
+        SmallDiameterColoring.D3C65.Gain.Control21.CanonicalFlat21 s →
+          SmallDiameterColoring.D3.DiameterAtMostThree
+              (SmallDiameterColoring.D3C65.Gain.strongShadow (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)) →
+            ∃ ticks,
+              SmallDiameterColoring.D3C65.Gain.Control21.GainArticleRAMExecution21 s ticks ∧
+                ↑ticks ≤
+                    K * (↑n + 100) ^ 5220 *
+                      SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                        ↑(SmallDiameterColoring.D3C65.Gain.Solver18.articleMeasure18
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)) ∧
+                  (∀ (f : SmallDiameterColoring.Coloring n),
+                      SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                          some f →
+                        SmallDiameterColoring.D3C65.Gain.Models (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)
+                          f) ∧
+                    ((∃ f,
+                          SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                              (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                            some f) ↔
+                        ∃ f,
+                          SmallDiameterColoring.D3C65.Gain.Models
+                            (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) f) ∧
+                      (∀ (f g : SmallDiameterColoring.Coloring n),
+                          SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                                (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                              some f →
+                            SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+                                  (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s) =
+                                some g →
+                              f = g) ∧
+                        ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                          SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21 cfg =
+                              some x →
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21 cfg =
+                                some y →
+                              x = y
+SmallDiameterColoring.D3C65.c65_identity_time_bound22 :
+  ∃ K,
+    0 < K ∧
+      ∀ {n : ℕ} (G : SmallDiameterColoring.Exec.EGraph n) (s : SmallDiameterColoring.Exec.State n),
+        List.length s ≤ 3 * n →
+          G.edges.length ≤ n * n →
+            SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf G) →
+              ∃ ticks,
+                SmallDiameterColoring.D3C65.Identity22.RAMExecution22 G s ticks ∧
+                  ↑ticks ≤
+                      K * (↑n + 100) ^ 5220 *
+                        SmallDiameterColoring.D3C65.Analysis.weight 128849018880
+                          ↑(SmallDiameterColoring.D3C65.Solver18.articleMeasure18 G s) ∧
+                    (∀ (f : SmallDiameterColoring.Coloring n),
+                        SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f →
+                          SmallDiameterColoring.Valid G.graph (SmallDiameterColoring.Exec.sem s) f) ∧
+                      ((∃ f, SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f) ↔
+                          ∃ f, SmallDiameterColoring.Valid G.graph (SmallDiameterColoring.Exec.sem s) f) ∧
+                        (∀ (f g : SmallDiameterColoring.Coloring n),
+                            SmallDiameterColoring.D3C65.Identity22.solve22 G s = some f →
+                              SmallDiameterColoring.D3C65.Identity22.solve22 G s = some g → f = g) ∧
+                          ∀ (cfg x y : SmallDiameterColoring.SIM14.HeapControl14.Config),
+                            SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                  SmallDiameterColoring.D3C65.Identity22.program22 cfg =
+                                some x →
+                              SmallDiameterColoring.SIM14.HeapControl14.dataStep
+                                    SmallDiameterColoring.D3C65.Identity22.program22 cfg =
+                                  some y →
+                                x = y
+'SmallDiameterColoring.D3C65.c65_time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.D3C65.Gain.c65g_time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.D3C65.c65_identity_time_bound22' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmallDiameterColoring.SIM24.ordinary_lowered_with_exact_tariff {n : ℕ} (g : SmallDiameterColoring.Exec.EGraph n)
+  (s : SmallDiameterColoring.Exec.State n) (sc : List.length s ≤ 3 * n) (gc : g.edges.length ≤ n * n)
+  (diameter : SmallDiameterColoring.D3.DiameterAtMostThree (SmallDiameterColoring.D3.simpleOf g)) {T : ℕ}
+  (run : SmallDiameterColoring.D3C65.OrdinaryControl20.ArticleRAMExecution20 g s T) :
+  SmallDiameterColoring.SIM23.PaidBitPointerRun SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlProgram20
+    [SmallDiameterColoring.SIM14.Propagation.edgesVal g, SmallDiameterColoring.SIM14.Propagation.stateVal s,
+      SmallDiameterColoring.SIM14.Value.nat n]
+    SmallDiameterColoring.D3C65.OrdinaryControl20.articleControlBody20
+    (SmallDiameterColoring.D3C65.OrdinaryControl20.answerVal20
+      (SmallDiameterColoring.D3C65.Solver18.articleSolve18 g s))
+    T
+SmallDiameterColoring.SIM24.gain_lowered_with_exact_tariff {n : ℕ}
+  (s : SmallDiameterColoring.D3C65.Gain.Physical19.Flat19 n)
+  (cap : SmallDiameterColoring.D3C65.Gain.Control21.CanonicalFlat21 s) {T : ℕ}
+  (run : SmallDiameterColoring.D3C65.Gain.Control21.GainArticleRAMExecution21 s T) :
+  SmallDiameterColoring.SIM23.PaidBitPointerRun SmallDiameterColoring.D3C65.Gain.Control21.gainControlProgram21
+    [SmallDiameterColoring.SIM14.Value.nat n, SmallDiameterColoring.SIM14.Propagation.stateVal s.domains,
+      SmallDiameterColoring.SIM14.Propagation.pairsVal s.tables]
+    SmallDiameterColoring.D3C65.Gain.Control21.gainArticleBody21
+    (SmallDiameterColoring.D3C65.Gain.Control21.answerVal21
+      (SmallDiameterColoring.D3C65.Gain.Solver18.articleSolve18
+        (SmallDiameterColoring.D3C65.Gain.Physical19.decode19 s)))
+    T
+SmallDiameterColoring.SIM24.identity_lowered_with_exact_tariff {n : ℕ} (g : SmallDiameterColoring.Exec.EGraph n)
+  (s : SmallDiameterColoring.Exec.State n) (sc : List.length s ≤ 3 * n) (gc : g.edges.length ≤ n * n) {T : ℕ}
+  (run : SmallDiameterColoring.D3C65.Identity22.RAMExecution22 g s T) :
+  SmallDiameterColoring.SIM23.PaidBitPointerRun SmallDiameterColoring.D3C65.Identity22.program22
+    [SmallDiameterColoring.SIM14.Propagation.edgesVal g, SmallDiameterColoring.SIM14.Propagation.stateVal s,
+      SmallDiameterColoring.SIM14.Value.nat n]
+    SmallDiameterColoring.D3C65.Identity22.entry22
+    (SmallDiameterColoring.D3C65.Gain.Control21.answerVal21 (SmallDiameterColoring.D3C65.Identity22.solve22 g s)) T
+SmallDiameterColoring.SIM25.Cost.paid_expanded_trace {p : SmallDiameterColoring.SIM14.Program}
+  {e : SmallDiameterColoring.SIM14.Expr} {env : List SmallDiameterColoring.SIM14.Value}
+  {output : SmallDiameterColoring.SIM14.Value} {T : ℕ}
+  (paid : SmallDiameterColoring.SIM23.PaidBitPointerRun p env e output T) :
+  let program := SmallDiameterColoring.SIM23.bitProgram p;
+  let entry := SmallDiameterColoring.SIM16.Expansion.expandExpr e;
+  let width := SmallDiameterColoring.SIM14.Code.codeWidth program entry;
+  let init := SmallDiameterColoring.CommonMemory14.initialize15 [] (SmallDiameterColoring.SIM25.Cost.expandedInput env);
+  let start :=
+    { heap := init.memory, mode := SmallDiameterColoring.SIM14.HeapControl14.Mode.eval init.root entry, stack := [] };
+  let budget := SmallDiameterColoring.SIM25.Cost.tapePrice p e env T;
+  ∃ final pointer charge,
+    SmallDiameterColoring.SIM14.HeapControl14.Runs program width charge start
+        { heap := final, mode := SmallDiameterColoring.SIM14.HeapControl14.Mode.ret pointer, stack := [] } ∧
+      SmallDiameterColoring.SIM14.HeapControl14.dataStep program
+            { heap := final, mode := SmallDiameterColoring.SIM14.HeapControl14.Mode.ret pointer, stack := [] } =
+          none ∧
+        SmallDiameterColoring.CommonMemory14.Represents final pointer
+            (SmallDiameterColoring.SIM16.BinaryInput.binaryTree output) ∧
+          init.cost + charge ≤ budget ∧
+            ∀ (cfg : SmallDiameterColoring.SIM14.HeapControl14.Config) (spent : ℕ),
+              SmallDiameterColoring.SIM14.HeapControl14.Runs program width spent start cfg →
+                SmallDiameterColoring.SIM16.Binary.BooleanHeap cfg.heap ∧
+                  SmallDiameterColoring.SIM23.BitConfig cfg ∧
+                    ∃ word,
+                      SmallDiameterColoring.SIM23.MixedConfigWord program entry cfg word ∧
+                        word.length ≤
+                          2 * ((8 * (budget + 1) + 14) * (budget + 1) + 1) +
+                              2 * (budget + 1) *
+                                (16 * (SmallDiameterColoring.SIM23.controlConstant program entry + (budget + 1)) + 20) +
+                            11
+SmallDiameterColoring.SIM25.Output.ordinary_output_short {n : ℕ} (h : SmallDiameterColoring.CommonMemory14.Heap)
+  (ptr : ℕ) (answer : Option (SmallDiameterColoring.Coloring n))
+  (rep :
+    SmallDiameterColoring.CommonMemory14.Represents h ptr
+      (SmallDiameterColoring.SIM16.BinaryInput.binaryTree
+        (SmallDiameterColoring.D3C65.OrdinaryControl20.answerVal20 answer)))
+  (short : n = 0 ∨ answer.isNone = true) :
+  ∃ z,
+    Nonempty
+        (Turing.EvalsToInTime SmallDiameterColoring.SIM25.Output.outputStep
+          (SmallDiameterColoring.SIM25.Output.outputStart h ptr) (some z)
+          (6 * List.length h + 5 * (SmallDiameterColoring.Round23.Memory.heapCode h).length + 20)) ∧
+      SmallDiameterColoring.SIM25.Output.outputStep z = none ∧
+        z.stk 4 = SmallDiameterColoring.Round23.Memory.heapCode h ∧
+          z.stk 7 =
+            SmallDiameterColoring.SIM24.Emit.emitted
+              (Option.map SmallDiameterColoring.D3C65.Reconstruction20.coloringWords20 answer)
+SmallDiameterColoring.SIM25.Output.gain_output_short {n : ℕ} (h : SmallDiameterColoring.CommonMemory14.Heap) (ptr : ℕ)
+  (answer : Option (SmallDiameterColoring.Coloring n))
+  (rep :
+    SmallDiameterColoring.CommonMemory14.Represents h ptr
+      (SmallDiameterColoring.SIM16.BinaryInput.binaryTree
+        (SmallDiameterColoring.D3C65.Gain.Control21.answerVal21 answer)))
+  (short : n = 0 ∨ answer.isNone = true) :
+  ∃ z,
+    Nonempty
+        (Turing.EvalsToInTime SmallDiameterColoring.SIM25.Output.outputStep
+          (SmallDiameterColoring.SIM25.Output.outputStart h ptr) (some z)
+          (6 * List.length h + 5 * (SmallDiameterColoring.Round23.Memory.heapCode h).length + 20)) ∧
+      SmallDiameterColoring.SIM25.Output.outputStep z = none ∧
+        z.stk 4 = SmallDiameterColoring.Round23.Memory.heapCode h ∧
+          z.stk 7 =
+            SmallDiameterColoring.SIM24.Emit.emitted
+              (Option.map SmallDiameterColoring.D3C65.Reconstruction20.coloringWords20 answer)
+SmallDiameterColoring.SIM25.Input.load_and_project_environment (v : SmallDiameterColoring.SIM14.Value)
+  (vs : List SmallDiameterColoring.SIM14.Value) :
+  let env := v :: vs;
+  let wire := SmallDiameterColoring.SIM25.Cost.expandedWire env;
+  let init := SmallDiameterColoring.CommonMemory14.initialize15 [] (SmallDiameterColoring.SIM25.Cost.expandedInput env);
+  ∃ final a b,
+    Nonempty
+        (Turing.EvalsToInTime (Turing.TM2.step SmallDiameterColoring.SIM25.Input.inputProgram)
+          (Turing.initList SmallDiameterColoring.SIM25.Input.inputMachine wire) (some final)
+          (220 * (wire.length + 1) ^ 2 + 6 * List.length init.memory +
+              5 * (SmallDiameterColoring.Round23.Memory.heapCode init.memory).length +
+            19)) ∧
+      final.l = some SmallDiameterColoring.SIM25.Input.InputPC.ready ∧
+        final.stk 0 = SmallDiameterColoring.Round23.Memory.heapCode init.memory ∧
+          final.stk 7 = SmallDiameterColoring.SIM24.Control.inputAddress a ∧
+            final.stk 8 = SmallDiameterColoring.SIM24.Control.inputAddress b ∧
+              SmallDiameterColoring.CommonMemory14.Represents init.memory a
+                  (SmallDiameterColoring.SIM16.BinaryInput.binaryTree v) ∧
+                SmallDiameterColoring.CommonMemory14.Represents init.memory b
+                  (SmallDiameterColoring.SIM25.Cost.expandedInput vs)
+SmallDiameterColoring.SIM25.Control.dispatch_call_from_stack {n : ℕ} (p : SmallDiameterColoring.SIM14.Program)
+  (entry : SmallDiameterColoring.SIM14.Expr) (port : Fin 5 ↪ Fin n) (h : SmallDiameterColoring.CommonMemory14.Heap)
+  (args : ℕ) (rest : List SmallDiameterColoring.SIM14.HeapControl14.Frame) (label : ℕ)
+  (body : SmallDiameterColoring.SIM14.Expr) (id : ℕ)
+  (field :
+    SmallDiameterColoring.SIM23.FrameFields p entry (SmallDiameterColoring.SIM14.HeapControl14.Frame.call label)
+      [11, id])
+  (found : SmallDiameterColoring.SIM14.lookup p label = some body) (base : Fin 5 → List Bool) (tail : List (List Bool))
+  (r : SmallDiameterColoring.SIM24.Control.Reg)
+  (b : SmallDiameterColoring.SIM24.Control.PortCfg n (SmallDiameterColoring.SIM25.Control.StackLabel p entry))
+  (rep :
+    SmallDiameterColoring.SIM24.Control.PortsRel port SmallDiameterColoring.SIM25.Control.StackLabel.outer
+      (SmallDiameterColoring.SIM25.Control.StackLabel.inside
+        (SmallDiameterColoring.SIM25.Control.FrameLabel.prefix ⟨0, ⋯⟩))
+      { l := some SmallDiameterColoring.SIM25.Control.OuterLabel.tag, var := r,
+        stk :=
+          SmallDiameterColoring.SIM25.Control.addressUpdate
+            (SmallDiameterColoring.SIM25.Control.outerBanks base
+              (SmallDiameterColoring.InputEncoding10.words (SmallDiameterColoring.SIM23.unaryRecord [11, id] :: tail))
+              [])
+            [] }
+      b) :
+  ∃ pc c,
+    Nonempty
+        (Turing.EvalsToInTime (Turing.TM2.step (SmallDiameterColoring.SIM25.Control.callStackROM p entry port)) b
+          (some c)
+          (SmallDiameterColoring.SIM25.Control.callPrefix.length + (2 * id + 2) + 1 +
+            (3 * (SmallDiameterColoring.SIM23.unaryRecord [11, id]).length + 3))) ∧
+      SmallDiameterColoring.SIM24.Control.PortsRel port SmallDiameterColoring.SIM25.Control.StackLabel.inside
+          SmallDiameterColoring.SIM25.Control.StackLabel.finish
+          {
+            l :=
+              some
+                (SmallDiameterColoring.SIM25.Control.FrameLabel.exit
+                  (SmallDiameterColoring.SIM25.Control.CallLabel.enter pc)),
+            var := some false,
+            stk :=
+              SmallDiameterColoring.SIM25.Control.addressUpdate
+                (SmallDiameterColoring.SIM25.Control.outerBanks base (SmallDiameterColoring.InputEncoding10.words tail)
+                  [])
+                [] }
+          c ∧
+        SmallDiameterColoring.SIM24.Control.ScratchStable port b c ∧
+          (SmallDiameterColoring.SIM14.Code.pool p entry).get pc = body ∧
+            SmallDiameterColoring.SIM14.HeapControl14.dataStep p
+                { heap := h, mode := SmallDiameterColoring.SIM14.HeapControl14.Mode.retArgs args,
+                  stack := SmallDiameterColoring.SIM14.HeapControl14.Frame.call label :: rest } =
+              some { heap := h, mode := SmallDiameterColoring.SIM14.HeapControl14.Mode.eval args body, stack := rest }
+
+EXIT 0 SECONDS 24.622

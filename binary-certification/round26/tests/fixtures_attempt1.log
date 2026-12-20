@@ -1,0 +1,11 @@
+<historical-workspace>\outputs\PNP_Lean_26_D3\extension/Round26Fixtures.lean:45:9: error: unexpected token 'variable'; expected '_', 'rec', identifier or term
+<historical-workspace>\outputs\PNP_Lean_26_D3\extension/Round26Fixtures.lean:32:46: error: ambiguous, possible interpretations 
+  HeapControl14.Config : Type
+  
+  SIM14.Config : Type
+<historical-workspace>\outputs\PNP_Lean_26_D3\extension/Round26Fixtures.lean:45:18: error: unexpected token ':='; expected '(', '[', '{' or '⦃'
+<historical-workspace>\outputs\PNP_Lean_26_D3\extension/Round26Fixtures.lean:52:53: error: unexpected token ','; expected '(', '[', '{' or '⦃'
+<historical-workspace>\outputs\PNP_Lean_26_D3\extension/Round26Fixtures.lean:81:2: error: unknown constant 'String.ofList'
+<historical-workspace>\outputs\PNP_Lean_26_D3\extension/Round26Fixtures.lean:83:4: warning: declaration uses 'sorry'
+<historical-workspace>\outputs\PNP_Lean_26_D3\extension/Round26Fixtures.lean:84:6: warning: unused variable `init`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

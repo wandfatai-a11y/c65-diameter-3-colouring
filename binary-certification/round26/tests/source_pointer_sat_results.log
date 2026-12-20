@@ -1,0 +1,11 @@
+Comando incremental ProbeSat.lean. Execução concluída com código 0.
+
+Programa       Resposta     dataStep   Variáveis > 0   Chamadas    Máximo de frames
+C65 ordinário  11000          58240            5157       1861                  26
+C65-G          11000         150351           14779       4470                  46
+Identidade     11000         160737           15608       4807                  46
+
+Busca com fonte original executada pela definição sourceRun. As palavras de entrada
+correspondentes foram exportadas em expected.tsv. Os números acima são passos da fonte,
+sem contagem binária.
+

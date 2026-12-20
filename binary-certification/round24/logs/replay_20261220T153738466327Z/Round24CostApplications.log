@@ -1,0 +1,10 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_24_D3\\extension", "-o", "<historical-workspace>\\work\\r24_replay_clean\\Round24CostApplications.olean", "<historical-workspace>\\outputs\\PNP_Lean_24_D3\\extension\\Round24CostApplications.lean"]
+'SmallDiameterColoring.SIM24.ordinary_lowered_with_exact_tariff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SmallDiameterColoring.SIM24.gain_lowered_with_exact_tariff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM24.identity_lowered_with_exact_tariff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+EXIT 0 SECONDS 21.680

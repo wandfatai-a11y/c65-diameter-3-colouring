@@ -1,0 +1,1527 @@
+{
+  "SmallDiameterColoring.D3C65.Gain.c65g_time_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.D3C65.c65_identity_time_bound22": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.D3C65.c65_time_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM14.Code.pool.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM14.lookup.eq_1": [],
+  "SmallDiameterColoring.SIM23.unaryRecord.eq_1": [],
+  "SmallDiameterColoring.SIM25.Control.CallLabel.enter.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.CallLabel.enter.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.CallLabel.enter.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.CallLabel.fault.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.CallLabel.seek.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.CallLabel.seek.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.CallLabel.seek.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.bit.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.bit.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.bit.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.data.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.data.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.data.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.endRecord.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.endRecord.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.endRecord.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.exit.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.exit.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.exit.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.prefix.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.prefix.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.FrameLabel.prefix.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.enumList_getElem?_to_CtorIdx_eq": [],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.fault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.marker.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.payload.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.ready.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.reverse.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Control.OuterLabel.tag.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Control.StackLabel.fault.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.StackLabel.finish.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.StackLabel.inside.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.StackLabel.inside.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.StackLabel.inside.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.StackLabel.outer.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.StackLabel.outer.injEq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.StackLabel.outer.sizeOf_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.addressUpdate.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.bodyOffset.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.bodyOffset.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.bodyPC.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.bodyPC_correct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.bodyPC_correct._proof_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callMachine._proof_13": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callMachine._proof_14": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callPrefix.eq_1": [],
+  "SmallDiameterColoring.SIM25.Control.callROM._proof_12": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callROM.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callROM.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callROM.eq_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callROM_depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callStackROM._proof_19": [],
+  "SmallDiameterColoring.SIM25.Control.callStackROM.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callStackROM.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callStackROM.eq_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.callStackROM.eq_4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.call_by_frame_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.call_by_position": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.call_by_position._proof_23": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.call_port_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.call_record_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.call_record_run._proof_63": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.call_record_run._proof_64": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.dispatch_call_from_stack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.dispatch_call_from_stack._proof_20": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameMachine._proof_34": [],
+  "SmallDiameterColoring.SIM25.Control.frameROM._proof_31": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameROM._proof_32": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameROM._proof_33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameROM.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameROM.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameROM.eq_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameROM.eq_4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameROM.eq_5": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.frameROM_depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.instDecidableEqOuterLabel._proof_1": [],
+  "SmallDiameterColoring.SIM25.Control.instDecidableEqOuterLabel._proof_2": [],
+  "SmallDiameterColoring.SIM25.Control.instFintypeOuterLabel._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.onMatch.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outerBanks.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outerROM._proof_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outerROM.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outerROM.eq_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outerROM.eq_3": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outerROM.eq_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outerROM.eq_5": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outerROM.eq_6": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outer_record_run": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.outer_record_run._proof_10": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.scanROM._proof_15": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.scanROM._proof_16": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.scanROM._proof_17": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.scanROM._proof_18": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.scanROM._proof_19": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.scanROM._proof_20": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.scanROM._proof_21": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.scanROM._proof_22": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Control.source_call_record_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.absorb_paid_ram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.absorb_paid_ram._proof_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.absorb_tape_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.absorb_tape_price._proof_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.absorb_tape_price._proof_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.expanded_wire_length": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.expanded_wire_length._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.expanded_wire_paid_by_ram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.expanded_wire_paid_by_ram._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.load_expanded_environment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.paid_expanded_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Cost.paid_expanded_trace._proof_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.done.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.enumList_getElem?_to_CtorIdx_eq": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.enumList_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.fault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.last.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.leftDigit.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.leftTag.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.middle.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.ofNat_toCtorIdx": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.rightDigit.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.rightTag.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.PairPC.start.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.done.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.fault.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.inspect.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.parse.inj": [],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.parse.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.parse.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.read.inj": [],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.read.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.ProjectionPC.read.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Dispatch.checkBit._proof_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.checkBit.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.heap_projection_fault": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.heap_projection_fault._proof_25": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.heap_projection_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.heap_projection_run._proof_25": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.instDecidableEqPairPC._proof_1": [],
+  "SmallDiameterColoring.SIM25.Dispatch.instDecidableEqPairPC._proof_2": [],
+  "SmallDiameterColoring.SIM25.Dispatch.instFintypePairPC._proof_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.jump.eq_1": [],
+  "SmallDiameterColoring.SIM25.Dispatch.pairBanks.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairCfg.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_2": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_3": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_4": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_5": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_6": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_7": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_8": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairProgram.eq_9": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.pairStep.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.parseTag.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projectionProgram.eq_5": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projectionStep.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projection_data_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projection_micro_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.projection_micro_bound._proof_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.readPort._proof_19": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.readPort._proof_20": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.readPort._proof_21": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.splitIndex._proof_22": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.splitIndex._proof_23": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.splitIndex.eq_1": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.splitPort._proof_24": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.split_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.split_pair._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Dispatch.variable_zero_data_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.InputPC.load.inj": [],
+  "SmallDiameterColoring.SIM25.Input.InputPC.load.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.InputPC.load.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Input.InputPC.project.inj": [],
+  "SmallDiameterColoring.SIM25.Input.InputPC.project.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.InputPC.project.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Input.InputPC.ready.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Input.inputMachine.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.inputPorts._proof_14": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.inputPorts._proof_15": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.inputPorts._proof_16": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.loadPort._proof_11": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.loadPort._proof_12": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.loadPort._proof_13": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.load_and_project_environment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.load_and_project_environment._proof_17": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.load_and_project_environment._proof_18": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Input.load_and_project_environment._proof_19": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.OutputPC.header.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Output.OutputPC.project.inj": [],
+  "SmallDiameterColoring.SIM25.Output.OutputPC.project.injEq": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.OutputPC.project.sizeOf_spec": [],
+  "SmallDiameterColoring.SIM25.Output.gain_output_header": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.gain_output_short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.ordinary_output_header": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.ordinary_output_header._proof_10": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.ordinary_output_header._proof_9": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.ordinary_output_header_micro": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.ordinary_output_short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.outputProgram._proof_8": [
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.outputProgram.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.outputProgram.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.outputStep.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.pair_header_run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.pair_header_run._proof_9": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.projectionPorts._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.projectionPorts._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SmallDiameterColoring.SIM25.Output.projectionPorts._proof_7": [
+    "Quot.sound",
+    "propext"
+  ],
+  "Turing.initList.eq_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset.match_1.eq_1": [],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset.match_1.eq_2": [],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset_correct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset_correct._proof_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset_correct.match_1.eq_1": [],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.bodyOffset_correct.match_1.eq_2": [],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.code_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_1._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_10._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_11._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_2._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_3._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_4._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_5._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_6._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_7._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_8._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.decEqCallLabel._proof_9._@.Round25ControlCall._hyg.384": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.instFintypeCallLabel.match_2.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.instFintypeCallLabel.match_2.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.instFintypeCallLabel.match_2.eq_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlCall.0.SmallDiameterColoring.SIM25.Control.lookup_cons": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_1._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_10._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_11._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_12._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_13._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_14._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_15._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_16._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_17._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_18._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_19._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_2._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_20._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_21._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_22._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_23._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_24._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_25._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_26._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_27._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_28._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_29._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_3._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_30._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_4._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_5._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_6._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_7._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_8._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.decEqFrameLabel._proof_9._@.Round25ControlFrame._hyg.120": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.instFintypeFrameLabel.match_2.eq_5": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.onMatch.match_1.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.onMatch.match_1.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_35": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_36": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_37": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_38": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_39": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_40": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_41": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_42": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_43": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_44": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readData._proof_45": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_46": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_47": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_48": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_49": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_50": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_51": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_52": [],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_53": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_54": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_55": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_56": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_57": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_58": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_59": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_60": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_61": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlFrame.0.SmallDiameterColoring.SIM25.Control.readPrefix._proof_62": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_1": [],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_2": [],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_3": [],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_4": [],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_5": [],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outerROM.match_1.eq_6": [],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outer_scratch": [
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outer_source": [
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outer_update_scratch": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.outer_update_source": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_7": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_8": [
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.peelOuter._proof_9": [
+    "propext"
+  ],
+  "_private.Round25ControlOuter.0.SmallDiameterColoring.SIM25.Control.toMove": [
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_1._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_10._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_11._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_12._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_13._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_14._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_15._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_16._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_17._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_18._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_2._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_3._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_4._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_5._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_6._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_7._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_8._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.decEqStackLabel._proof_9._@.Round25ControlStack._hyg.33": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel.match_2.eq_1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel.match_2.eq_2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel.match_2.eq_3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25ControlStack.0.SmallDiameterColoring.SIM25.Control.instFintypeStackLabel.match_2.eq_4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.environment_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.environment_weight._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.tree_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.tree_weight._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.tree_weight._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.word_weight": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostInput.0.SmallDiameterColoring.SIM25.Cost.word_weight._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostTrace.0.SmallDiameterColoring.SIM25.Cost.initialization_pays_weight": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostTrace.0.SmallDiameterColoring.SIM25.Cost.initialization_pays_weight._proof_1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostTrace.0.SmallDiameterColoring.SIM25.Cost.initialization_pays_weight._proof_2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25CostTrace.0.SmallDiameterColoring.SIM25.Cost.segment_le_halted": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.left_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.left_read._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.onePair._proof_5": [
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_1": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_2": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_3": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_4": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_5": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_6": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_7": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_8": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.pairProgram.match_1.eq_9": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.right_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.right_read._proof_6": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.seq": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.unarys": [],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.upd0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.upd1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchPair.0.SmallDiameterColoring.SIM25.Dispatch.upd2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_1._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_10._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_11._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_12._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_13._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_14._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_15._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_16._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_17._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_18._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_2._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_3._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_4._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_5._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_6._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_7._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_8._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.decEqProjectionPC._proof_9._@.Round25DispatchReadPair._hyg.26": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_1": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_2": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_3": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_4": [],
+  "_private.Round25DispatchReadPair.0.SmallDiameterColoring.SIM25.Dispatch.instFintypeProjectionPC.match_2.eq_5": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_1._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_10._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_2._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_3._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_4._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_5._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_6._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_7._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_8._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.decEqInputPC._proof_9._@.Round25InputEntry._hyg.27": [],
+  "_private.Round25InputEntry.0.SmallDiameterColoring.SIM25.Input.pair_witness": [
+    "Quot.sound",
+    "propext"
+  ],
+  "_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.address_head": [],
+  "_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.decEqOutputPC._proof_1._@.Round25OutputHeader._hyg.18": [],
+  "_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.decEqOutputPC._proof_2._@.Round25OutputHeader._hyg.18": [],
+  "_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.decEqOutputPC._proof_3._@.Round25OutputHeader._hyg.18": [],
+  "_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.decEqOutputPC._proof_4._@.Round25OutputHeader._hyg.18": [],
+  "_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.instFintypeOutputPC.match_2.eq_1": [],
+  "_private.Round25OutputHeader.0.SmallDiameterColoring.SIM25.Output.instFintypeOutputPC.match_2.eq_2": []
+}

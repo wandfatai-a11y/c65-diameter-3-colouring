@@ -1,0 +1,7 @@
+O teste inicial de exportação da ROM, com o montador antes do ajuste na atualização
+do Array, foi interrompido após vários minutos sem produzir arquivo. Rodaram duas
+tentativas com catálogos anteriores, também sem resultado. O reprodutor à base de
+ponteiros para a matriz completa encerrou a tentativa separada com código
+-1073741819 (0xc0000005); a execução observada foi preservada no respectivo log.
+A extração alternativa da sintaxe estática foi descartada em favor da execução
+do montador Lean da própria máquina.

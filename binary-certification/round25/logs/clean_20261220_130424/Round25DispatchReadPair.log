@@ -1,0 +1,13 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_25_D3\\extension", "-o", "<historical-workspace>\\work\\r25_clean_20261220_130424\\Round25DispatchReadPair.olean", "<historical-workspace>\\outputs\\PNP_Lean_25_D3\\extension\\Round25DispatchReadPair.lean"]
+<historical-workspace>\outputs\PNP_Lean_25_D3\extension\Round25DispatchReadPair.lean:114:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<historical-workspace>\outputs\PNP_Lean_25_D3\extension\Round25DispatchReadPair.lean:174:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SmallDiameterColoring.SIM25.Dispatch.heap_projection_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.heap_projection_fault' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.projection_data_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallDiameterColoring.SIM25.Dispatch.variable_zero_data_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+EXIT 0 SECONDS 9.655

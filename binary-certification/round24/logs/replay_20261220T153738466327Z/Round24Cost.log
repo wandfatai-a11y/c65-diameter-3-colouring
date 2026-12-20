@@ -1,0 +1,8 @@
+["<historical-workspace>\\work\\toolchains\\lean-4.19.0-windows\\bin\\lake.EXE", "env", "lean", "-s", "65536", "-j", "1", "--root=<historical-workspace>\\outputs\\PNP_Lean_24_D3\\extension", "-o", "<historical-workspace>\\work\\r24_replay_clean\\Round24Cost.olean", "<historical-workspace>\\outputs\\PNP_Lean_24_D3\\extension\\Round24Cost.lean"]
+'SmallDiameterColoring.SIM24.counted_iterate' does not depend on any axioms
+'SmallDiameterColoring.SIM24.iterate_counted' does not depend on any axioms
+'SmallDiameterColoring.SIM24.fintm2_paid_composition' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.finite_global_budget' depends on axioms: [propext, Quot.sound]
+'SmallDiameterColoring.SIM24.absorb_expanded_pointer_budget' depends on axioms: [propext, Quot.sound]
+
+EXIT 0 SECONDS 12.561
