@@ -32,3 +32,12 @@ jobs:
           check-reservoir-eligibility: false
       - name: Build and audit all 68 modules, then reproduce the eight completed tests
         run: python3 binary-certification/verify.py --cache "$RUNNER_TEMP/binary-lean" --logs "$RUNNER_TEMP/binary-logs" --build-public --tests
+      - name: Retain build, test and axiom logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: binary-certification-logs
+          path: |
+            ${{ runner.temp }}/binary-logs/*.log
+            ${{ runner.temp }}/binary-logs/*.json
+          if-no-files-found: ignore

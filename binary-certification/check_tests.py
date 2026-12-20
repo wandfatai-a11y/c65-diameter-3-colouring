@@ -21,7 +21,11 @@ def rows(text):
 expected = rows((tests/"expected.tsv").read_text(encoding="utf-8-sig"))
 additional = rows((tests/"expected_additional.tsv").read_text(encoding="utf-8-sig"))
 fixture_output = (logs/"fixture-reference.log").read_text(encoding="utf-8")
-assert rows("\n".join(fixture_output.splitlines()[1:1+len(expected)]))==expected
+fixture_lines = fixture_output.splitlines()
+fixture_header = "id\tprogram\tinput_bits\texpected_output_bits\tcategory\tvertices"
+assert fixture_lines.count(fixture_header)==1
+header_at = fixture_lines.index(fixture_header)
+assert rows("\n".join(fixture_lines[header_at:header_at+len(expected)+1]))==expected
 assert rows((logs/"expected-additional.tsv").read_text(encoding="utf-8-sig"))==additional
 fixtures = {row["id"]:row for row in expected+additional}
 
@@ -43,3 +47,4 @@ for row in matched:
     assert result["halted"] and result["clean"] and not result["fault_bits"], result
     assert result["output_bits"]==row["output_bits"] and result["transitions"]==row["transitions"],result
     print(case["id"],row["finite_tm2_steps"],row["output_bits"],round(time.monotonic()-start,3),flush=True)
+
