@@ -2,7 +2,7 @@
 
 `SmallDiameterColoring/D3C65` is a namespace, not a filesystem path. The declaration is `SmallDiameterColoring.D3C65.c65_time_bound` in `SmallDiameterColoring/C65TimeBound20.lean`. Run `lake env lean ReleaseStatements.lean` to print its literal Lean statement.
 
-This package now carries three machine-checked runtime theorems, all built by `scripts/verify.py`:
+The three runtime theorems below are checked in Lean in the priced RAM model. All three are built by `scripts/verify.py`.
 
 | Theorem | Module | Problem | Degree |
 | --- | --- | --- | --- |
@@ -21,3 +21,15 @@ There exists an absolute real K>0 such that every `Solver18.Problem18 p` satisfy
 `ArticleRAMExecution20` constructs paid input allocation, `Runs` and `DataRuns` for the fixed program, a halting return configuration and a physical heap root representing the complete source answer. Thus the result includes a concrete operational execution, not merely equality of return values or a bound on an assumed execution provider.
 
 K may be chosen as `(A+1)(B+1)^120`, where A is the fixed computable natural `articleRAMCoefficient20 articleRuntimeCoefficient20` and B>0 is the uniform event-bound constant. B and K have not been numerically evaluated. The polynomial degree and exponent coefficient above are explicit sufficient bounds, not practical optimizations.
+
+## Conventional bit complexity
+
+The [binary simulation appendix](article/binary-appendix/C65_BINARY_SIMULATION_APPENDIX_EN.md) transfers the three published executions to deterministic multitape Turing machines. The argument applies to the same physical input promises, including diameter at most three in the relevant graph or strong shadow. It uses the encoded input length `L` and the certified total RAM charge `T` and proves `B ≤ A(T + L + 1)^3`, including initialization and writing the reconstructed answer. The proof of `v ≤ L+1` uses connectivity and distinct edge records under the diameter promise.
+
+| Obligation | Priced RAM | Conventional binary simulation | Full binary Lean certification |
+| --- | --- | --- | --- |
+| L14, ordinary C65 | Formally verified in Lean. Degree 10320 | Mathematical proof. Sufficient degree 30960 | Pending |
+| G05, C65-G | Formally verified in Lean. Degree 5220 | Mathematical proof. Sufficient degree 15660 | Pending |
+| G06, ordinary identity specialization | Formally verified in Lean. Degree 5220 | Mathematical proof. Sufficient degree 15660 | Pending |
+
+All three transfers use the same sufficient coefficient 386547056640 of √(N log₂(N+2)), with `N` measured after the initial propagation of each program. The resulting polynomial degree can be used with the vertex count or the encoded input length. The Lean statements above remain unchanged.
