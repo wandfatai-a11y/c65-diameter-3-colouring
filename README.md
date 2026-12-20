@@ -108,7 +108,7 @@ The namespace was renamed from `PNPLean` to `SmallDiameterColoring` by a mechani
 
 ## Citing
 
-The revised article and binary appendix are available here on GitHub. The Zenodo deposit remains the earlier version and does not contain this revision. For the archived version, cite the concept DOI [10.5281/zenodo.25268876](https://doi.org/10.5281/zenodo.25268876), which resolves to the latest deposited version, or the DOI of the exact deposit you read — [10.5281/zenodo.25268877](https://doi.org/10.5281/zenodo.25268877) for v1.0.1. Citation metadata is in [CITATION.cff](CITATION.cff).
+The [Zenodo software deposit v1.1.0 (20 December 2026)](https://doi.org/10.5281/zenodo.25462747) contains the revised article, the binary simulation appendix and the preserved rounds 23–26 extension. For the exact archive, cite the version DOI [10.5281/zenodo.25462747](https://doi.org/10.5281/zenodo.25462747). The [concept DOI 10.5281/zenodo.25268876](https://doi.org/10.5281/zenodo.25268876) follows the version lineage. The [v1.0.1 DOI 10.5281/zenodo.25268877](https://doi.org/10.5281/zenodo.25268877) identifies the earlier deposit. The sources are pinned to the [revised article commit](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/commit/84b33e92a73570e99eac828243a8f8b64f674b9c) and the [binary extension commit](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/commit/17c736ee49f3aac0f32944ed48cfb0057746f919). Use the named ZIP attached to the GitHub release for the exact Zenodo archive. GitHub also generates source archives from the tag. See [CITATION.cff](CITATION.cff) for citation metadata.
 
 ## Licence
 

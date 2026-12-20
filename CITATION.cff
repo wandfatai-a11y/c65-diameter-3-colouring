@@ -1,32 +1,34 @@
 cff-version: 1.2.0
 title: >-
-  List 3-Colouring of Graphs of Diameter Three in Time
-  2^O(sqrt(n log n)), Machine-Checked in Lean 4
+  List 3-Colouring on Graphs of Diameter at Most Three and Its Correspondence
+  Generalization — Lean 4 RAM Verification and a Binary Simulation Proof
 message: If you refer to this work, please cite it as below.
 type: software
 authors:
   - family-names: Figueira de Ataide
     given-names: Wandson
 repository-code: https://github.com/wandfatai-a11y/c65-diameter-3-colouring
-doi: 10.5281/zenodo.25268876
+doi: 10.5281/zenodo.25462747
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25462747
+    description: DOI of version v1.1.0.
   - type: doi
     value: 10.5281/zenodo.25268876
     description: Concept DOI, always resolving to the latest version.
   - type: doi
     value: 10.5281/zenodo.25268877
-    description: DOI of version v1.0.1.
+    description: Historical DOI of version v1.0.1.
 abstract: >-
-  A deterministic algorithm deciding List 3-Colouring on n-vertex simple graphs
-  of diameter at most three, and reconstructing a colouring, in time
-  poly(n) * 2^O(sqrt(N log N)), where N counts the vertices whose list still has
-  three colours after unit propagation. The algorithm, its soundness, its
-  completeness and its running-time bound are formalised in Lean 4 and accepted
-  by the Lean kernel, with no sorry and no project-specific axiom. The bound is
-  proved for an explicitly defined tariffed RAM; it carries no bit-level or
-  Turing-machine certification. The proofs and the formalisation were produced
-  with AI assistance; kernel acceptance establishes correctness relative to the
-  stated definitions, and neither novelty nor peer review is claimed.
+  Three deterministic algorithms for ordinary List 3-Colouring on graphs of
+  diameter at most three, its correspondence generalization under a strong-shadow
+  diameter promise, and the ordinary identity specialization. Lean 4 verifies
+  correctness, reconstruction, determinism and time in an explicitly priced RAM.
+  A conventional proof transfers the same subexponential order to deterministic
+  binary multitape Turing machines with B <= A(T+L+1)^3. Full FinTM2 refinement
+  and end-to-end cost certification in Lean remain open. AI tools assisted the
+  investigation, mathematical exposition, formalization and review. No academic
+  peer review or scientific priority is claimed.
 keywords:
   - graph colouring
   - list 3-colouring
@@ -35,5 +37,5 @@ keywords:
   - Lean 4
   - formal verification
 license: Apache-2.0
-version: 1.0.1
-date-released: '2026-12-16'
+version: 1.1.0
+date-released: '2026-12-20'
