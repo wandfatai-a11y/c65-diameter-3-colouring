@@ -1,7 +1,19 @@
 # List 3-Colouring of diameter-3 graphs in 2^O(√(n log n)), with a Lean 4 RAM proof
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25268876.svg)](https://doi.org/10.5281/zenodo.25268876)
 
-## Recommended scientific reading
+## Audited preprint — 28 December 2026
+
+**[List 3-Colouring at Diameter Three via Persistent Weighted Routes](https://doi.org/10.5281/zenodo.25732355)** — Wandson Figueira de Ataide, Independent Researcher. Open-access preprint, version 1.0, published on Zenodo under CC BY 4.0. The prior software archive remains available at [10.5281/zenodo.25462747](https://doi.org/10.5281/zenodo.25462747) and is linked as supplementary software.
+
+- [Audited English preprint (38 pages)](article/audited-2026-12-28/C65_PREPRINT_AUDITADO_EN.pdf)
+- [Audited Brazilian Portuguese article (33 pages)](article/audited-2026-12-28/C65_ARTIGO_AUDITADO_PT_BR.pdf)
+- [Zenodo publication and citation](https://doi.org/10.5281/zenodo.25732355)
+
+The editorial revision expands the mathematical exposition and technical overview and moves the Lean certification details to an appendix. Generative AI assisted the investigation, formalization, drafting and internal audit; this work has not undergone independent human academic peer review. The formal certification covers the priced RAM model; transfer to binary multitape Turing machines is a conventional mathematical proof, and full Lean certification of the concrete binary controller remains pending.
+
+**Latest clean Lean verification.** The successful [verify job, run 50680076150](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/actions/runs/50680076150/job/162029741982) on 28 December 2026 checked commit [810aee33](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/commit/810aee33a91ec3d0e3595213fce099228f708d4a): Lean 4.19.0, nine pinned dependencies, the three main targets (C65TimeBound20, C65GainTimeBound21 and C65IdentityTimeBound22), the reported theorem signatures, and exact coverage of 6,567 axiom queries across 598 modules. The three principal theorems report only `propext`, `Classical.choice` and `Quot.sound`; the audit reports no unauthorized axiom. These are reproducibility results, not peer review. No Lean sources or theorem statements changed in this documentation update.
+
+## Earlier scientific reading
 
 [Article page, abstract and citation](https://wandfatai-a11y.github.io/c65-diameter-3-colouring/) · [Direct PDF](https://wandfatai-a11y.github.io/c65-diameter-3-colouring/C65_RESEARCH_ARTICLE.pdf).
 
