@@ -1,6 +1,19 @@
 # List 3-Colouring of diameter-3 graphs in 2^O(√(n log n)), with a Lean 4 RAM proof
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25268876.svg)](https://doi.org/10.5281/zenodo.25268876)
 
+## Latest preprint — version 1.1 (30 December 2026)
+
+**[List 3-Colouring at Diameter Three via Persistent Weighted Routes](https://doi.org/10.5281/zenodo.25797329)** — Wandson Figueira de Ataide, Independent Researcher. Open-access preprint, version 1.1 (CC BY 4.0).
+
+- [Final English preprint (41 pages)](article/didactic-2026-12-30/C65_PREPRINT_FINAL_EN.pdf)
+- [Final Brazilian Portuguese article (36 pages)](article/didactic-2026-12-30/C65_ARTIGO_FINAL_PT_BR.pdf)
+- [Zenodo version 1.1 and citation](https://doi.org/10.5281/zenodo.25797329)
+- [Preprint concept DOI — all versions](https://doi.org/10.5281/zenodo.25732354)
+
+This didactic revision expands the technical overview, separates the mathematical exposition from the Lean certification details, adds explanatory examples and clarifies the accounting of the macrophase and its cost. Three AI-assisted reading assessments were followed by localized editorial corrections. The mathematical result, theorem statements and Lean source code are unchanged. Generative AI assisted the investigation, formalization, drafting, translation and editorial audits. The work has not undergone independent human academic peer review.
+
+The previous preprint and software archive are retained. The clean Lean verification evidence below documents the earlier checked source commit; this editorial update is not a new Lean recompilation or peer review. Full Lean certification of the concrete binary controller remains pending.
+
 ## Audited preprint — 28 December 2026
 
 **[List 3-Colouring at Diameter Three via Persistent Weighted Routes](https://doi.org/10.5281/zenodo.25732355)** — Wandson Figueira de Ataide, Independent Researcher. Open-access preprint, version 1.0, published on Zenodo under CC BY 4.0. The prior software archive remains available at [10.5281/zenodo.25462747](https://doi.org/10.5281/zenodo.25462747) and is linked as supplementary software.
