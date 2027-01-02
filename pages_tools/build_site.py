@@ -15,8 +15,10 @@ TITLE = "List 3-Colouring at Diameter Three via Persistent Weighted Routes"
 HEADING = "A Subexponential Algorithm for List 3-Colouring on Graphs of Diameter at Most Three"
 AUTHOR = "Wandson Figueira de Ataide"
 SOFTWARE_DOI = "https://doi.org/10.5281/zenodo.25462747"
-DATE = "2026-12-20"
-PDF_HASH = "1b8f4decaa4a94fdd3ddc122264e37edd08b41ecfe848b539ef98aa5e277be1f"
+PREPRINT_DOI = "10.5281/zenodo.25797329"
+PREPRINT_VERSION = "1.1"
+DATE = "2026-12-30"
+PDF_HASH = "4b16b170909773774f13bd1c3f923da47a9f7da8889ad7abc7fb41e4ed0cc57e"
 SITE_FILES = (".nojekyll", "index.html", "style.css", "references.bib", "robots.txt", "sitemap.xml")
 
 
@@ -73,18 +75,22 @@ def verify(html_path):
     expected = {
         "citation_title": TITLE,
         "citation_author": AUTHOR,
-        "citation_publication_date": "2026/12/20",
+        "citation_publication_date": DATE.replace("-", "/"),
+        "citation_doi": PREPRINT_DOI,
         "citation_pdf_url": BASE + PDF,
         "citation_abstract_html_url": BASE,
         "citation_language": "en",
-        "DC.identifier": BASE,
+        "DC.date": DATE,
+        "DC.identifier": "https://doi.org/" + PREPRINT_DOI,
+        "DC.rights": "https://creativecommons.org/licenses/by/4.0/",
         "DC.relation": SOFTWARE_DOI,
         "og:url": BASE,
-        "og:title": HEADING,
+        "og:title": TITLE,
+        "article:published_time": DATE,
     }
     for key, value in expected.items():
         assert page.meta.get(key) == value, key
-    for invalid in ("citation_doi", "citation_journal_title", "citation_conference_title"):
+    for invalid in ("citation_journal_title", "citation_conference_title"):
         assert invalid not in page.meta, invalid
     for robot in ("robots", "googlebot"):
         assert "noindex" not in page.meta.get(robot, "").lower()
@@ -93,6 +99,12 @@ def verify(html_path):
     assert data["@type"] == "ScholarlyArticle"
     assert data["headline"] == TITLE and data["author"]["name"] == AUTHOR
     assert data["datePublished"] == DATE
+    assert data["version"] == PREPRINT_VERSION
+    assert data["identifier"] == {"@type": "PropertyValue", "propertyID": "DOI", "value": PREPRINT_DOI}
+    assert data["sameAs"] == "https://doi.org/" + PREPRINT_DOI
+    assert data["license"] == "https://creativecommons.org/licenses/by/4.0/"
+    assert data["isBasedOn"]["softwareVersion"] == "1.1.0"
+    assert data["isBasedOn"]["identifier"] == "10.5281/zenodo.25462747"
     assert data["isBasedOn"]["url"] == SOFTWARE_DOI
     assert data["encoding"]["contentUrl"] == BASE + PDF
     assert data["encoding"]["encodingFormat"] == "application/pdf"
@@ -121,7 +133,7 @@ def main():
     if ROOT == target or ROOT in target.parents:
         raise ValueError("Stage outside the repository to preserve the root manifest.")
     target.mkdir(parents=True, exist_ok=True)
-    source_pdf = ROOT / "article" / "refined" / PDF
+    source_pdf = ROOT / "article" / "didactic-2026-12-30" / "C65_PREPRINT_FINAL_EN.pdf"
     data = source_pdf.read_bytes()
     assert sha256(data).hexdigest() == PDF_HASH and data.startswith(b"%PDF-")
     for name in SITE_FILES:
@@ -129,7 +141,7 @@ def main():
     shutil.copyfile(source_pdf, target / PDF)
     assert (target / PDF).read_bytes() == data
     verify(target / "index.html")
-    print(f"Refined PDF copied byte for byte (SHA-256 {PDF_HASH}).")
+    print(f"Preprint v1.1 PDF copied byte for byte (SHA-256 {PDF_HASH}).")
 
 
 if __name__ == "__main__":

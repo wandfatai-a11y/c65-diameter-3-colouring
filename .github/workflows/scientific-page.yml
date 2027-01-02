@@ -7,6 +7,7 @@ on:
       - 'docs/**'
       - 'pages_tools/**'
       - 'article/refined/C65_RESEARCH_ARTICLE.pdf'
+      - 'article/didactic-2026-12-30/C65_PREPRINT_FINAL_EN.pdf'
       - 'CITATION.cff'
       - '.github/workflows/scientific-page.yml'
   workflow_dispatch:

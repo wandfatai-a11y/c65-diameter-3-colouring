@@ -1,5 +1,6 @@
 # List 3-Colouring of diameter-3 graphs in 2^O(√(n log n)), with a Lean 4 RAM proof
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25268876.svg)](https://doi.org/10.5281/zenodo.25268876)
+[![Preprint v1.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25797329.svg)](https://doi.org/10.5281/zenodo.25797329)
+[![Software v1.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25462747.svg)](https://doi.org/10.5281/zenodo.25462747)
 
 ## Latest preprint — version 1.1 (30 December 2026)
 
@@ -7,6 +8,7 @@
 
 - [Final English preprint (41 pages)](article/didactic-2026-12-30/C65_PREPRINT_FINAL_EN.pdf)
 - [Final Brazilian Portuguese article (36 pages)](article/didactic-2026-12-30/C65_ARTIGO_FINAL_PT_BR.pdf)
+- [Scientific page, abstract and citation](https://wandfatai-a11y.github.io/c65-diameter-3-colouring/)
 - [Zenodo version 1.1 and citation](https://doi.org/10.5281/zenodo.25797329)
 - [Preprint concept DOI — all versions](https://doi.org/10.5281/zenodo.25732354)
 
@@ -28,7 +30,7 @@ The editorial revision expands the mathematical exposition and technical overvie
 
 ## Earlier scientific reading
 
-[Article page, abstract and citation](https://wandfatai-a11y.github.io/c65-diameter-3-colouring/) · [Direct PDF](https://wandfatai-a11y.github.io/c65-diameter-3-colouring/C65_RESEARCH_ARTICLE.pdf).
+The refined edition below is retained as historical material; the scientific page above describes the latest preprint v1.1.
 
 **[List 3-Colouring at Diameter Three via Persistent Weighted Routes (PDF)](article/refined/C65_RESEARCH_ARTICLE.pdf)**, by Wandson Figueira de Ataide, Independent Researcher. The refined article expands the mathematical proofs and reorganizes the exposition of the same three certified results. The [Markdown article](article/refined/C65_RESEARCH_ARTICLE.md), [LaTeX sources](article/refined/), and [article reproduction instructions](article/refined/REPRODUCTION.md) are available here.
 
@@ -153,7 +155,15 @@ The namespace was renamed from `PNPLean` to `SmallDiameterColoring` by a mechani
 
 ## Citing
 
-The [Zenodo software deposit v1.1.0 (20 December 2026)](https://doi.org/10.5281/zenodo.25462747) contains the revised article, the binary simulation appendix and the preserved rounds 23–26 extension. For the exact archive, cite the version DOI [10.5281/zenodo.25462747](https://doi.org/10.5281/zenodo.25462747). The [concept DOI 10.5281/zenodo.25268876](https://doi.org/10.5281/zenodo.25268876) follows the version lineage. The [v1.0.1 DOI 10.5281/zenodo.25268877](https://doi.org/10.5281/zenodo.25268877) identifies the earlier deposit. The sources are pinned to the [revised article commit](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/commit/84b33e92a73570e99eac828243a8f8b64f674b9c) and the [binary extension commit](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/commit/17c736ee49f3aac0f32944ed48cfb0057746f919). Use the named ZIP attached to the GitHub release for the exact Zenodo archive. GitHub also generates source archives from the tag. See [CITATION.cff](CITATION.cff) for citation metadata.
+### Article — preprint v1.1
+
+Figueira de Ataide, Wandson (2026). *List 3-Colouring at Diameter Three via Persistent Weighted Routes*. Preprint, version 1.1, 30 December 2026. Zenodo. DOI: [10.5281/zenodo.25797329](https://doi.org/10.5281/zenodo.25797329). Licence: CC BY 4.0. This work has not undergone independent human academic peer review.
+
+Use that version DOI for this edition. The [preprint concept DOI](https://doi.org/10.5281/zenodo.25732354) covers all preprint versions; [v1.0](https://doi.org/10.5281/zenodo.25732355), dated 28 December 2026, remains available as an earlier edition.
+
+### Software — archived v1.1.0
+
+The [Zenodo software deposit v1.1.0 (20 December 2026)](https://doi.org/10.5281/zenodo.25462747) contains the revised article, the binary simulation appendix and the preserved rounds 23–26 extension. For the exact archive, cite the version DOI [10.5281/zenodo.25462747](https://doi.org/10.5281/zenodo.25462747). The [concept DOI 10.5281/zenodo.25268876](https://doi.org/10.5281/zenodo.25268876) follows the version lineage. The [v1.0.1 DOI 10.5281/zenodo.25268877](https://doi.org/10.5281/zenodo.25268877) identifies the earlier deposit. The sources are pinned to the [revised article commit](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/commit/84b33e92a73570e99eac828243a8f8b64f674b9c) and the [binary extension commit](https://github.com/wandfatai-a11y/c65-diameter-3-colouring/commit/17c736ee49f3aac0f32944ed48cfb0057746f919). Use the named ZIP attached to the GitHub release for the exact Zenodo archive. GitHub also generates source archives from the tag. The software remains version 1.1.0, dated 20 December 2026, under Apache-2.0. [CITATION.cff](CITATION.cff) describes that software at the top level and the latest article under `preferred-citation`; the preprint v1.1 is not a new software release.
 
 ## Licence
 
